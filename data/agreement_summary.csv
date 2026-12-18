@@ -1,0 +1,16 @@
+sample,facet,papers,exact_set_agreements,mean_Jaccard,decisions,agreements,observed_agreement,cohen_kappa
+v1.0 original,A_query,40,29,0.855833,360,344,0.955556,0.823009
+v1.0 original,B_target,40,31,0.85,400,388,0.97,0.852652
+v1.0 original,C_referent,40,28,0.864583,320,306,0.95625,0.856493
+v1.0 original,D_output,40,29,0.865,360,348,0.966667,0.867248
+v1.0 original,E_paradigm,40,26,,40,26,0.65,0.60199
+v1.0 original,F_supervision,40,28,0.829167,280,266,0.95,0.837304
+v1.0 original,G_conditions,40,21,0.629167,440,407,0.925,0.649411
+v1.0 original,G excluding nominal,40,21,,400,375,0.9375,0.650643
+v1.0 original,H_verification,40,32,0.825,360,346,0.961111,0.811321
+v1.1 full-text,G_conditions,59,19,0.487853,649,565,0.87057,0.510074
+v1.1 full-text,G excluding nominal,59,19,,590,524,0.888136,0.560397
+v1.1 full-text,H_verification,59,44,0.795198,531,503,0.947269,0.760942
+v1.1 retained methods,G_conditions,56,19,0.487202,616,535,0.868506,0.504725
+v1.1 retained methods,G excluding nominal,56,19,,560,497,0.8875,0.557407
+v1.1 retained methods,H_verification,56,42,0.802083,504,478,0.948413,0.767404

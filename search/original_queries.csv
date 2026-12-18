@@ -1,0 +1,403 @@
+time_utc,source,query,keywords,mode
+2026-11-17T06:14:30.673Z,Web,"""Described Object Detection: Liberating Object Detection with Flexible Expressions"" NeurIPS 2023 proceedings",,standard
+2026-11-17T06:14:31.423Z,Web,"""Robustness Analysis of Video-Language Models Against Visual and Language Perturbations"" NeurIPS Datasets and Benchmarks",,standard
+2026-11-17T06:14:32.028Z,Web,"""A Closer Look at Weakly-Supervised Audio-Visual Source Localization"" NeurIPS 2022 Mo Morgado",,standard
+2026-11-17T06:14:46.536Z,Web,"""Deep Multimodal Learning with Missing Modality: A Survey"" TMLR openreview",,standard
+2026-11-17T06:14:47.189Z,Web,"""Hallucination of Multimodal Large Language Models: A Survey"" Bai published journal",,standard
+2026-11-17T06:14:47.694Z,Web,survey trustworthy multimodal large language models robustness hallucination safety,,standard
+2026-11-17T06:14:49.271Z,Web,reliable visual grounding survey,,standard
+2026-11-17T06:14:49.971Z,Web,trustworthy visual grounding survey robustness hallucination,,standard
+2026-11-17T06:14:50.424Z,Google Scholar,survey visual grounding robustness reliability,,
+2026-11-17T06:14:57.529Z,Web,"survey robust multimodal learning missing noisy corrupted modalities ""survey"" 2025",,standard
+2026-11-17T06:14:58.081Z,Web,survey uncertainty quantification calibration vision-language models multimodal large language models,,standard
+2026-11-17T06:14:58.522Z,Google Scholar,visual grounding survey,,
+2026-11-17T06:14:59.075Z,Web,robust multimodal grounding survey missing modality,,standard
+2026-11-17T06:15:00.354Z,alphaXiv,"Surveys or position papers on reliable, robust, or trustworthy visual grounding, including grounding hallucination, no-target expressions, and interpretability","['visual grounding', 'survey', 'robustness', 'hallucination']",
+2026-11-17T06:15:01.353Z,alphaXiv,"Surveys that unify grounding across image, video, audio and 3D modalities (multimodal or cross-modal grounding survey)","['multimodal grounding', 'survey', 'audio-visual', '3D visual grounding', 'temporal grounding']",
+2026-11-17T06:15:09.977Z,Web,"""grounding"" hallucination survey multimodal large language models grounded",,standard
+2026-11-17T06:15:10.663Z,Web,"grounded reasoning survey multimodal large language models ""visually grounded reasoning""",,standard
+2026-11-17T06:15:11.165Z,Web,"""multimodal grounding"" survey arXiv",,standard
+2026-11-17T06:15:11.617Z,Web,"""cross-modal grounding"" survey",,standard
+2026-11-17T06:15:19.615Z,Web,"""Visual Grounding in 2D and 3D"" unified perspective survey Information Fusion",,standard
+2026-11-17T06:15:20.215Z,Web,omni-modal grounding survey audio video 3D image,,standard
+2026-11-17T06:15:20.716Z,Web,sound source localization survey audio-visual,,standard
+2026-11-17T06:15:21.221Z,Web,temporal sentence grounding in videos survey TPAMI,,standard
+2026-11-17T06:15:29.538Z,Web,survey video temporal grounding large language models arXiv 2025,,standard
+2026-11-17T06:15:29.605Z,Web,video temporal grounding large language model survey,,standard
+2026-11-17T06:15:29.995Z,Web,3D visual grounding survey 2025,,standard
+2026-11-17T06:15:30.006Z,Web,spatio-temporal video grounding survey,,standard
+2026-11-17T06:15:30.506Z,Web,3D visual grounding survey 2025,,standard
+2026-11-17T06:15:30.907Z,Web,remote sensing visual grounding survey,,standard
+2026-11-17T06:15:37.412Z,Web,"""Understanding Information Storage and Transfer in Multi-modal Large Language Models"" NeurIPS 2024 Basu",,standard
+2026-11-17T06:15:38.102Z,Web,"""Towards Interpreting Visual Information Processing in Vision-Language Models"" ICLR 2025 openreview",,standard
+2026-11-17T06:15:38.854Z,Web,"""MLLMs Know Where to Look: Training-free Perception of Small Visual Details with Multimodal LLMs"" ICLR 2025 openreview",,standard
+2026-11-17T06:15:39.215Z,Web,GUI grounding survey GUI agents grounding,,standard
+2026-11-17T06:15:39.407Z,Web,"""Reducing Hallucinations in Vision-Language Models via Latent Space Steering"" ICLR 2025 openreview",,standard
+2026-11-17T06:15:39.812Z,Web,survey grounding multimodal large language models region-level pixel-level,,standard
+2026-11-17T06:15:40.363Z,Web,"""thinking with images"" survey multimodal reasoning",,standard
+2026-11-17T06:15:40.474Z,Web,"audio-visual segmentation survey ""From waveforms to pixels""",,standard
+2026-11-17T06:15:40.863Z,Web,referring expression comprehension survey IEEE Transactions on Multimedia,,standard
+2026-11-17T06:15:41.024Z,Web,sound source localization survey visual sound localization review,,standard
+2026-11-17T06:15:41.675Z,Web,referring video object segmentation survey OR spatio-temporal video grounding survey,,standard
+2026-11-17T06:15:42.327Z,Web,survey pixel-level grounding multimodal large language models region-level MLLM survey,,standard
+2026-11-17T06:15:49.792Z,Web,"""Interpreting CLIP's Image Representation via Text-Based Decomposition"" ICLR 2024 Gandelsman",,standard
+2026-11-17T06:15:50.506Z,Web,"""Visual CoT: Advancing Multi-Modal Language Models with a Comprehensive Dataset and Benchmark for Chain-of-Thought Reasoning"" NeurIPS 2024",,standard
+2026-11-17T06:15:51.206Z,Web,"""Traceable Evidence Enhanced Visual Grounded Reasoning"" TreeBench TreeVGR",,standard
+2026-11-17T06:15:51.913Z,Web,"""DeepEyes: Incentivizing \""Thinking with Images\"" via Reinforcement Learning"" NeurIPS 2025 OR ICLR 2026",,standard
+2026-11-17T06:15:55.595Z,Web,remote sensing visual grounding survey,,standard
+2026-11-17T06:15:56.298Z,Web,vision-language tracking survey OR referring multi-object tracking survey language-guided tracking review,,standard
+2026-11-17T06:15:57.147Z,Web,"""Learning in Audio-visual Context: A Review, Analysis, and New Perspective"" published journal",,standard
+2026-11-17T06:15:57.701Z,Web,3D vision-language survey large language models 3D scene understanding grounding survey 2024 2025,,standard
+2026-11-17T06:16:08.697Z,Web,"""visual grounding"" survey 2026 arXiv multimodal grounding review",,standard
+2026-11-17T06:16:09.351Z,Web,omni-modal grounding survey audio video text grounding unified survey,,standard
+2026-11-17T06:16:10.102Z,Web,temporal grounding survey 2026 video moment retrieval highlight detection survey,,standard
+2026-11-17T06:16:11.958Z,alphaXiv,"Survey papers (2023-2026) reviewing grounding tasks: visual grounding / referring expression comprehension, referring segmentation, video temporal grounding, spatio-temporal video grounding, 3D visual grounding, audio-visual localization/segmentation, grounding in multimodal LLMs","['visual grounding survey', 'referring expression', 'temporal grounding survey', '3D visual grounding survey', 'audio-visual segmentation survey', 'spatio-temporal video grounding']",
+2026-11-17T06:16:20.742Z,Web,audio-visual segmentation models segment visually salient objects regardless of audio robustness benchmark 2025 negative audio silent,,standard
+2026-11-17T06:16:21.437Z,Web,"""AVHBench"" cross-modal hallucination benchmark audio-visual large language models ICLR 2025",,standard
+2026-11-17T06:16:21.768Z,Web,"""spatio-temporal video grounding"" survey 2025 OR 2026",,standard
+2026-11-17T06:16:21.943Z,Web,"""Robust Multimodal Large Language Models Against Modality Conflict"" ICML 2025",,standard
+2026-11-17T06:16:22.314Z,Web,medical visual grounding survey phrase grounding medical images review,,standard
+2026-11-17T06:16:22.964Z,Web,arXiv 2605.04045 audio-visual survey grounding localization,,standard
+2026-11-17T06:16:23.517Z,Web,"""Visual Grounding in 2D and 3D: A Unified Perspective and Survey"" Information Fusion",,standard
+2026-11-17T06:16:31.697Z,Web,adversarial attack visual grounding multimodal large language models referring expression comprehension bounding box,,standard
+2026-11-17T06:16:32.298Z,Web,uncertainty calibration visual grounding referring expression comprehension confidence abstention 2024 2025,,standard
+2026-11-17T06:16:46.685Z,Google Scholar,survey referring multi-object tracking vision-language tracking,,
+2026-11-17T06:16:47.435Z,Google Scholar,survey grounding multimodal large language models region pixel grounded MLLM,,
+2026-11-17T06:16:47.986Z,Google Scholar,audio-visual localization survey sound source localization visual review 2024,,
+2026-11-17T06:16:51.192Z,Web,multi-modal object tracking survey RGB-T RGB-D RGB-E RGB-language tracking survey arXiv,,standard
+2026-11-17T06:16:52.939Z,alphaXiv,"Survey papers on grounding in multimodal large language models (region-level or pixel-level grounding, grounded MLLMs), audio-visual sound source localization surveys, remote sensing visual grounding surveys, and embodied language grounding surveys","['survey', 'grounding', 'multimodal large language models', 'referring', 'sound source localization', 'remote sensing visual grounding', 'embodied']",
+2026-11-17T06:16:55.951Z,Web,OneRef Unified One-tower Expression Grounding and Segmentation with Mask Referring Modeling proceedings.neurips.cc,,standard
+2026-11-17T06:16:56.675Z,Web,Segment Everything Everywhere All at Once proceedings.neurips.cc 2023 Zou,,standard
+2026-11-17T06:16:57.252Z,Web,3D-LLM: Injecting the 3D World into Large Language Models proceedings.neurips.cc,,standard
+2026-11-17T06:16:57.903Z,Web,SpatialRGPT: Grounded Spatial Reasoning in Vision-Language Models proceedings.neurips.cc 2024,,standard
+2026-11-17T06:17:06.711Z,Web,"""3D-LLM"" Hong NeurIPS 2023 proceedings Advances in Neural Information Processing Systems 36",,standard
+2026-11-17T06:17:07.464Z,Web,"""Described Object Detection: Liberating Object Detection with Flexible Expressions"" NeurIPS 2023 proceedings",,standard
+2026-11-17T06:17:08.066Z,Web,"openreview ""SAM 2: Segment Anything in Images and Videos"" ICLR 2025 oral",,standard
+2026-11-17T06:17:08.667Z,Web,"""SAM 3: Segment Anything with Concepts"" ICLR 2026 openreview accepted",,standard
+2026-11-17T06:17:18.019Z,Web,"proceedings.iclr.cc 2024 ""Ferret: Refer and Ground Anything Anywhere at Any Granularity""",,standard
+2026-11-17T06:17:18.685Z,Web,"""Personalize Segment Anything Model with One Shot"" ICLR 2024 proceedings.iclr.cc",,standard
+2026-11-17T06:17:19.275Z,Web,"""Matcher: Segment Anything with One Shot Using All-Purpose Feature Matching"" ICLR 2024 proceedings",,standard
+2026-11-17T06:17:27.286Z,Web,"""Kosmos-2: Grounding Multimodal Large Language Models to the World"" ICLR 2024 proceedings.iclr.cc",,standard
+2026-11-17T06:17:28.130Z,Web,"""OFA: Unifying Architectures, Tasks, and Modalities Through a Simple Sequence-to-Sequence Learning Framework"" proceedings.mlr.press v162",,standard
+2026-11-17T06:17:28.830Z,Web,"""Mono3DVG: 3D Visual Grounding in Monocular Images"" ojs.aaai.org AAAI 2024",,standard
+2026-11-17T06:17:29.434Z,Web,"""ReferSplat: Referring Segmentation in 3D Gaussian Splatting"" ICML 2025",,standard
+2026-11-17T06:17:38.455Z,Web,proceedings.mlr.press v267 ReferSplat Referring Segmentation 3D Gaussian Splatting He,,standard
+2026-11-17T06:17:39.211Z,Web,"""VLM-Grounder: A VLM Agent for Zero-Shot 3D Visual Grounding"" proceedings.mlr.press CoRL 2024",,standard
+2026-11-17T06:17:39.959Z,Web,"""Seg-Zero: Reasoning-Chain Guided Segmentation via Cognitive Reinforcement"" accepted venue",,standard
+2026-11-17T06:17:40.610Z,Web,"""Sa2VA: Marrying SAM2 with LLaVA for Dense Grounded Understanding of Images and Videos"" accepted conference",,standard
+2026-11-17T06:17:47.382Z,Web,"""QVHighlights: Detecting Moments and Highlights in Videos via Natural Language Queries"" proceedings.neurips.cc",,standard
+2026-11-17T06:17:48.083Z,Web,"""Embracing Consistency: A One-Stage Approach for Spatio-Temporal Video Grounding"" NeurIPS 2022",,standard
+2026-11-17T06:18:11.505Z,Web,"""Mono3DVG: 3D Visual Grounding in Monocular Images"" ojs.aaai.org",,standard
+2026-11-17T06:18:12.109Z,Web,"""Language Prompt for Autonomous Driving"" NuPrompt AAAI 2025 ojs.aaai.org",,standard
+2026-11-17T06:18:33.409Z,Web,"""Shikra: Unleashing Multimodal LLM's Referential Dialogue Magic"" published venue",,standard
+2026-11-17T06:18:34.067Z,Web,"""VLM-R1: A Stable and Generalizable R1-style Large Vision-Language Model"" accepted",,standard
+2026-11-17T06:18:34.716Z,Web,"Rex-Omni ""Detect Anything via Next Point Prediction"" arXiv 2510.12798",,standard
+2026-11-17T06:18:35.319Z,Web,"""Beyond One-to-One: Rethinking the Referring Image Segmentation"" ICCV 2023 Ref-ZOM",,standard
+2026-11-17T06:18:41.661Z,Web,generalized referring expression no-target survey robustness,,standard
+2026-11-17T06:18:42.163Z,Web,audio-visual segmentation survey robustness,,standard
+2026-11-17T06:18:42.676Z,Web,evidence grounding multimodal large language models survey verification abstention,,standard
+2026-11-17T06:18:44.428Z,Web,"""GREC: Generalized Referring Expression Comprehension"" He Ding Liu Jiang published journal",,standard
+2026-11-17T06:18:45.179Z,Web,"""Qwen-VL: A Versatile Vision-Language Model for Understanding, Localization, Text Reading, and Beyond"" venue accepted",,standard
+2026-11-17T06:18:45.981Z,Web,"""SeeGround"" ""See and Ground for Zero-Shot Open-Vocabulary 3D Visual Grounding"" CVPR 2025 openaccess.thecvf.com",,standard
+2026-11-17T06:18:50.419Z,Web,survey robustness of visual grounding models adversarial attacks referring expression,,standard
+2026-11-17T06:18:51.195Z,Web,"""grounding"" survey position paper multimodal 2026 arXiv reliability",,extended
+2026-11-17T06:18:52.284Z,alphaXiv,Surveys of grounded reasoning or visually grounded chain-of-thought in multimodal large language models,"['grounded reasoning', 'survey', 'visual evidence', 'thinking with images']",
+2026-11-17T06:18:53.188Z,alphaXiv,"Surveys on GUI grounding, video temporal grounding, and spatio-temporal video grounding","['GUI grounding', 'survey', 'temporal grounding', 'spatio-temporal video grounding']",
+2026-11-17T06:18:59.476Z,Web,"""Video-3D LLM: Learning Position-Aware Video Representation for 3D Scene Understanding"" CVPR 2025",,standard
+2026-11-17T06:21:16.515Z,Web,"Ref-L4 ""Revisiting Referring Expression Comprehension Evaluation in the Era of Large Multimodal Models"" arXiv",,standard
+2026-11-17T06:21:17.048Z,Web,"""Uncovering Hidden Challenges in Query-Based Video Moment Retrieval"" arXiv Otani BMVC",,standard
+2026-11-17T06:21:17.699Z,Web,HalluSegBench counterfactual segmentation hallucination benchmark vision-language,,standard
+2026-11-17T06:21:18.449Z,Web,"""Why Is Spatial Reasoning Hard for VLMs? An Attention Mechanism Perspective on Focus Areas"" ICML 2025",,standard
+2026-11-17T06:21:53.816Z,Web,"""Interpreting and Editing Vision-Language Representations to Mitigate Hallucinations"" ICLR 2025",,standard
+2026-11-17T06:21:54.816Z,Web,"NOTICE ""What do VLMs NOTICE? A Mechanistic Interpretability Pipeline"" semantic image pairs activation patching NAACL 2025",,standard
+2026-11-17T06:21:55.435Z,Web,sparse autoencoder vision-language model spatial grounding features steering LLaVA 2025 interpretability,,standard
+2026-11-17T06:21:56.038Z,Web,"video moment retrieval irrelevant query rejection ""no relevant moment"" benchmark absent query 2024 2025",,standard
+2026-11-17T06:22:08.625Z,Web,robustness benchmark visual grounding referring expression comprehension image corruptions text perturbations evaluation,,standard
+2026-11-17T06:22:09.148Z,Web,"""Grounded Chain-of-Thought for Multimodal Large Language Models"" answer grounding consistency",,standard
+2026-11-17T06:22:09.920Z,Web,"calibration confidence multimodal large language model grounding bounding box ""calibration"" localization uncertainty LVLM",,standard
+2026-11-17T06:23:03.526Z,Web,"Guo ""Visual Grounding in 2D and 3D"" arXiv Strisciuglio Li survey",,standard
+2026-11-17T06:23:04.079Z,Web,"""GUI Grounding for Computer-Use Agents: A Survey""",,standard
+2026-11-17T06:23:04.780Z,Web,"survey ""3D visual grounding"" arXiv 2025 2026 review large language models embodied",,standard
+2026-11-17T06:23:05.383Z,Web,"survey audio-visual localization grounding ""sound source localization"" deep learning review 2025",,standard
+2026-11-17T06:23:14.066Z,Web,"""audio-visual"" survey ""visual sound source localization"" OR ""sound localization"" self-supervised review IEEE",,standard
+2026-11-17T06:23:14.710Z,Web,"""Learning in Audio-visual Context: A Review"" OR ""audio-visual learning survey"" grounding localization",,standard
+2026-11-17T06:23:15.815Z,alphaXiv,"Surveys of visual sound source localization, audio-visual segmentation, or audio-visual grounding","['sound source localization', 'audio-visual segmentation', 'survey', 'audio-visual']",
+2026-11-17T06:23:16.763Z,alphaXiv,Surveys on 3D visual grounding or 3D vision-language grounding,"['3D visual grounding', 'survey', '3D referring segmentation']",
+2026-11-17T06:23:27.959Z,Web,"""faithful"" grounding multimodal survey ""visual evidence"" MLLM faithfulness survey",,standard
+2026-11-17T06:23:28.536Z,Web,"""region-level"" OR ""fine-grained"" multimodal large language models survey referring grounding regional understanding",,standard
+2026-11-17T06:23:29.183Z,Web,"""Large Language Models in Visual Segmentation"" survey ACL 2026 pixel-level MLLM",,standard
+2026-11-17T06:23:29.735Z,Web,"visual grounding position paper ""position:"" grounding multimodal models",,standard
+2026-11-17T06:23:32.927Z,Web,"""Visual Grounding in 2D and 3D"" unified perspective survey arXiv Guo Strisciuglio",,standard
+2026-11-17T06:23:33.529Z,Web,"""A Survey on Video Moment Localization"" Liu Nie arXiv",,standard
+2026-11-17T06:23:41.631Z,Web,survey video moment retrieval highlight detection 2025 2026 comprehensive review,,standard
+2026-11-17T06:23:42.173Z,Web,referring video object segmentation survey,,standard
+2026-11-17T06:23:42.698Z,Web,robust multimodal large language models survey corrupted conflicting modalities grounding,,standard
+2026-11-17T06:23:43.314Z,Web,"""spatio-temporal video grounding"" survey OR review arXiv 2025 2026",,extended
+2026-11-17T06:23:52.363Z,Google Scholar,"""visual grounding"" survey hallucination robustness",,
+2026-11-17T06:23:53.540Z,alphaXiv,"Survey or position paper on reliability of grounding under missing, corrupted, or conflicting modalities and absent targets (false premise)","['grounding', 'survey', 'reliability', 'missing modality', 'no-target']",
+2026-11-17T06:23:54.744Z,alphaXiv,Surveys of grounding-capable multimodal large language models (region-level / pixel-level / referring and grounding MLLMs),"['grounded MLLM', 'survey', 'pixel grounding', 'referring', 'region-level']",
+2026-11-17T06:24:03.670Z,Web,"survey ""grounding"" multimodal unified image video audio 3D ""omni"" localization language query 2026",,extended
+2026-11-17T06:24:04.373Z,Web,"""trustworthy"" OR ""reliable"" ""visual grounding"" survey 2026 arXiv no-target hallucination abstention",,extended
+2026-11-17T06:24:24.224Z,Web,"text-to-audio grounding survey OR ""language-based audio retrieval and grounding"" review sound event localization language query",,standard
+2026-11-17T06:24:24.775Z,Web,medical visual grounding survey phrase grounding medical images review,,standard
+2026-11-17T06:24:25.525Z,Web,"""grounded"" multimodal reasoning survey evidence ""visual grounding"" chain-of-thought survey 2026",,standard
+2026-11-17T06:24:26.076Z,Web,"""referring image segmentation"" survey OR ""referring expression segmentation"" survey",,standard
+2026-11-17T06:25:34.636Z,Web,"""A Review of Visual Grounding on Remote Sensing Images"" Electronics 2025",,standard
+2026-11-17T06:26:00.019Z,Web,"""GREx: Generalized Referring Expression Segmentation, Comprehension, and Generation"" arXiv",,standard
+2026-11-17T06:26:29.555Z,Web,ReferIt3D Neural Listeners for Fine-Grained 3D Object Identification in Real-World Scenes ECCV 2020 ecva.net Nr3D Sr3D,,standard
+2026-11-17T06:26:39.015Z,Web,"""3DVG-Transformer: Relation Modeling for Visual Grounding on Point Clouds"" ICCV 2021 Zhao Cai Sheng Xu",,standard
+2026-11-17T06:27:35.267Z,Web,"""Revealing the Seen, Imagining the Beyond"" arXiv image-grounded chain-of-thought survey",,standard
+2026-11-17T06:27:36.744Z,Web,"""visual grounding"" remote sensing review Electronics 14 2815 authors",,standard
+2026-11-17T06:28:04.441Z,Web,audio-visual grounding robustness survey silent off-screen sound negative audio,,standard
+2026-11-17T06:28:04.998Z,Web,reliability of referring expression comprehension shortcut bias benchmark analysis survey,,standard
+2026-11-17T06:28:05.305Z,Web,visual grounding benchmark robustness out-of-distribution evaluation survey referring,,standard
+2026-11-17T06:28:05.813Z,Web,grounding under missing modality audio-visual referring segmentation missing audio robustness,,standard
+2026-11-17T06:29:15.666Z,Google Scholar,temporal sentence grounding survey,,
+2026-11-17T06:29:16.206Z,Web,"3D large language models survey grounding ""3D-LLM"" survey scene understanding referring",,standard
+2026-11-17T06:29:16.729Z,Web,"video LLM hallucination survey temporal grounding ""Distorted or Fabricated""",,standard
+2026-11-17T06:29:17.330Z,Web,"survey ""language-guided"" object localization robotics embodied grounding review 2025 2026",,standard
+2026-11-17T06:29:25.532Z,Web,"""A survey of methods for addressing the challenges of referring image segmentation"" Neurocomputing abstract",,standard
+2026-11-17T06:29:32.598Z,alphaXiv,New surveys or reviews of visual grounding / referring expression comprehension published in 2026,"['visual grounding', 'survey', 'referring expression comprehension']",
+2026-11-17T06:29:34.103Z,alphaXiv,"Recent 2026 surveys on grounding in video, audio-visual, 3D, or omni-modal large language models","['grounding', 'survey', 'temporal grounding', 'audio-visual', '3D grounding']",
+2026-11-17T06:29:44.414Z,Web,"""survey"" ""grounding"" 2026 TPAMI OR IJCV OR ""ACM Computing Surveys"" referring localization multimodal large language models new survey",,extended
+2026-11-17T06:29:44.915Z,Web,"""Reasoning Segmentation for Images and Videos: A Survey""",,standard
+2026-11-17T06:29:58.830Z,Web,"openreview ""TRACE: Temporal Grounding Video LLM via Causal Event Modeling"" ICLR 2025",,standard
+2026-11-17T06:30:09.362Z,Web,"""URVOS"" ""Unified Referring Video Object Segmentation Network with a Large-Scale Benchmark"" ecva abstract Refer-Youtube-VOS",,standard
+2026-11-17T06:30:18.780Z,Web,Meerkat audio-visual LLM ECCV 2024 project page github schowdhury,,standard
+2026-11-17T06:30:46.252Z,Web,"""Large Language Models in Visual Segmentation"" survey arXiv Wang Chiu Fu",,standard
+2026-11-17T06:31:06.180Z,Web,"""video moment retrieval"" survey 2024 OR 2025 ""deep learning"" review natural language video localization survey",,standard
+2026-11-17T06:31:06.929Z,Web,"""tutorial"" OR ""position paper"" grounding vision-language ""grounding"" reliability hallucination CVPR 2026 tutorial visual grounding",,standard
+2026-11-17T06:31:23.065Z,Web,preprints.org 202611.0431 GUI grounding survey computer-use agents authors doi 10.20944,,standard
+2026-11-17T06:31:23.651Z,Web,"GUI grounding survey arXiv 2025 2026 ""GUI grounding"" survey screen grounding review",,standard
+2026-11-17T06:31:41.943Z,Web,"survey ""referring multi-object tracking"" OR ""language-guided tracking"" OR ""vision-language tracking"" 2025 2026 review paper",,standard
+2026-11-17T06:31:43.044Z,Web,"survey grounded multimodal large language models region-level understanding 2025 2026 ""survey"" referring grounding MLLM TPAMI OR IJCV",,standard
+2026-11-17T06:31:44.645Z,alphaXiv,"2025-2026 survey papers on visual/video/multimodal grounding, including surveys on spatio-temporal video grounding, referring video object segmentation, grounding robustness or grounding hallucination","['grounding', 'survey', 'robustness', 'hallucination', 'referring', 'video grounding']",
+2026-11-17T06:32:10.703Z,Web,explainable interpretable visual grounding survey explanation referring expression,,standard
+2026-11-17T06:32:11.181Z,Web,"phrase grounding survey OR ""phrase localization"" survey review",,standard
+2026-11-17T06:32:11.800Z,Web,"""false premise"" OR ""no-target"" referring segmentation grounding robustness survey benchmark overview MLLM",,standard
+2026-11-17T06:32:22.771Z,Web,"""referring and grounding"" survey multimodal large language models",,standard
+2026-11-17T06:32:23.681Z,alphaXiv,"Survey or position paper on omni-modal or audio-visual grounding, including sound source localization and audio-visual temporal grounding","['omni-modal grounding', 'audio-visual grounding', 'survey', 'sound source localization']",
+2026-11-17T06:32:47.482Z,alphaXiv,"Position papers arguing about grounding in multimodal models (e.g., Position: ... grounding, evidence, abstention, reliability)","['position paper', 'grounding', 'multimodal']",
+2026-11-17T06:33:16.333Z,Web,"""Towards Understanding Visual Grounding in Visual Language Models"" Pantazopoulos published journal OR TMLR OR openreview",,standard
+2026-11-17T06:33:16.933Z,Web,"""From Waveforms to Pixels"" audio-visual segmentation survey Li Tian published journal 2026",,standard
+2026-11-17T06:33:17.574Z,Web,"""Thinking with Images for Multimodal Reasoning: Foundations, Methods, and Future Frontiers"" published journal 2026",,standard
+2026-11-17T06:34:44.149Z,Web,"""Visual In-Context Prompting"" Li Jiang Zhang CVPR 2024 openaccess.thecvf.com",,standard
+2026-11-17T06:34:44.800Z,Web,"""GSVA: Generalized Segmentation via Multimodal Large Language Models"" CVPR 2024 openaccess.thecvf.com Xia",,standard
+2026-11-17T06:38:15.323Z,Web,"""A Survey on Video Moment Localization"" ACM Computing Surveys doi 10.1145",,standard
+2026-11-17T06:40:38.243Z,Web,"""GUI Grounding for Computer-Use Agents: A Survey"" Zu robustness distribution shift challenges",,standard
+2026-11-17T06:42:13.494Z,Google Scholar,"""A Survey on Mechanistic Interpretability for Multi-Modal Foundation Models""",,
+2026-11-17T06:42:14.096Z,Google Scholar,"""Explainable and Interpretable Multimodal Large Language Models: A Comprehensive Survey""",,
+2026-11-17T06:42:17.496Z,Web,"""Mechanistic Interpretability for Multi-Modal Foundation Models"" survey Lin Basu accepted",,standard
+2026-11-17T06:42:18.121Z,Web,"""Explainable and Interpretable Multimodal Large Language Models"" Dang survey published IEEE",,standard
+2026-11-17T06:42:18.728Z,Web,"""A Survey on Hallucination in Large Vision-Language Models"" Liu Xue published",,standard
+2026-11-17T06:42:27.235Z,Web,survey omni-modal large language models any-to-any multimodal models 2025 arXiv,,standard
+2026-11-17T06:42:27.775Z,Web,survey adversarial robustness multimodal large language models 2503.13962,,standard
+2026-11-17T06:42:28.429Z,Web,"survey ""trustworthy multimodal"" learning OR ""trustworthiness"" vision-language models survey journal 2025",,standard
+2026-11-17T06:42:55.529Z,Web,"""Adventures of Trustworthy Vision-Language Models"" Vatsa Jain Singh bias robustness interpretability",,standard
+2026-11-17T06:43:42.055Z,Web,"""Transformer-based Spatial Grounding: A Comprehensive Survey"" Haq Saqib Zhang journal published",,standard
+2026-11-17T06:43:49.387Z,Web,"""Hallucination of Multimodal Large Language Models: A Survey"" Bai Wang Xiao Shou published journal",,standard
+2026-11-17T06:44:05.917Z,Web,"""Multimodal Spatial Reasoning in the Large Model Era: A Survey and Benchmarks"" published journal OR accepted",,standard
+2026-11-17T06:44:06.461Z,Web,"""Reasoning Segmentation for Images and Videos: A Survey"" Shen Unberath accepted journal",,standard
+2026-11-17T06:44:44.294Z,Web,"""Thinking with Images for Multimodal Reasoning: Foundations, Methods, and Future Frontiers"" accepted journal",,standard
+2026-11-17T06:44:45.144Z,Web,"""Multimodal Chain-of-Thought Reasoning: A Comprehensive Survey"" Wang Fei published journal 2025 2026",,standard
+2026-11-17T06:44:45.946Z,Web,"""Hallucination of Multimodal Large Language Models: A Survey"" Bai Shou 2025 2026 accepted TPAMI OR ""ACM Computing Surveys"" OR IJCV",,standard
+2026-11-17T06:46:07.462Z,Web,"""LAVT: Language-Aware Vision Transformer for Referring Image Segmentation"" CVPR 2022 openaccess.thecvf.com pages DOI",,standard
+2026-11-17T06:48:06.569Z,alphaXiv,"Is there a survey or position paper on the reliability, robustness, or trustworthiness of visual grounding / multimodal grounding (referring expression comprehension, temporal grounding, audio-visual grounding, 3D grounding), e.g. under no-target queries, missing modalities, grounding hallucination, or evidence verification?","['visual grounding', 'survey', 'robustness', 'hallucination']",
+2026-11-17T06:48:50.058Z,Web,"Pantazopoulos Özyiğit ""Towards Understanding Visual Grounding in Visual Language Models"" journal 2026",,standard
+2026-11-17T06:48:58.675Z,alphaXiv,"Survey that unifies multimodal grounding across image, video (temporal / spatio-temporal), audio (sound source localization / audio-visual segmentation), and 3D point clouds","['grounding', 'survey', 'audio-visual', '3D', 'temporal grounding']",
+2026-11-17T06:50:52.029Z,Web,"""A survey of language-guided video object segmentation: from referring to reasoning"" Shen Zhang",,standard
+2026-11-17T06:54:21.312Z,Web,mlanthology EmbodiedScan Holistic Multi-Modal 3D Perception Suite CVPR 2024 doi 10.1109/CVPR52733.2024,,standard
+2026-11-17T06:54:21.956Z,Web,mlanthology LangSplat 3D Language Gaussian Splatting CVPR 2024 doi 10.1109/CVPR52733.2024,,standard
+2026-11-17T06:54:22.711Z,Web,mlanthology 3D-VisTA Pre-trained Transformer 3D Vision and Text Alignment ICCV 2023 doi 10.1109/ICCV51070.2023,,standard
+2026-11-17T06:54:30.400Z,Web,mlanthology Refer-it-in-RGBD Bottom-up Approach 3D Visual Grounding RGBD Images CVPR 2021 doi,,standard
+2026-11-17T06:57:56.794Z,Web,"survey OR ""position paper"" reliable trustworthy multimodal grounding ""absent target"" OR ""no-target"" OR ""missing modality"" referring temporal audio-visual 3D 2026",,extended
+2026-11-17T07:09:05.622Z,Web,"""Reliable and Responsible Foundation Models: A Comprehensive Survey"" TMLR",,standard
+2026-11-17T07:52:58.571Z,Web,robustness benchmark video moment retrieval temporal sentence grounding perturbations corruption,,standard
+2026-11-17T07:52:59.597Z,Web,video temporal grounding video-LLM robustness query paraphrase consistency benchmark,,standard
+2026-11-17T07:53:00.390Z,Web,3D visual grounding robustness point cloud corruption benchmark,,standard
+2026-11-17T07:53:00.872Z,alphaXiv,"Robustness of video moment retrieval / temporal sentence grounding / video temporal grounding to video corruptions (noise, blur, frame drops, temporal shuffling) or query text perturbations (typos, paraphrase); robustness benchmarks or consistency evaluations of temporal grounding predictions","['moment retrieval', 'temporal grounding', 'robustness', 'perturbation']",
+2026-11-17T07:53:01.487Z,Web,missing modality video temporal grounding moment retrieval audio absent at test time,,standard
+2026-11-17T07:53:01.756Z,alphaXiv,"3D visual grounding under missing or degraded inputs: point cloud corruption, missing RGB colour, sparse views, partial scans, robustness of 3D referring segmentation and 3D-LLM grounding","['3D visual grounding', 'robustness', 'point cloud corruption', 'ScanRefer']",
+2026-11-17T07:53:02.077Z,Web,audio-visual event localization missing modality robust incomplete audio visual,,standard
+2026-11-17T07:53:03.335Z,alphaXiv,"Moment retrieval, video temporal grounding or highlight detection evaluated when the audio, speech, ASR or subtitle modality is missing at test time (missing modality robustness)","['missing modality', 'moment retrieval', 'temporal grounding', 'highlight detection', 'audio']",
+2026-11-17T07:53:09.617Z,Web,uncertainty estimation referring expression comprehension bounding box calibration,,standard
+2026-11-17T07:53:10.339Z,Web,uncertainty-aware video temporal grounding moment retrieval boundary uncertainty annotation ambiguity,,standard
+2026-11-17T07:53:11.941Z,alphaXiv,"calibration and uncertainty estimation of visual grounding outputs: calibrated confidence of open-vocabulary / phrase grounding detectors, uncertainty-aware referring expression comprehension or segmentation, conformal prediction for language-conditioned detection","['calibration', 'visual grounding', 'open-vocabulary detection', 'uncertainty', 'conformal prediction', 'referring expression']",
+2026-11-17T07:53:13.672Z,alphaXiv,"Evaluating temporal sentence grounding or highlight detection models under video corruptions, compression, frame dropping, temporal shuffling, or noisy/typo queries; corrupted Charades-STA or QVHighlights benchmarks","['Charades-STA', 'QVHighlights', 'noise', 'frame drop']",
+2026-11-17T07:53:14.362Z,Web,"""temporal sentence grounding"" robustness ""query perturbation"" OR ""noisy queries"" OR ""typos""",,standard
+2026-11-17T07:53:15.122Z,Web,video LLM temporal grounding robustness frame sampling temporal perturbation shuffled frames timestamp localization 2025,,standard
+2026-11-17T07:53:28.620Z,Web,conformal prediction visual grounding bounding box coverage guarantee referring,,standard
+2026-11-17T07:53:29.252Z,Web,calibration of open-vocabulary object detectors confidence miscalibration 2024 2025,,standard
+2026-11-17T07:53:29.808Z,Web,Andeol conformal object detection sequential risk control; de Grancey conformal object detection 2022,,standard
+2026-11-17T07:53:40.018Z,alphaXiv,"uncertainty estimation, calibration or selective prediction for video temporal grounding / moment retrieval, modelling boundary uncertainty or annotation ambiguity, and uncertainty-aware referring image segmentation","['temporal grounding', 'moment retrieval', 'uncertainty', 'evidential', 'referring image segmentation']",
+2026-11-17T07:53:45.122Z,Web,GEAL generalizable 3D affordance learning cross-modal consistency corruption benchmark,,standard
+2026-11-17T07:53:45.768Z,Web,3D visual grounding from RGB images only without point cloud zero-shot VLM-Grounder,,standard
+2026-11-17T07:54:46.555Z,Web,"referring video object segmentation ""no-target"" expressions benchmark N-acc T-acc",,standard
+2026-11-17T07:54:47.403Z,Web,"spatio-temporal video grounding target absent ""does not exist"" query rejection benchmark",,standard
+2026-11-17T07:54:48.707Z,alphaXiv,"Referring video object segmentation or spatio-temporal video grounding benchmarks/methods that handle expressions referring to no object in the video (no-target, absent target, semantic mismatch, hallucination)","['referring video object segmentation', 'no-target', 'spatio-temporal video grounding', 'nonexistent object']",
+2026-11-17T07:55:13.199Z,Google Scholar,robustness temporal sentence grounding video moment retrieval perturbation benchmark,,
+2026-11-17T07:55:13.657Z,Google Scholar,adversarial attack video moment retrieval temporal sentence grounding,,
+2026-11-17T07:55:17.157Z,alphaXiv,"Do 3D large language models or 3D visual grounding models stay robust when point clouds are noisy, occluded, partially scanned, or when colour/depth is missing? Benchmarks evaluating 3D grounding under sensor degradation","['3D-LLM', '3D visual grounding', 'partial observation', 'noisy point clouds', 'missing modality']",
+2026-11-17T07:55:17.645Z,Web,adversarial attack video moment retrieval temporal sentence grounding,,standard
+2026-11-17T07:55:17.812Z,Web,LiDAR language grounding adverse weather robustness 3D referring expression autonomous driving fog rain,,standard
+2026-11-17T07:55:18.081Z,Web,adversarial attack 3D visual grounding point cloud language,,standard
+2026-11-17T07:55:18.520Z,Web,adversarial attack audio-visual segmentation sound source localization,,standard
+2026-11-17T07:55:32.370Z,alphaXiv,"Adversarial attacks or backdoor attacks on 3D visual grounding models, 3D referring expression grounding in point clouds, or 3D large language models that output 3D boxes (e.g., ScanRefer, ReferIt3D, Nr3D/Sr3D)","['3D visual grounding', 'adversarial attack', 'backdoor', '3D-LLM']",
+2026-11-17T07:55:32.824Z,alphaXiv,"Adversarial or backdoor attacks against audio-visual segmentation (AVSBench), sound source localization, or audio-visual grounding models, evaluated on localization maps or masks","['audio-visual segmentation', 'sound source localization', 'adversarial attack', 'backdoor']",
+2026-11-17T07:55:38.013Z,Web,universal adversarial object 3D scene grounding mislocalization attack ScanRefer,,standard
+2026-11-17T07:55:38.760Z,Web,"backdoor attack 3D visual grounding OR ""3D vision-language"" OR ""3D LLM"" trigger point cloud",,standard
+2026-11-17T07:55:39.247Z,Web,"""audio-visual segmentation"" adversarial robustness attack AVSBench",,standard
+2026-11-17T07:55:52.522Z,Web,Daizong Liu adversarial attack temporal sentence grounding video,,standard
+2026-11-17T07:55:53.545Z,alphaXiv,Audio-visual event localization or audio-visual video parsing evaluated with a missing or absent modality (missing audio or missing visual frames) at test time,"['audio-visual event localization', 'audio-visual video parsing', 'missing modality', 'incomplete modality']",
+2026-11-17T07:55:53.716Z,alphaXiv,"Adversarial attacks or backdoor attacks against temporal sentence grounding, video moment retrieval, or video-LLM temporal grounding, measuring degraded temporal interval predictions","['temporal sentence grounding', 'video moment retrieval', 'adversarial attack', 'backdoor']",
+2026-11-17T07:55:54.474Z,alphaXiv,"Outdoor 3D visual grounding on LiDAR / radar point clouds: CityRefer, Talk2PC, LidaRefer","['CityRefer', 'Talk2PC', 'LidaRefer']",
+2026-11-17T07:55:54.640Z,alphaXiv,"Audio-visual large language models that perform temporal or spatial grounding, evaluated with the audio stream removed or one modality missing","['audio-visual LLM', 'temporal grounding', 'omni-modal', 'modality dropout']",
+2026-11-17T07:55:54.971Z,Web,online 3D visual grounding partial observation streaming RGB-D incremental reconstruction embodied agent,,standard
+2026-11-17T07:55:55.156Z,alphaXiv,"Referring remote sensing image segmentation methods FIANet, CroBIM (RISBench), GeoPixel","['FIANet', 'CroBIM', 'RISBench', 'GeoPixel', 'referring remote sensing image segmentation']",
+2026-11-17T07:55:55.574Z,Google Scholar,3D visual grounding robustness noisy point cloud missing color sparse views,,
+2026-11-17T07:56:04.410Z,Web,"TVR video subtitle moment retrieval ""subtitle only"" ""video only"" ablation missing subtitles robustness",,standard
+2026-11-17T07:56:04.822Z,Web,modality dropout audio-visual temporal grounding robustness missing audio video LLM 2025,,extended
+2026-11-17T07:56:27.345Z,Google Scholar,missing modality moment retrieval audio absent inference,,
+2026-11-17T07:56:29.466Z,Google Scholar,audio-visual event localization missing modality,,
+2026-11-17T07:57:06.553Z,Web,"""Moment of Untruth"" negative queries video moment retrieval arXiv",,standard
+2026-11-17T07:57:06.662Z,Web,"""3D visual grounding"" ""point cloud"" noise OR occlusion OR ""missing color"" robustness evaluation ScanRefer Nr3D 2025",,extended
+2026-11-17T07:57:07.140Z,Web,"""Learning to Refuse"" refusal-aware reinforcement fine-tuning hard-irrelevant queries video temporal grounding",,standard
+2026-11-17T07:57:07.694Z,Web,"""VIRO"" neuro-symbolic reasoning verification referring expression comprehension arXiv",,standard
+2026-11-17T07:57:29.177Z,alphaXiv,"Language-guided 3D object grounding with LiDAR, 4D radar or camera under adverse weather, night, sensor failure or missing sensor modality","['3D visual grounding', '4D radar', 'LiDAR', 'adverse weather', 'sensor failure']",
+2026-11-17T07:57:30.282Z,alphaXiv,"3D visual grounding or 3D referring segmentation from sparse views, few images, or single view without full scene reconstruction or depth","['3D visual grounding', 'sparse views', 'depth-free', 'single view']",
+2026-11-17T07:57:43.560Z,Web,arXiv WildRefer 3D Object Localization in Large-Scale Dynamic Scenes Multi-modal Visual Data Natural Language,,standard
+2026-11-17T07:57:44.135Z,Web,"arXiv ""Language Prompt for Autonomous Driving"" NuPrompt PromptTrack",,standard
+2026-11-17T07:57:44.717Z,Web,arXiv Talk2BEV Language-enhanced Bird's-eye View Maps for Autonomous Driving,,standard
+2026-11-17T07:57:45.320Z,Web,arXiv Rotated Multi-Scale Interaction Network for Referring Remote Sensing Image Segmentation RMSIN,,standard
+2026-11-17T07:57:49.740Z,Web,"""moment retrieval"" OR ""temporal grounding"" corrupted videos Gaussian noise blur compression robustness evaluation Charades-STA QVHighlights",,extended
+2026-11-17T07:57:54.213Z,Web,"arXiv ""Medical Phrase Grounding with Region-Phrase Context Contrastive Alignment"" MedRPG",,standard
+2026-11-17T07:57:54.310Z,Web,"""SUN-Spot"" RGB-D dataset spatial referring expressions Mauceri arXiv",,standard
+2026-11-17T07:57:57.369Z,Web,"""audio-visual event localization"" ""missing modality"" OR ""modality missing"" OR ""incomplete modalities""",,extended
+2026-11-17T07:57:57.961Z,Web,egocentric moment localization missing audio modality test-time Ego4D natural language query audio,,standard
+2026-11-17T07:58:16.189Z,Google Scholar,uncertainty calibration visual grounding referring expression comprehension,,
+2026-11-17T07:58:16.716Z,Web,confidence calibration multimodal LLM visual grounding bounding box uncertainty quantification,,extended
+2026-11-17T07:58:24.862Z,Web,"GeoGround ""Unified Large Vision-Language Model for Remote Sensing Visual Grounding"" accepted conference journal",,extended
+2026-11-17T07:58:25.451Z,Web,"""MAIRA-2"" ""Grounded Radiology Report Generation"" published journal OR proceedings Bannur",,extended
+2026-11-17T07:58:28.692Z,Web,Grounding DINO OWL-ViT calibration expected calibration error open-vocabulary detection confidence,,standard
+2026-11-17T07:58:29.021Z,Web,uncertainty-aware referring image segmentation OR 3D visual grounding uncertainty estimation paper,,standard
+2026-11-17T07:58:29.637Z,Web,GUI grounding uncertainty calibration abstention click coordinates confidence,,standard
+2026-11-17T07:58:43.716Z,Web,uncertainty estimation audio-visual segmentation OR sound source localization calibrated confidence,,standard
+2026-11-17T07:58:44.467Z,Web,"""selective prediction"" OR ""risk-coverage"" grounding localization referring abstain",,standard
+2026-11-17T07:58:45.068Z,Web,phrase grounding uncertainty probabilistic embeddings ambiguity multiple hypotheses referring expression,,standard
+2026-11-17T07:58:56.080Z,alphaXiv,"robustness benchmark for 3D large language models or point cloud language models under point cloud corruptions, perturbations, noise, dropout, occlusion","['3D-LLM', 'point cloud', 'corruption', 'robustness benchmark']",
+2026-11-17T07:58:56.632Z,Web,WaterVG waterway visual grounding mmWave radar adverse weather night evaluation,,standard
+2026-11-17T07:58:59.814Z,Web,"""Described Spatial-Temporal Video Detection"" arXiv zero targets",,standard
+2026-11-17T07:59:00.198Z,Web,"referring multi-object tracking expressions with no target ""zero"" objects negative expressions dataset Refer-KITTI false positive",,standard
+2026-11-17T07:59:30.525Z,Web,video moment retrieval degraded video low-light adverse conditions noisy video robust temporal grounding paper,,standard
+2026-11-17T07:59:31.267Z,Web,"temporal grounding benchmark ""rephrased queries"" OR ""query variations"" OR ""paraphrased queries"" video LLM robustness IoU 2026",,standard
+2026-11-17T08:00:22.505Z,Web,HAMMER Harnessing MLLM Cross-Modal Integration Intention-Driven 3D Affordance Grounding CVPR 2026 openaccess,,standard
+2026-11-17T08:00:23.363Z,Web,MVGGT Multimodal Visual Geometry Grounded Transformer Multiview 3D Referring Expression Segmentation CVPR 2026,,standard
+2026-11-17T08:00:27.170Z,Web,"""3D-GRAND"" million-scale dataset 3D-LLMs better grounding less hallucination arXiv",,standard
+2026-11-17T08:00:33.161Z,alphaXiv,"confidence calibration of open-vocabulary object detectors (e.g. Grounding DINO, OWL-ViT, YOLO-World, GLIP): expected calibration error, miscalibration analysis, post-hoc calibration","['open-vocabulary object detection', 'calibration', 'Grounding DINO', 'OWL-ViT', 'YOLO-World']",
+2026-11-17T08:00:33.980Z,Web,"""open-vocabulary"" object detection ""calibration"" ECE study arXiv detectors overconfident novel classes",,extended
+2026-11-17T08:01:10.242Z,Web,"Kueppers ""Multivariate Confidence Calibration for Object Detection"" CVPR workshops 2020",,standard
+2026-11-17T08:01:22.820Z,alphaXiv,"uncertainty estimation, confidence calibration or conformal prediction for 3D visual grounding, spatio-temporal video grounding, referring video object segmentation, or reasoning segmentation with multimodal LLMs","['3D visual grounding', 'reasoning segmentation', 'referring video object segmentation', 'uncertainty', 'calibration', 'conformal']",
+2026-11-17T08:01:23.443Z,Web,conformal risk control segmentation masks text-prompted OR language-conditioned OR open-vocabulary segmentation guarantee,,standard
+2026-11-17T08:01:25.273Z,Web,"""Talk2PC"" LiDAR radar 3D visual grounding Guan journal 2025",,standard
+2026-11-17T08:01:25.494Z,Web,"""LidaRefer"" outdoor 3D visual grounding Baek Oh journal",,standard
+2026-11-17T08:01:51.249Z,Web,"""GeoGround"" Zhou Lan Li remote sensing visual grounding refGeo AAAI 2026 OR ICCV 2025 OR TGRS OR ISPRS OR NeurIPS 2025",,standard
+2026-11-17T08:02:07.743Z,Web,"""Watch and Listen: Understanding Audio-Visual-Speech Moments with Multimodal LLM"" neurips.cc",,standard
+2026-11-17T08:02:20.774Z,alphaXiv,"Do 3D vision-language benchmarks like ScanRefer, ReferIt3D Nr3D/Sr3D allow language-only or blind baselines to succeed? Shortcuts, view-dependence bias, annotation noise, evaluation flaws, 3D-LLMs performing similarly without 3D input","['ScanRefer', 'Nr3D', 'Sr3D', 'blind baseline', '3D-LLM', 'evaluation']",
+2026-11-17T08:02:21.380Z,Web,3D visual grounding benchmark language-only baseline bias Nr3D Sr3D ScanRefer shortcut analysis,,standard
+2026-11-17T08:02:42.905Z,Google Scholar,referring video object segmentation expressions referring to nonexistent objects no-target hallucination,,
+2026-11-17T08:02:55.756Z,alphaXiv,"3D visual grounding or 3D-LLMs under modality conflict: point cloud and multi-view images disagree, or the text description contradicts the 3D scene (false premise)","['3D visual grounding', '3D-LLM', 'modality conflict', 'false premise', 'point cloud', 'multi-view images']",
+2026-11-17T08:02:57.010Z,alphaXiv,"Audio-visual temporal grounding or video moment retrieval when audio, speech or subtitles conflict with or are misaligned with the visual stream (counterfactual or mismatched audio)","['audio-visual conflict', 'temporal grounding', 'misaligned audio', 'subtitles', 'counterfactual audio']",
+2026-11-17T08:03:08.224Z,Web,"""P$^3$-VLM"" OR ""P3-VLM"" point-based alternative grounded 3D vision-language models NeurIPS 2026",,standard
+2026-11-17T08:03:11.717Z,Web,"""referring video"" segmentation hallucination ""non-existent"" OR ""nonexistent"" objects benchmark robustness score 2025",,extended
+2026-11-17T08:03:12.991Z,alphaXiv,"Video grounding (spatio-temporal tubes, referring tracking, MLLM video grounding) where the queried object may be absent and the model must reject or output nothing","['spatio-temporal video grounding', 'referring multi-object tracking', 'no target', 'rejection', 'hallucination']",
+2026-11-17T08:03:25.391Z,Web,"""Text-Guided Graph Neural Networks for Referring 3D Instance Segmentation"" AAAI 2021",,standard
+2026-11-17T08:03:49.349Z,Web,"""Exploring Fine-Grained Image-Text Alignment for Referring Remote Sensing Image Segmentation"" IEEE Transactions on Geoscience and Remote Sensing doi",,standard
+2026-11-17T08:03:49.885Z,Web,"""Cross-Modal Bidirectional Interaction Model for Referring Remote Sensing Image Segmentation"" IEEE doi 2025",,standard
+2026-11-17T15:49:58.837Z,Web,"""SAT: 2D Semantics Assisted Training for 3D Visual Grounding"" doi 10.1109/ICCV48922.2021",,standard
+2026-11-17T15:49:59.406Z,Web,"""Multi-View Transformer for 3D Visual Grounding"" ieeexplore 10.1109/CVPR52688.2022",,standard
+2026-11-17T15:52:38.258Z,Web,Chat-Scene Bridging 3D Scene and Large Language Models with Object Identifiers NeurIPS 2024 proceedings,,standard
+2026-11-17T15:53:33.140Z,Web,"""Empowering 3D Visual Grounding with Reasoning Capabilities"" ECCV 2024 ecva",,standard
+2026-11-17T15:54:00.646Z,Web,"""Language-Guided Progressive Attention for Visual Grounding in Remote Sensing Images"" IEEE TGRS",,standard
+2026-11-17T15:55:19.999Z,Web,"LPVA ""progressive attention"" visual grounding remote sensing Ke Li Di Wang TGRS 2024 doi 10.1109/TGRS.2024",,standard
+2026-11-17T15:56:26.459Z,Google Scholar,GeoGround: A Unified Large Vision-Language Model for Remote Sensing Visual Grounding,,
+2026-11-17T15:56:26.969Z,Google Scholar,MAIRA-2: Grounded Radiology Report Generation Bannur,,
+2026-11-17T15:56:53.492Z,Web,"""Language-Guided Progressive Attention for Visual Grounding in Remote Sensing Images"" pdf",,standard
+2026-11-17T15:57:01.825Z,Web,CityRefer Geography-aware 3D Visual Grounding Dataset on City-scale Point Cloud Data NeurIPS 2023 Datasets and Benchmarks proceedings,,standard
+2026-11-17T16:00:03.139Z,Web,"""Correlation-Guided Query-Dependency Calibration"" video temporal grounding CG-DETR accepted",,standard
+2026-11-17T16:02:56.642Z,Web,"""Both-or-Neither"" counterfactual joint-evidence auditing audio-visual event localization",,standard
+2026-11-17T16:02:59.494Z,Web,"""Beyond Uncertainty: Evidential Deep Learning for Robust Video Temporal Grounding"" accepted",,standard
+2026-11-17T16:02:59.793Z,Web,"""Knowledge-Preserved Model Tuning in Null-Space for Robust Spatio-Temporal Video Grounding"" ICME 2026",,standard
+2026-11-17T16:03:23.750Z,Web,"ecva.net ECCV 2024 ""VISA: Reasoning Video Object Segmentation via Large Language Models""",,standard
+2026-11-17T16:03:41.091Z,Web,"""Investigating Query-Insensitive Behavior in Spatio-Temporal Video Grounding""",,standard
+2026-11-17T16:04:02.322Z,Web,"""Towards Unified Vision-Language Models with Incomplete Multi-Modal Inputs"" AAAI 2026 ojs.aaai.org",,standard
+2026-11-17T16:04:04.953Z,Web,Juanola Haro Fuentes ICASSP 2025 visual sound source localization negative audio critical assessment,,standard
+2026-11-17T16:04:05.501Z,Web,LanguageRefer spatial-language model 3D visual grounding CoRL 2021 viewpoint annotation language-only,,standard
+2026-11-17T16:04:22.654Z,Web,"proceedings.neurips.cc 2024 ""OMG-LLaVA"" OR ""VisionLLM v2"" OR ""CogVLM: Visual Expert for Pretrained Language Models""",,standard
+2026-11-17T16:04:23.408Z,Web,"""Text4Seg"" OR ""SegLLM: Multi-round Reasoning Segmentation"" ICLR 2025 proceedings.iclr.cc",,standard
+2026-11-17T16:04:24.156Z,Web,"""Ferret-v2"" COLM 2024 OR ""GroundingGPT"" ACL 2024 aclanthology",,standard
+2026-11-17T16:04:24.759Z,Web,"""Rex-Thinker"" OR ""UniVG-R1"" NeurIPS 2025 accepted",,standard
+2026-11-17T16:05:03.765Z,Web,"ecva.net ECCV 2024 ""PSALM: Pixelwise SegmentAtion with Large Multi-Modal Model"" OR ""SAM4MLLM""",,standard
+2026-11-17T16:05:04.457Z,Web,"""Seg-Zero"" Reasoning-Chain Guided Segmentation Cognitive Reinforcement accepted venue 2025 OR 2026",,standard
+2026-11-17T16:05:05.401Z,Web,"""Shikra"" referential dialogue OR ""Qwen-VL: A Versatile Vision-Language Model"" OR ""u-LLaVA"" OR ""LISA++"" published conference proceedings",,standard
+2026-11-17T16:05:05.549Z,Web,"""Does Your 3D Encoder Really Work"" 2D VLMs meets 3D VLMs",,standard
+2026-11-17T16:05:06.147Z,Web,"""VLM-R1"" Stable Generalizable R1-style accepted conference OR ""Detect Anything via Next Point Prediction"" Rex-Omni accepted",,standard
+2026-11-17T16:05:28.027Z,Web,3D visual grounding false premise nonexistent object misleading description 3D-LLM hallucination benchmark point cloud,,extended
+2026-11-17T16:05:28.819Z,Web,audio-visual misalignment counterfactual audio swap temporal grounding moment retrieval robustness mismatched audio video LLM,,standard
+2026-11-17T16:06:50.058Z,Web,"openreview COLM 2024 ""Ferret-v2: An Improved Baseline for Referring and Grounding with Large Language Models""",,standard
+2026-11-17T16:06:50.608Z,Web,"""Text4Seg: Reimagining Image Segmentation as Text Generation"" proceedings.iclr.cc 2025",,standard
+2026-11-17T16:06:51.184Z,Web,"""SAM4MLLM"" ECCV 2024 ecva OR Springer 10.1007/978-3-031",,standard
+2026-11-17T16:07:18.929Z,Web,"subtitles contradict visual content video grounding OR moment retrieval ""subtitle"" misleading OR inconsistent OR conflicting benchmark",,standard
+2026-11-17T16:07:23.239Z,Web,adversarial perturbation attack on video temporal grounding model OR video-LLM timestamp localization OR moment retrieval vulnerability 2025 2026,,extended
+2026-11-17T16:07:23.840Z,Web,adversarial attack 3D large language model grounding Chat-3D LL3DA LEO 3D-VisTA robustness bounding box,,extended
+2026-11-17T16:07:34.265Z,Web,"""MiniGPT-v2"" large language model unified interface vision-language multi-task learning published venue",,standard
+2026-11-17T16:07:34.865Z,Web,"""u-LLaVA: Unifying Multi-Modal Tasks via Large Language Model"" ECAI OR conference 2024",,standard
+2026-11-17T16:07:35.715Z,Web,"""Rex-Thinker"" Jiang 2025 grounded object referring chain-of-thought NeurIPS OR ICLR OR CVPR 2026",,standard
+2026-11-17T16:07:37.844Z,Web,"""Sneak"" synonymous sentences-aware adversarial attack natural language video localization arXiv",,standard
+2026-11-17T16:07:38.336Z,Web,"""Manipulating the Bounding Box"" multimodal controlled backdoor attacks 3D visual grounding",,standard
+2026-11-17T16:08:17.954Z,Web,grounded video question answering temporal evidence benchmark answer-grounding consistency NExT-GQA CG-Bench ReXTime V-STaR,,standard
+2026-11-17T16:08:18.972Z,Web,"""Video Activity Localisation with Uncertainties in Temporal Boundary"" ECCV 2022 ecva",,standard
+2026-11-17T16:08:19.225Z,alphaXiv,"Video reasoning models or benchmarks where answers must cite temporal or spatio-temporal evidence (timestamps, boxes, tubes) and the cited evidence is scored or verified against ground truth","['grounded video question answering', 'temporal evidence', 'spatio-temporal evidence', 'evidence grounding reward']",
+2026-11-17T16:08:36.655Z,alphaXiv,"3D scene or audio-visual question answering / reasoning where the model must also localize the supporting evidence (3D boxes of answer-related objects, sounding regions, temporal segments) and that evidence is evaluated","['3D question answering', 'grounded reasoning', '3D visual grounding', 'audio-visual question answering', 'evidence']",
+2026-11-17T16:09:01.758Z,Web,"3D question answering grounded answer objects bounding box evidence evaluated ScanQA ""answer grounding"" OR ""grounded reasoning"" 3D-LLM chain-of-thought boxes benchmark 2025",,standard
+2026-11-17T16:09:05.750Z,Web,backdoor attacks on 3D visual grounding models multimodal controlled trigger bounding box 2025,,extended
+2026-11-17T16:09:37.540Z,alphaXiv,3D scene reasoning or 3D question answering methods/benchmarks that require explicit grounded evidence (3D boxes/objects per reasoning step) and evaluate answer-evidence consistency or grounding of the rationale,"['3D scene', 'grounded chain-of-thought', '3D question answering', '3D-LLM', 'evidence boxes']",
+2026-11-17T16:10:35.315Z,Web,"openaccess.thecvf.com CVPR 2026 ""V-STaR"" Video-LLMs Spatio-Temporal Reasoning Cheng",,standard
+2026-11-17T16:10:35.919Z,Web,"proceedings.iclr.cc ""CG-Bench: Clue-grounded Question Answering Benchmark for Long Video Understanding""",,standard
+2026-11-17T16:10:36.555Z,Web,"""ReXTime"" ""A Benchmark Suite for Reasoning-Across-Time in Videos"" NeurIPS 2024 Datasets and Benchmarks proceedings",,standard
+2026-11-17T16:13:18.938Z,Web,"""SceneCOT"" ICLR 2026 proceedings.iclr.cc OR openreview grounded chain-of-thought 3D scenes",,standard
+2026-11-17T16:13:19.346Z,Web,"""Open-o3 Video"" grounded video reasoning explicit spatio-temporal evidence accepted conference 2026",,standard
+2026-11-17T16:14:08.273Z,Google Scholar,grounded video question answering temporal evidence verification benchmark,,
+2026-11-17T16:16:10.981Z,Web,"backdoor OR adversarial attack ""sound source localization"" OR ""audio-visual localization"" OR ""audio-visual segmentation"" model fooled localization map",,standard
+2026-11-17T16:16:11.225Z,Web,"adversarial attack natural language video localization OR ""video grounding"" OR ""spatio-temporal video grounding"" robustness attack query video",,standard
+2026-11-17T16:24:02.801Z,Web,"uMedGround ""Uncertainty-aware Medical Diagnostic Phrase Identification and Grounding"" journal published",,standard
+2026-11-17T16:24:03.190Z,Web,"""SafeGround"" GUI grounding uncertainty calibration accepted conference 2026",,standard
+2026-11-17T16:25:54.905Z,Web,"""Evidential learning for Uncertainty-Aware Video Temporal Grounding and Rejection"" Xia",,standard
+2026-11-17T16:27:35.664Z,alphaXiv,"mechanistic or causal interpretability of visual grounding in multimodal LLMs: activation patching, attention knockout, ablating attention heads or visual tokens and measuring referring expression comprehension accuracy or box/coordinate output; how MLLMs produce bounding box coordinates","['mechanistic interpretability', 'visual grounding', 'activation patching', 'attention heads', 'referring expression comprehension', 'bounding box']",
+2026-11-17T16:27:36.364Z,Web,"Cao ""Emergent Pixel Grounding in Large Multimodal Models Without Grounding Supervision"" conference",,standard
+2026-11-17T16:28:19.753Z,Web,explainability referring expression comprehension OR referring image segmentation model explanation attribution analysis TransVG LAVT what do grounding models attend,,standard
+2026-11-17T16:28:19.890Z,Web,interpretability 3D large language model grounding attention analysis OR audio-visual LLM interpretability sound source localization attention heads,,extended
+2026-11-17T16:28:37.912Z,alphaXiv,"interpretability or attention analysis of 3D large language models for 3D visual grounding, or of audio-visual LLMs / audio-visual models for sound source localization and segmentation; also explanation methods for referring image segmentation models","['3D-LLM', '3D visual grounding', 'interpretability', 'audio-visual', 'sound source localization', 'referring image segmentation']",
+2026-11-17T16:28:38.455Z,Google Scholar,activation patching visual grounding referring expression attention heads causal,,
+2026-11-17T16:31:06.208Z,Web,"3D-LLM interpretability probing point cloud tokens 3D visual grounding attention knockout OR ablation analysis ""3D"" multimodal LLM mechanistic",,standard
+2026-11-17T16:31:06.748Z,Web,"""Mechanisms of Object Localization in Vision-Language Models"" CVPR 2026 openaccess",,standard
+2026-11-17T16:34:02.166Z,Web,"""Knowing Your Target"" Target-Aware Transformer Spatio-Temporal Video Grounding proceedings.iclr.cc 2025",,standard
+2026-11-17T16:35:23.927Z,Web,uncertainty estimation referring expression comprehension bounding box calibration visual grounding,,standard
+2026-11-17T16:35:26.050Z,alphaXiv,"Work that calibrates or estimates the uncertainty of localisation outputs (boxes, masks, temporal intervals, 3D boxes) for language-query-conditioned grounding: calibration of referring expression comprehension/segmentation, uncertainty-aware temporal grounding or 3D visual grounding, conformal prediction or risk-coverage selective prediction for grounding, localisation-aware calibration metrics for MLLM grounding","['visual grounding', 'calibration', 'uncertainty', 'referring expression comprehension', 'conformal prediction', 'selective prediction', 'moment retrieval', '3D visual grounding']",
+2026-11-17T16:36:08.693Z,Web,"conformal prediction referring expression OR ""visual grounding"" OR ""temporal grounding"" coverage guarantee bounding box interval 2025 2026",,extended
+2026-11-17T16:36:10.551Z,alphaXiv,"Uncertainty-aware or calibrated grounding models whose localisation output (temporal interval, mask, 3D box, sounding-region mask) comes with an uncertainty estimate or calibrated confidence, in temporal grounding, referring video segmentation, audio-visual segmentation, sound source localisation or 3D visual grounding","['uncertainty', 'temporal sentence grounding', 'audio-visual segmentation', 'referring video object segmentation', '3D visual grounding', 'confidence calibration']",
+2026-11-17T16:36:31.167Z,alphaXiv,"Do multimodal LLMs that output bounding boxes for referring expressions know when their boxes are wrong? Confidence estimation, calibration (ECE against IoU correctness) or selective prediction / abstention with risk-coverage curves for MLLM grounding outputs","['MLLM', 'visual grounding', 'confidence', 'calibration', 'bounding box', 'IoU', 'GUI grounding']",
+2026-11-17T16:36:31.821Z,Web,"""uncertainty"" ""referring image segmentation"" OR ""referring expression segmentation"" pixel-wise uncertainty calibrated mask",,standard
+2026-11-17T16:36:51.555Z,Web,"""temporal grounding"" OR ""moment retrieval"" uncertainty boundary calibration evidential CVPR OR ICCV OR ECCV OR AAAI OR ""ACM MM"" predicted interval confidence",,extended
+2026-11-17T16:36:52.205Z,Web,"""3D visual grounding"" uncertainty OR calibration OR ""expected calibration error"" ScanRefer confidence",,standard
+2026-11-17T16:37:15.050Z,alphaXiv,"Mechanistic or causal interpretability of visual grounding: work that intervenes on model internals (activation patching, causal tracing, attention knockout, head or neuron ablation, steering) and measures the effect on the predicted bounding box, mask, or which object is grounded, in referring expression comprehension/segmentation models or grounding multimodal LLMs","['activation patching', 'causal tracing', 'attention knockout', 'visual grounding', 'referring expression comprehension', 'mechanistic interpretability', 'bounding box']",
+2026-11-17T16:37:15.803Z,Web,"activation patching OR ""attention knockout"" OR ""head ablation"" visual grounding MLLM bounding box localization mechanistic interpretability referring expression",,extended
+2026-11-17T16:37:31.117Z,alphaXiv,"Interpretability studies that intervene on internals (ablating attention heads, patching activations, steering representations) of video LLMs, temporal grounding models, 3D LLMs or audio-visual LLMs and measure the effect on predicted timestamps/temporal intervals, 3D boxes or sounding-object localisation","['Video-LLM', 'temporal grounding', '3D-LLM', 'audio-visual LLM', 'interpretability', 'attention heads', 'ablation', 'steering']",
+2026-11-17T16:37:31.768Z,Web,"""grounding heads"" OR ""localization heads"" ablation RefCOCO accuracy drop vision-language model attention heads causal",,standard
+2026-11-17T16:39:09.517Z,Web,"""Uncertainty-Aware Medical Diagnostic Phrase Identification and Grounding"" abstract",,standard
+2026-11-17T16:39:10.120Z,Web,"HyperClick ""reliable GUI grounding"" uncertainty calibration",,standard
+2026-11-17T16:41:35.289Z,alphaXiv,"Interpretability work on referring segmentation models, open-set grounding detectors (e.g. Grounding DINO), segmentation MLLMs (LISA-style [SEG] token) or 3D-LLMs that uses causal interventions (ablating tokens or heads, patching, steering features) and reports how the predicted mask, box, or selected object changes","['referring segmentation', '3D-LLM', 'Grounding DINO', 'interpretability', 'causal intervention', 'attention knockout', 'SAE steering']",
+2026-11-17T16:41:36.144Z,Web,"video LLM temporal grounding interpretability timestamps attention heads ablation intervention ""temporal grounding"" mechanism analysis 2026",,extended
+2026-11-17T23:20:36.576Z,Web,URVOS Unified Referring Video Object Segmentation Network Large-Scale Benchmark ECCV 2020 pdf,,standard
+2026-11-17T23:25:49.561Z,Web,"""Language-Guided Progressive Attention for Visual Grounding in Remote Sensing Images"" LPVA",,standard
+2026-11-17T23:26:01.440Z,Web,LPVA Li Wang Xu Zhong Wang TGRS 2024 remote sensing visual grounding progressive attention multi-level feature enhancement OPT-RSVG DIOR-RSVG abstract,,standard
+2026-11-17T23:28:45.854Z,Web,"""Thinking Inside Uncertainty"" ""Diverse Temporal Grounding"" arXiv DMRNet",,standard

@@ -1,0 +1,49 @@
+id,key,verdict,correct_value_or_label,evidence
+1,liu2023gres,MATCH,,arXiv:2306.00968v1 PDF Table 5 (Comparison on gRefCOCO); row 'ReLA (ours)'; col val/gIoU = 63.60 (cIoU 62.42). Backbone Swin-B+BERT per Table 7 row 'ReLA (ours) Swin-B BERT'.
+2,deng2021transvg,MATCH,,"arXiv:2104.08541v4 PDF Table 2; row 'TransVG (ours) ResNet-101'; col RefCOCO val = 81.02 (top-1 accuracy %). Released-code row (80.83) not used, correctly."
+3,hu2023beyond,MATCH,,"arXiv:2308.13853v1 PDF Table 2 (Ref-ZOM); row 'DMMI (Ours)'; col oIoU = 68.77 (mIoU 68.21, Acc 87.02). Table names no split; Sec.4 states Ref-ZOM has only train/test, text says Swin-B encoder used."
+4,ding2026grex,MATCH,,arXiv:2601.05244v1 PDF Table 10 (GRES no-target results on gRefCOCO); row 'ReLA'; col val/N-acc. = 56.29 (T-acc 96.56).
+5,hu2023beyond,MATCH,,arXiv:2308.13853v1 PDF Table 1 (oIoU); row 'DMMI (Ours) Swin-B'; col RefCOCO test A = 77.13.
+6,li2021referring,MATCH,,"arXiv:2106.03089v2 PDF Table 1 (REC); row 'Ours RN101, Pretrain None, Multi-task yes'; col RefCOCO testA = 85.59 (pretrained Ours* = 88.73 not used, correctly)."
+7,xiao2024oneref,MATCH,,arXiv:2410.08021v2 PDF Table 1 (single-dataset fine-tuning); row 'OneRef-L (ours) BEiT3-L'; col RefCOCO+ val = 87.98. Note: 'extra pre-training data: no' means no grounding intermediate pre-training; backbone BEiT3 itself is VL-pretrained.
+8,li2021referring,MATCH,,"arXiv:2106.03089v2 PDF Table 1 (REC); row 'Ours RN101, None, multi-task'; col RefCOCO testB = 76.57."
+9,chen2023minigptv2,MATCH,,arXiv:2310.09478v3 PDF Table 4 (REC); row 'Ours (7B)-chat'; col RefCOCO val = 88.06 (non-chat 'Ours (7B)' = 88.69).
+10,zou2023xdecoder,MATCH,,"arXiv:2212.11270v1 PDF Table 1; row 'X-Decoder (B)'; col g-Ref cIoU '62.4 | 64.5' where a|b = pretrain|finetune, so finetuned = 64.5. Table does not name split; Sec.4.1 says RefCOCOg UMD val is held out, consistent with 'val (UMD)'."
+11,liu2024groundingdino,MATCH,,"arXiv:2303.05499v5 PDF p.12 Table 5 (top-1 acc REC); row 'Grounding DINO L (Ours)* Swin-L, O365,OI,GoldG,Cap4M,COCO,RefC, fine-tuned'; col RefCOCO testB = 88.24."
+12,xiang2025advancing,MATCH,,arXiv:2507.16213v1 PDF Table 4 (referring segmentation); row 'MVP-LM'; col RefCOCOg val(U) = 75.1. Metric cIoU per 'Evaluation Metrics' paragraph; 1.3B size per Table 5.
+13,bai2023qwenvl,MATCH,,"arXiv:2308.12966v3 PDF Table 6 (REC); row 'Qwen-VL-7B' (Generalist); col RefCOCO test-B = 85.34 (Chat variant 84.51 not used, correctly)."
+14,xia2024gsva,MATCH,,"arXiv:2312.10103v3 PDF p.7 Table 2 (RES, cIoU); row 'GSVA-Vicuna-7B' (non-(ft)); col RefCOCO (UNC) Val. = 76.4 ((ft) row = 77.2). Caption: (ft) = finetuned on joint RES training set, so non-ft label is correct."
+15,xia2024gsva,MATCH,,arXiv:2312.10103v3 PDF p.6 Table 1 (GRES on gRefCOCO); row 'GSVA-Vicuna-7B (ft)'; col Validation Set cIoU = 63.29 (gIoU 66.47).
+16,wang2024cogvlm,MATCH,,arXiv:2311.03079v2 PDF Table 3 (REC & grounded VQA); row 'CogVLM-Grounding'; col RefCOCO+ val = 88.68.
+17,bai2024one,MATCH,,"arXiv:2409.19603v1 PDF Table 2 (MeViS); row 'VideoLISA-3.8B (Post-optimization)'; col J&F = 44.4 (J 41.3, F 47.6). Sec 5.2.2: evaluated on MeViS validation set."
+18,zhang2020vidstg,MATCH,,arXiv:2001.06891v3 PDF Table 2 (VidSTG); row 'STGRN'; col Interrogative Sentence Grounding vIoU@0.3 = 21.10%.
+19,qian2024momentor,MATCH,,arXiv:2402.11435v2 PDF Table 3 (temporal grounding); row 'Momentor (7B)'; col ActivityNet-Captions R@0.5 = 23.0. Header prints 'R@0.5' (recorded as R1@0.5; same quantity); paper describes zero-shot evaluation.
+20,zheng2025villa,MATCH,,"arXiv:2407.14500v3 PDF Table 2 (RVOS); row 'ViLLa'; col MeViS J&F = 49.4 (J 46.5, F 52.3)."
+21,moon2023query,MATCH,,arXiv:2303.13874v1 PDF Table 3 (Charades); row 'Ours SF+C' (SlowFast+CLIP); col R1@0.5 = 57.31 (R1@0.7 32.55).
+22,moon2023correlation,MATCH,,"arXiv:2311.08835v4 PDF Table 2 (moment retrieval, SlowFast+CLIP); row 'CG-DETR'; col Charades-STA R0.5 = 58.4."
+23,jin2022embracing,MATCH,,arXiv:2209.13306v2 PDF Table 1 (VidSTG test set); row 'STCAT (Ours)'; col Declarative m_vIoU = 33.14. ResNet-101 + RoBERTa per Sec 4 implementation details.
+24,tang2022hcstvg,MATCH,,"arXiv:2011.05049v2 PDF Table III (HC-STVG); row 'STGVT' (full, with pretraining; w/o pretraining = 17.46%); col m_vIoU = 18.15%."
+25,wang2025sam2love,MATCH,,"CVPR 2025 open-access PDF Table 1 (Ref-AVS); row 'SAM2-LOVE (ours)'; col Unseen (%) F = 72.3 (J 66.5, J&F 69.4)."
+26,radman2025tsam,MATCH,,CVPR 2025 open-access PDF Table 1 (Ref-AVS); row 'TSAM (Ours)'; col Seen F = 0.568 (J 43.43%).
+27,radman2025tsam,MATCH,,CVPR 2025 open-access PDF Table 1 (Ref-AVS); row 'TSAM (Ours)'; col Unseen F = 0.664 (J 54.58%).
+28,chen2024cpm,MATCH,,"arXiv:2407.05358v3 PDF Table 3 (VPO test sets, original resolution, ResNet50); row 'CPM'; col VPO (MSMI) mIoU = 60.55 (F 75.58)."
+29,ma2024stepping,MATCH,,arXiv:2407.11820v3 PDF Table 1 (AVSBench); row 'AAVS (Ours)'; col AVSS F-score = 53.2* (* = uses Stepping Stones strategy; mIoU 48.5*).
+30,chen2024unraveling,MATCH,,"arXiv:2304.02970v7 PDF Table 1 (AVSBench, 224x224, ImageNet-pretrained D-ResNet50); row 'Ours'; col AVSBench-Object (SS) J = 78.78 (J&F 83.84). COCO-pretrained row (78.72) not used, correctly."
+31,zhou2022avs,MATCH,,arXiv:2207.05042v3 PDF Table 3 (comparison with related tasks); col 'AVS (ours) ResNet50'; row MJ / S4 = .728 (PVT-v2 = .787).
+32,wang2024prompting,MATCH,,arXiv:2309.07929v3 PDF Table 1 (AVS-Benchmarks); row 'GAVS (ours) VGGish / ViT-Base'; col V1S mIoU(%) = 80.06 (F 0.902).
+33,huang2022multiview,MATCH,,arXiv:2204.02174v1 PDF Table 2 (Performance on Sr3D); row 'Ours' (Extra: None); col Overall = 64.5%±0.1%.
+34,li2025seeground,MATCH,,"arXiv:2412.04383v2 PDF Table 1 (ScanRefer validation set); row 'SeeGround, Zero-Shot, Qwen2-VL-72b'; col Multiple Acc@0.5 = 30.0 (Overall Acc@0.5 39.4)."
+35,zheng2025video3dllm,MATCH,,arXiv:2412.00493v2 PDF Table 1; row 'Video-3D LLM (Uniform)'; col Multi3DRef F1@0.25 = 58.0 (F1@0.5 52.7). Appendix Table 11 confirms Multi3DRefer val ALL F1@0.25 = 58.0.
+36,guo2023viewrefer,MATCH,,arXiv:2303.16894v4 PDF Table 2 (ScanRefer); row 'ViewRefer'; col Overall Acc.@0.25 = 41.30% (Acc@0.50 33.66%). Split not named in table.
+37,jia2024sceneverse,MATCH,,arXiv:2401.09340v3 PDF Table 2; row 'Ours (fine-tuned)'; col ScanRefer Acc@0.5 Overall = 48.1 (pre-train only 47.1).
+38,jain2022butd,MATCH,,"arXiv:2112.08879v5 PDF Table 7 (NR3D, GT boxes); row 'BUTD-DETR (ours)'; col Overall (GT) = 54.6."
+39,jain2022butd,MATCH,,"arXiv:2112.08879v5 PDF Table 6 (SR3D, GT boxes); row 'BUTD-DETR (ours)'; col Overall (GT) = 67.0 (also Table 1 SR3D Acc.(GT) 67.0)."
+40,guo2023viewrefer,MATCH,,arXiv:2303.16894v4 PDF Table 1 (Sr3D and Nr3D); row 'ViewRefer'; col Nr3D Overall = 56.0%.
+41,li2023robust,MATCH,,"arXiv:2207.01203v3 PDF Table 1 (R-VOS); row 'R2-VOS, P=yes (pretrained on ref-coco+), V-Swin-T'; col Ref-Youtube-VOS J = 59.6 (J&F 61.3)."
+42,li2023robust,MATCH,,"arXiv:2207.01203v3 PDF Table 2 (R2-VOS task); row 'R2-VOS'; col Robust. Quality R = 51.2 (A 64.5). Sec 5.1: R2-Youtube-VOS extends Ref-Youtube-VOS validation set, ~10 negative expressions per video. Table 2 itself names no backbone."
+43,chen2026avid,MATCH,,arXiv:2604.13593v2 PDF Table 3 (AVID Segment and Full-Video tasks); row 'Qwen3-Omni'; col Full-Video Grounding mIoU = 9.1 (R@0.5 8.3); text repeats 9.1% mIoU.
+44,zhang2023multi3drefer,MATCH,,arXiv:2309.05251v1 PDF Table 5 (ScanRefer); row 'M3DRef-CLIP'; col Acc@0.5 on Test / All = 45.5 (Val All 44.7).
+45,chen2025cgbench,MATCH,,arXiv:2412.12075v1 PDF Table 3 (CG-Bench); row 'GPT-4o-08-06'; col Cred. Eval. mIoU = 5.62.
+46,li2025counterfactual,MATCH,,arXiv:2506.21546v4 PDF Table 1; row 'RobustSeg (Ours)'; col CMS Referring Counterfactual (lower better) = 0.4049 (Factual 0.1062).
+47,xiao2024can,MATCH,,arXiv:2309.01327v2 PDF Table 3 (NExT-GQA test set); row 'Human'; col Acc@GQA = 82.1 (Acc@QA 93.3). Text: human study on 10% of test data.
+48,zhang2023multi3drefer,MATCH,,"arXiv:2309.05251v1 PDF Table 8; row 'M3DRef-CLIP'; col F1@0.5 (Pred boxes) MT = 37.9 (All 38.4). Table 8 names no split; Table 10 ablation (Multi3DRefer val set) gives the same 3D+CLIP pred-box numbers, so val is supported."

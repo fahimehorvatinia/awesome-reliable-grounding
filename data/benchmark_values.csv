@@ -1102,8 +1102,8 @@ other,ReXTime,mini-test (300),Accuracy@IoU>=0.5,58.51,chen2024rextime,chen2024re
 other,ScanQA,test w/ objects,EM@1,23.45,azuma2022scanqa,azuma2022scanqa,"specialist, no extra grounding pre-training",ScanQA model,arXiv:2112.10482v3 Table 3,CVPR 2022,peer-reviewed
 other,ScanQA,test w/ objects,Acc@0.25 (object localisation),25.44,azuma2022scanqa,azuma2022scanqa,"specialist, no extra grounding pre-training",ScanQA model,arXiv:2112.10482v3 Table 6,CVPR 2022,peer-reviewed
 other,ScanQA,test w/ objects,Acc@0.5 (object localisation),15.03,azuma2022scanqa,azuma2022scanqa,"specialist, no extra grounding pre-training",ScanQA model,arXiv:2112.10482v3 Table 6,CVPR 2022,peer-reviewed
-other,Mixed-Quality VidSTG,"test, declarative",m_tIoU,50.81,chen2026knowledge,chen2026knowledge,"specialist, no extra grounding pre-training",NST on CG-STVG,arXiv:2606.03539v1 Table I,arXiv,preprint
-other,Mixed-Quality VidSTG,"test, declarative",m_vIoU,31.06,chen2026knowledge,chen2026knowledge,"specialist, no extra grounding pre-training",NST on CG-STVG,arXiv:2606.03539v1 Table I,arXiv,preprint
+other,Mixed-Quality VidSTG,"test, declarative",m_tIoU,50.81,chen2026knowledge,chen2026knowledge,"specialist, no extra grounding pre-training",NST on CG-STVG,arXiv:2606.03539v1 Table I,ICME 2026,peer-reviewed
+other,Mixed-Quality VidSTG,"test, declarative",m_vIoU,31.06,chen2026knowledge,chen2026knowledge,"specialist, no extra grounding pre-training",NST on CG-STVG,arXiv:2606.03539v1 Table I,ICME 2026,peer-reviewed
 other,ScanRefer,"val, Unique",Acc@0.25,85.76,liu2025seeing,liu2025seeing,"specialist, no extra grounding pre-training","victim EDA, clean (Origin)",CVPR 2025 paper PDF (CVF) Table 1,CVPR 2025,peer-reviewed
 other,ScanRefer,"val, Unique",Acc@0.25,20.61,liu2025seeing,liu2025seeing,"specialist, no extra grounding pre-training","victim EDA, under universal adversarial object attack",CVPR 2025 paper PDF (CVF) Table 1,CVPR 2025,peer-reviewed
 other,ScanRefer,"val, Multiple",Acc@0.25,49.13,liu2025seeing,liu2025seeing,"specialist, no extra grounding pre-training","victim EDA, clean (Origin)",CVPR 2025 paper PDF (CVF) Table 1,CVPR 2025,peer-reviewed

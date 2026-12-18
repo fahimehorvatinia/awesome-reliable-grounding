@@ -1,0 +1,61 @@
+key	title	year	venue	doi	url
+shang2026llm	LLM-Powered Query Expansion for Enhancing Boundary Prediction in Language-Driven Action Localization	2026	IJCV 2026	10.1007/s11263-026-03083-9	https://doi.org/10.1007/s11263-026-03083-9
+xu2024weakly	Towards Weakly Supervised Text-to-Audio Grounding	2024	IEEE TMM 2024 (vol. 26)	10.1109/tmm.2024.3443614	https://arxiv.org/abs/2401.02584
+wang2025sam2love	SAM2-LOVE: Segment Anything Model 2 in Language-aided Audio-Visual Scenes	2025	CVPR 2025	10.1109/cvpr52734.2025.02694	https://openaccess.thecvf.com/content/CVPR2025/html/Wang_SAM2-LOVE_Segment_Anything_Model_2_in_Language-aided_Audio-Visual_Scenes_CVPR_2025_paper.html
+pipoli2025missrag	MissRAG: Addressing the Missing Modality Challenge in Multimodal Large Language Models	2025	ICCV 2025	10.1109/ICCV51701.2025.00308	https://openaccess.thecvf.com/content/ICCV2025/html/Pipoli_MissRAG_Addressing_the_Missing_Modality_Challenge_in_Multimodal_Large_Language_ICCV_2025_paper.html
+lin2025audio	Audio Does Matter: Importance-Aware Multi-Granularity Fusion for Video Moment Retrieval	2025	ACM MM 2025	10.1145/3746027.3754982	https://doi.org/10.1145/3746027.3754982
+jiang2024trex2	T-Rex2: Towards Generic Object Detection via Text-Visual Prompt Synergy	2024	ECCV 2024	10.1007/978-3-031-73414-4_3	https://arxiv.org/abs/2403.14610
+gu2024context	Context-Guided Spatio-Temporal Video Grounding	2024	CVPR 2024		https://openaccess.thecvf.com/content/CVPR2024/html/Gu_Context-Guided_Spatio-Temporal_Video_Grounding_CVPR_2024_paper.html
+roh2022languagerefer	LanguageRefer: Spatial-Language Model for 3D Visual Grounding	2022	CoRL 2021 (PMLR 164, 2022)		https://proceedings.mlr.press/v164/roh22a.html
+deng2023transvg	TransVG++: End-to-End Visual Grounding With Language Conditioned Vision Transformer	2023	IEEE TPAMI 2023 (vol. 45)	10.1109/TPAMI.2023.3296823	https://arxiv.org/abs/2206.06619
+ryu2025seeing	Seeing Speech and Sound: Distinguishing and Locating Audio Sources in Visual Scenes	2025	CVPR 2025	10.1109/cvpr52734.2025.01264	https://openaccess.thecvf.com/content/CVPR2025/html/Ryu_Seeing_Speech_and_Sound_Distinguishing_and_Locating_Audio_Sources_in_CVPR_2025_paper.html
+geng2025longvale	LongVALE: Vision-Audio-Language-Event Benchmark Towards Time-Aware Omni-Modal Perception of Long Videos	2025	CVPR 2025	10.1109/cvpr52734.2025.01766	https://arxiv.org/abs/2411.19772
+gavrilyuk2018actor	Actor and Action Video Segmentation from a Sentence	2018	CVPR 2018	10.1109/cvpr.2018.00624	https://arxiv.org/abs/1803.07485
+liu2025reducing	Reducing Hallucinations in Large Vision-Language Models via Latent Space Steering	2025	ICLR 2025		https://proceedings.iclr.cc/paper_files/paper/2025/hash/b4008025c2182bfe16fcc8566ee14d64-Abstract-Conference.html
+jiang2025detect	Detect Anything via Next Point Prediction	2025	arXiv		https://arxiv.org/abs/2510.12798
+sun2024unveiling	Unveiling and Mitigating Bias in Audio Visual Segmentation	2024	ACM MM 2024	10.1145/3664647.3680802	https://doi.org/10.1145/3664647.3680802
+park2024clip	Can CLIP Help Sound Source Localization?	2024	WACV 2024	10.1109/wacv57701.2024.00561	https://arxiv.org/abs/2311.04066
+luo2022threedsps	3D-SPS: Single-Stage 3D Visual Grounding via Referred Point Progressive Selection	2022	CVPR 2022	10.1109/CVPR52688.2022.01596	https://openaccess.thecvf.com/content/CVPR2022/html/Luo_3D-SPS_Single-Stage_3D_Visual_Grounding_via_Referred_Point_Progressive_Selection_CVPR_2022_paper.html
+han2026hero	HERO: Hierarchical Embedding-Refinement for Open-Vocabulary Temporal Sentence Grounding in Videos	2026	arXiv		https://arxiv.org/abs/2603.06732
+zhu2026ravst	R-AVST: Empowering Video-LLMs with Fine-Grained Spatio-Temporal Reasoning in Complex Audio-Visual Scenarios	2026	AAAI 2026	10.1609/aaai.v40i9.37704	https://doi.org/10.1609/aaai.v40i9.37704
+wu2025number	Number it: Temporal Grounding Videos like Flipping Manga	2025	CVPR 2025	10.1109/cvpr52734.2025.01284	https://openaccess.thecvf.com/content/CVPR2025/html/Wu_Number_it_Temporal_Grounding_Videos_like_Flipping_Manga_CVPR_2025_paper.html
+liu2021referitinrgbd	Refer-it-in-RGBD: A Bottom-up Approach for 3D Visual Grounding in RGBD Images	2021	CVPR 2021	10.1109/CVPR46437.2021.00597	https://arxiv.org/abs/2103.07894
+choudhary2024talk2bev	Talk2BEV: Language-enhanced Bird’s-eye View Maps for Autonomous Driving	2024	ICRA 2024	10.1109/icra57147.2024.10611485	https://arxiv.org/abs/2310.02251
+zhang2020span	Span-based Localizing Network for Natural Language Video Localization	2020	ACL 2020	10.18653/v1/2020.acl-main.585	https://aclanthology.org/2020.acl-main.585/
+chen2023minigptv2	MiniGPT-v2: large language model as a unified interface for vision-language multi-task learning	2023	arXiv		https://arxiv.org/abs/2310.09478
+esmaeilkhani2026angular	Angular Supervision for Visual Object Grounding in Autoregressive Vision-Language Models	2026	arXiv		https://arxiv.org/abs/2610.32220
+moon2023correlation	Correlation-Guided Query-Dependency Calibration for Video Temporal Grounding	2023	arXiv		https://arxiv.org/abs/2311.08835
+xu2023investigating	Investigating Pooling Strategies and Loss Functions for Weakly-Supervised Text-to-Audio Grounding via Contrastive Learning	2023	ICASSP 2023 Workshops (ICASSPW)	10.1109/icasspw59220.2023.10192960	https://doi.org/10.1109/icasspw59220.2023.10192960
+radman2025tsam	TSAM: Temporal SAM Augmented with Multimodal Prompts for Referring Audio-Visual Segmentation	2025	CVPR 2025	10.1109/cvpr52734.2025.02230	https://openaccess.thecvf.com/content/CVPR2025/html/Radman_TSAM_Temporal_SAM_Augmented_with_Multimodal_Prompts_for_Referring_Audio-Visual_CVPR_2025_paper.html
+zhang2025mmmc	Robust Multimodal Large Language Models Against Modality Conflict	2025	ICML 2025 (PMLR 267)		https://proceedings.mlr.press/v267/zhang25dq.html
+liu2025robust	Robust Audio-Visual Segmentation via Audio-Guided Visual Convergent Alignment	2025	CVPR 2025		https://openaccess.thecvf.com/content/CVPR2025/html/Liu_Robust_Audio-Visual_Segmentation_via_Audio-Guided_Visual_Convergent_Alignment_CVPR_2025_paper.html
+park2026hearing	Hearing and Seeing Through CLIP: A Framework for Self-Supervised Sound Source Localization	2026	IJCV 2026 (vol. 134(4))	10.1007/s11263-025-02687-x	https://doi.org/10.1007/s11263-025-02687-x
+owens2018audiovisual	Audio-Visual Scene Analysis with Self-Supervised Multisensory Features	2018	ECCV 2018	10.1007/978-3-030-01231-1_39	https://arxiv.org/abs/1804.03641
+yu2016modeling	Modeling Context in Referring Expressions	2016	ECCV 2016	10.1007/978-3-319-46475-6_5	https://arxiv.org/abs/1608.00272
+bai2025univgr1	UniVG-R1: Reasoning Guided Universal Visual Grounding with Reinforcement Learning	2025	arXiv		https://arxiv.org/abs/2505.14231
+zhang2020vidstg	Where Does It Exist: Spatio-Temporal Video Grounding for Multi-Form Sentences	2020	CVPR 2020	10.1109/cvpr42600.2020.01068	https://arxiv.org/abs/2001.06891
+yan2023uninext	Universal Instance Perception as Object Discovery and Retrieval	2023	CVPR 2023	10.1109/CVPR52729.2023.01471	https://arxiv.org/abs/2303.06674
+lai2024lisa	LISA: Reasoning Segmentation via Large Language Model	2024	CVPR 2024	10.1109/CVPR52733.2024.00915	https://arxiv.org/abs/2308.00692
+mu2024snag	SnAG: Scalable and Accurate Video Grounding	2024	CVPR 2024		https://openaccess.thecvf.com/content/CVPR2024/html/Mu_SnAG_Scalable_and_Accurate_Video_Grounding_CVPR_2024_paper.html
+kang2025localizationheads	Your Large Vision-Language Model Only Needs A Few Attention Heads For Visual Grounding	2025	CVPR 2025	10.1109/CVPR52734.2025.00872	https://openaccess.thecvf.com/content/CVPR2025/html/Kang_Your_Large_Vision-Language_Model_Only_Needs_A_Few_Attention_Heads_CVPR_2025_paper.html
+senocak2018learning	Learning to Localize Sound Source in Visual Scenes	2018	CVPR 2018	10.1109/cvpr.2018.00458	https://arxiv.org/abs/1803.03849
+meng2026openo3	Open-o3-Video: Grounded Video Reasoning with Explicit Spatio-Temporal Evidence	2026	ICML 2026 (PMLR 306)		https://proceedings.mlr.press/v306/meng26e.html
+carion2026sam3	SAM 3: Segment Anything with Concepts	2026	ICLR 2026		https://proceedings.iclr.cc/paper_files/paper/2026/hash/e0982cbc81401df3430ee1ff780dc7a2-Abstract-Conference.html
+wu2024threedgres	3D-GRES: Generalized 3D Referring Expression Segmentation	2024	ACM MM 2024	10.1145/3664647.3680841	https://dl.acm.org/doi/10.1145/3664647.3680841
+liu2025zeroshot	Zero-Shot Referring Expression Comprehension via Vison-Language True/False Verification	2025	arXiv		https://arxiv.org/abs/2509.09958
+liu2023gres	GRES: Generalized Referring Expression Segmentation	2023	CVPR 2023	10.1109/CVPR52729.2023.02259	https://arxiv.org/abs/2306.00968
+bannur2024maira2	MAIRA-2: Grounded Radiology Report Generation	2024	arXiv		https://arxiv.org/abs/2406.04449
+shao2024visual	Visual CoT: Advancing Multi-Modal Language Models with a Comprehensive Dataset and Benchmark for Chain-of-Thought Reasoning	2024	NeurIPS 2024 Datasets and Benchmarks		https://proceedings.neurips.cc/paper_files/paper/2024/hash/0ff38d72a2e0aa6dbe42de83a17b2223-Abstract-Datasets_and_Benchmarks_Track.html
+mohamed2026conformal	Conformal Coverage Guarantees for Any Video Temporal Grounder	2026	arXiv		https://arxiv.org/abs/2608.07434
+ying2025omniavs	Towards Omnimodal Expressions and Reasoning in Referring Audio-Visual Segmentation	2025	ICCV 2025	10.1109/iccv51701.2025.02096	https://arxiv.org/abs/2507.22886
+li2026avsbenchrobust	Do Audio-Visual Segmentation Models Truly Segment Sounding Objects?	2026	AAAI 2026	10.1609/aaai.v40i8.37542	https://arxiv.org/abs/2502.00358
+mao2016generation	Generation and Comprehension of Unambiguous Object Descriptions	2016	CVPR 2016	10.1109/CVPR.2016.9	https://arxiv.org/abs/1511.02283
+ma2024groma	Groma: Localized Visual Tokenization for Grounding Multimodal Large Language Models	2024	ECCV 2024	10.1007/978-3-031-72658-3_24	https://arxiv.org/abs/2404.13013
+yang2020graph	Graph-Structured Referring Expression Reasoning in the Wild	2020	CVPR 2020	10.1109/CVPR42600.2020.00997	https://arxiv.org/abs/2004.08814
+liu2024bavs	BAVS: Bootstrapping Audio-Visual Segmentation by Integrating Foundation Knowledge	2024	IEEE TMM 2024 (vol. 26)	10.1109/tmm.2024.3405622	https://arxiv.org/abs/2308.10175
+lee2026multiagent	Multi-Agent Target-Existence Verification and Learned Mask Geometry Refinement: Winning Report of the MeViS-Text Track at the 8th LSVOS Challenge 2026	2026	arXiv		https://arxiv.org/abs/2608.11458
+liu2024matcher	Matcher: Segment Anything with One Shot Using All-Purpose Feature Matching	2024	ICLR 2024		https://proceedings.iclr.cc/paper_files/paper/2024/hash/4df9a5e6bad9e64ebcea453e031142bb-Abstract-Conference.html
+unal2024four	Four Ways to Improve Verbo-visual Fusion for Dense 3D Visual Grounding	2024	ECCV 2024	10.1007/978-3-031-73116-7_12	https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/9749_ECCV_2024_paper.php
+zhang2026surrogate	Surrogate Uncertainty for Black-box Visual Grounding	2026	arXiv		https://arxiv.org/abs/2610.39798
+abrini2026clue	CLUE: Crossmodal disambiguation via Language-vision Understanding with attEntion	2026	arXiv		https://arxiv.org/abs/2602.08999
+qian2025reasoning	Reasoning to Attend: Try to Understand How <SEG> Token Works	2025	CVPR 2025		https://openaccess.thecvf.com/content/CVPR2025/html/Qian_Reasoning_to_Attend_Try_to_Understand_How_SEG_Token_Works_CVPR_2025_paper.html

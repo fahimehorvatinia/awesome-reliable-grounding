@@ -1,0 +1,5 @@
+scope,method_n,H_none,none_percent,trace_only,any_explicit_check
+historical,284,213,75.0,16,22
+remove 5 missing D,279,209,74.91,16,21
+remove all 10 supporting,274,207,75.547,15,21
+revised,274,213,77.737,13,16

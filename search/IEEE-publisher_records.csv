@@ -1,0 +1,762 @@
+﻿id,title,date_or_year_if_returned,doi_if_returned,query_ids,candidate
+https://openalex.org/W1489008943,On-the-spot calibration of microphone array Transfer Functions for robot audition,2015,10.1109/icra.2015.7139662,I13,0
+https://openalex.org/W1490035501,Binaural sound source localization based on generalized parametric model and two-layer matching strategy in complex environments,2015,10.1109/icra.2015.7139822,I13,0
+https://openalex.org/W1553302469,Challenges in deploying a microphone array to localize and separate sound sources in real auditory scenes,2015,10.1109/icassp.2015.7178064,I12,0
+https://openalex.org/W1560213421,Robot audition: Its rise and perspectives,2015,10.1109/icassp.2015.7179045,I12,0
+https://openalex.org/W1772191655,Semi-Supervised Sound Source Localization Based on Manifold Regularization,2016,10.1109/taslp.2016.2555085,I12|I13,0
+https://openalex.org/W1982310295,Multichannel Sound Source Dereverberation and Separation for Arbitrary Number of Sources Based on Bayesian Nonparametrics,2014,10.1109/taslp.2014.2363790,I12|I13,0
+https://openalex.org/W1985744814,Generalized cross-correlation based noise robust abnormal acoustic event localization utilizing non-negative matrix factorization,2014,10.1109/avss.2014.6918663,I12|I13,0
+https://openalex.org/W1991032800,A Steered-Response Power Algorithm Employing Hierarchical Search for Acoustic Source Localization Using Microphone Arrays,2014,10.1109/tsp.2014.2336636,I12,0
+https://openalex.org/W2013536878,Sound Source Localization Algorithm Based on a Helmet-Mounted Microphone Array,2014,10.1109/paap.2014.12,I12,0
+https://openalex.org/W2017223070,Hardware and algorithms for ultrasonic depth imaging,2014,10.1109/icassp.2014.6854897,I13,0
+https://openalex.org/W2020107464,Fast Sound Source Localization Using Two-Level Search Space Clustering,2015,10.1109/tcyb.2015.2391252,I12,0
+https://openalex.org/W2022637486,Indoor multiple sound source localization using a novel data selection scheme,2014,10.1109/ciss.2014.6814189,I12,0
+https://openalex.org/W2038891231,Robotics audition using Kinect,2015,10.1109/icara.2015.7081122,I13,0
+https://openalex.org/W2052842465,Acoustic localization of unknown sources with wireless sensor nodes,2014,10.1109/iccitechn.2014.7073119,I12|I13,0
+https://openalex.org/W2057868216,Auditory-aware navigation for mobile robots based on reflection-robust sound source localization and visual SLAM,2014,10.1109/smc.2014.6974560,I12,0
+https://openalex.org/W2070280907,A binaural sound source localization model based on time-delay compensation and interaural coherence,2014,10.1109/icassp.2014.6853832,I12|I13,0
+https://openalex.org/W2074134755,Bayesian Nonparametrics for Microphone Array Processing,2014,10.1109/taslp.2013.2294582,I12|I13,0
+https://openalex.org/W2078855514,A new hierarchical binaural sound source localization method based on Interaural Matching Filter,2014,10.1109/icra.2014.6907065,I12,0
+https://openalex.org/W2090088747,Simultaneous-Speaker Voice Activity Detection and Localization Using Mid-Fusion of SVM and HMMs,2014,10.1109/tmm.2014.2305632,I12,0
+https://openalex.org/W2095425552,A discriminative learning approach to probabilistic acoustic source localization,2014,10.1109/iwaenc.2014.6953346,I13,0
+https://openalex.org/W2129182519,Speaker localization in noisy environments using steered response voice power,2015,10.1109/tce.2015.7064118,I12|I13,0
+https://openalex.org/W2160383713,Binaural sound localization based on time-delay compensation and spatial grid matching,2014,10.1109/ccis.2014.7175744,I12|I13,0
+https://openalex.org/W2200788328,Performance comparison of MUSIC-based sound localization methods on small humanoid under low SNR conditions,2015,10.1109/humanoids.2015.7363462,I12|I13,0
+https://openalex.org/W2210729135,Robot audition based Acoustic Event Identification using a Bayesian model considering spectral and temporal uncertainties,2015,10.1109/iros.2015.7354057,I12|I13,0
+https://openalex.org/W2218442486,Robot-Audition-based Human-Machine Interface for a Car,2015,10.1109/iros.2015.7354250,I12,0
+https://openalex.org/W2218753925,Time difference of arrival estimation based on binary frequency mask for sound source localization on mobile robots,2015,10.1109/iros.2015.7354253,I13,0
+https://openalex.org/W2231821870,Estimation of the Direct-Path Relative Transfer Function for Supervised Sound-Source Localization,2016,10.1109/taslp.2016.2598319,I12,0
+https://openalex.org/W2276159469,Acoustic imaging using a 64-node microphone array and beamformer system,2015,10.1109/isspit.2015.7394321,I12,0
+https://openalex.org/W2290725505,Time difference calculation based on signal starting point detection,2015,10.1109/icmic.2015.7409441,I13,0
+https://openalex.org/W2291363677,Audio-visual multi-person tracking for active robot perception,2015,10.1109/sii.2015.7405043,I13,0
+https://openalex.org/W2292233014,Binaural cues estimates based on Interaural Matching Filter for sound source localization,2015,10.1109/robio.2015.7418879,I12|I13,0
+https://openalex.org/W2292379466,Sound Source Localization Algorithm Based on Wearable Acoustic Counter-sniper Systems,2015,10.1109/imccc.2015.79,I12,0
+https://openalex.org/W2292846100,Sound positioning system of facial robot SHFR-III,2015,10.1109/robio.2015.7419092,I13,0
+https://openalex.org/W2293346636,A methodology for sound source localization and tracking: Development of 3D microphone array for near-field and far-field applications,2016,10.1109/ibcast.2016.7429936,I13,0
+https://openalex.org/W2296282563,Evaluating Robustness of Referring Expression Generation Algorithms,2015,10.1109/micai.2015.10,I07,0
+https://openalex.org/W2323841143,Binaural sound source localization based on upward zero-crossing points detection in reverberant fields,2014,10.1109/icspcc.2014.6986290,I12,0
+https://openalex.org/W2394627318,Acoustic simultaneous localization and mapping (A-SLAM) of a moving microphone array and its surrounding speakers,2016,10.1109/icassp.2016.7471626,I12,0
+https://openalex.org/W2396651323,Towards information-based feedback control for binaural active localization,2016,10.1109/icassp.2016.7472894,I13,0
+https://openalex.org/W2406105279,Spatial feature learning for robust binaural sound source localization using a composite feature vector,2016,10.1109/icassp.2016.7472893,I12,0
+https://openalex.org/W2407480574,Manifold-based Bayesian inference for semi-supervised source localization,2016,10.1109/icassp.2016.7472896,I12,0
+https://openalex.org/W2413091727,Noise mask for TDOA sound source localization of speech on mobile robots in noisy environments,2016,10.1109/icra.2016.7487652,I12|I13,0
+https://openalex.org/W2476547788,Iterative optimization algorithm for sound localization,2015,10.1109/asicon.2015.7516880,I13,0
+https://openalex.org/W2504454573,Reverberant sound localization with a robot head based on direct-path relative transfer function,2016,10.1109/iros.2016.7759437,I12,0
+https://openalex.org/W2527005087,Runtime reconfigurable beamforming architecture for real-time sound-source localization,2016,10.1109/fpl.2016.7577375,I12,0
+https://openalex.org/W2527280263,A runtime reconfigurable FPGA-based microphone array for sound source localization,2016,10.1109/fpl.2016.7577383,I12,0
+https://openalex.org/W2537127081,Study of delay estimation in acoustic source localization based on microphone array,2015,10.1109/iaeac.2015.7428637,I12|I13,0
+https://openalex.org/W2546851226,Sound source localization in large area wireless sensor networks - A heuristic approach,2014,10.1109/indicon.2014.7030558,I13,0
+https://openalex.org/W2549450702,On the use of machine learning in microphone array beamforming for far-field sound source localization,2016,10.1109/mlsp.2016.7738899,I12,0
+https://openalex.org/W2549922067,Natural language generation and fuzzy sets: An exploratory study on geographical referring expression generation,2016,10.1109/fuzz-ieee.2016.7737740,I07,0
+https://openalex.org/W2550017779,Integration framework for speech processing with live visualization interfaces,2016,10.1109/roman.2016.7745103,I12,0
+https://openalex.org/W2559673257,Sound source localization method based on LDA classifier,2016,10.1109/wcsp.2016.7752656,I12|I13,0
+https://openalex.org/W2562421676,Audio-based robot control from interchannel level difference and absolute sound energy,2016,10.1109/iros.2016.7759314,I12,0
+https://openalex.org/W2563114942,Probabilistic binaural multiple sources localization based on time-delay compensation estimator and clustering analysis,2016,10.1109/iros.2016.7759668,I12,0
+https://openalex.org/W2566354120,Robust sound source mapping using three-layered selective audio rays for mobile robots,2016,10.1109/iros.2016.7759430,I12,0
+https://openalex.org/W2567359723,On sound source localization with a 3D Ambisonic Monopulse SONAR,2016,10.1109/rmsw.2016.7778556,I12,0
+https://openalex.org/W2570465105,Informed Sound Source Localization Using Relative Transfer Functions for Hearing Aid Applications,2017,10.1109/taslp.2017.2651373,I12,0
+https://openalex.org/W2571623814,Source tracking using moving microphone arrays for robot audition,2017,10.1109/icassp.2017.7953337,I12,0
+https://openalex.org/W2579241532,A real-life experimental study on semi-supervised source localization based on manifold regularization,2016,10.1109/icsee.2016.7806145,I12,0
+https://openalex.org/W2591977089,Long-term robot motion planning for active sound source localization with Monte Carlo tree search,2017,10.1109/hscma.2017.7895562,I13,0
+https://openalex.org/W2592749667,Unsupervised Visual-Linguistic Reference Resolution in Instructional Videos,2017,10.1109/cvpr.2017.116,I07,0
+https://openalex.org/W2600713599,Robust multiple sound source localization in noisy environment by using a soundfield microphone,2016,10.1109/icsp.2016.7877893,I12,0
+https://openalex.org/W2605127024,Recurrent Multimodal Interaction for Referring Image Segmentation,2017,10.1109/iccv.2017.143,I08,0
+https://openalex.org/W2615100522,Binaural Sound Localization Based on Reverberation Weighting and Generalized Parametric Mapping,2017,10.1109/taslp.2017.2703650,I13,0
+https://openalex.org/W2673086341,Time-frequency processing for sound source localization from a micro aerial vehicle,2017,10.1109/icassp.2017.7952205,I12,0
+https://openalex.org/W2701599548,Multiple sound source localization based on TDOA clustering and multi-path matching pursuit,2017,10.1109/icassp.2017.7952755,I12,0
+https://openalex.org/W2749505570,Reverberation Robust Feature Extraction for Sound Source Localization Using a Small-Sized Microphone Array,2017,10.1109/jsen.2017.2739144,I12,0
+https://openalex.org/W2751061704,Real-time implementation of a GMM-based binaural localization algorithm on a VLIW-SIMD processor,2017,10.1109/icme.2017.8019478,I12,0
+https://openalex.org/W2758293007,A robust auditory system for ego-noise suppression based on active acoustic metamaterials in small-size robots,2017,10.1109/mwscas.2017.8052996,I12,0
+https://openalex.org/W2767191275,Sound Source Localization in a Multipath Environment Using Convolutional Neural Networks,2018,10.1109/icassp.2018.8462024,I13,0
+https://openalex.org/W2770129969,Parallel Attention: A Unified Framework for Visual Object Discovery Through Dialogs and Queries,2018,10.1109/cvpr.2018.00447,I07,0
+https://openalex.org/W2771808808,An improved delay algorithm based on generalized cross correlation,2017,10.1109/itoec.2017.8122323,I13,0
+https://openalex.org/W2772184363,A Bayesian Stochastic Machine for Sound Source Localization,2017,10.1109/icrc.2017.8123681,I12,0
+https://openalex.org/W2775320802,Development of microphone-array-embedded UAV for search and rescue task,2017,10.1109/iros.2017.8206494,I12|I13,0
+https://openalex.org/W2776323726,Indoor Sound Source Localization With Probabilistic Neural Network,2018,10.1109/tie.2017.2786219,I12|I13,0
+https://openalex.org/W2784012358,"Direction of Arrival With One Microphone, a Few LEGOs, and Non-Negative Matrix Factorization",2018,10.1109/taslp.2018.2867081,I13,0
+https://openalex.org/W2786258338,Aural Servo: Sensor-Based Control From Robot Audition,2018,10.1109/tro.2018.2805310,I12,0
+https://openalex.org/W2791719869,Binaural Localization of Multiple Sound Sources by Non-Negative Tensor Factorization,2018,10.1109/taslp.2018.2806745,I13,0
+https://openalex.org/W2794202205,Localization error analysis of three-dimensional sound intensity measurement,2017,10.1109/icmic.2017.8321681,I13,0
+https://openalex.org/W2795548924,A computational model of crossmodal processing for conflict resolution,2017,10.1109/devlrn.2017.8329784,I12,0
+https://openalex.org/W2797059367,Bias-Compensated Informed Sound Source Localization Using Relative Transfer Functions,2018,10.1109/taslp.2018.2825110,I12,0
+https://openalex.org/W2797832209,Friendly human-machine interaction on home care robot,2017,10.1109/icot.2017.8336099,I12,0
+https://openalex.org/W2797921155,Fast and Robust RBF Neural Network Based on Global K-means Clustering with Adaptive Selection Radius for Sound Source Angle Estimation,2018,10.1109/tap.2018.2823713,I12|I13,0
+https://openalex.org/W2798708692,"Finding ""It"": Weakly-Supervised Reference-Aware Visual Grounding in Instructional Videos",2018,10.1109/cvpr.2018.00623,I18,0
+https://openalex.org/W2799263800,Visual Grounding via Accumulated Attention,2018,10.1109/cvpr.2018.00808,I18,0
+https://openalex.org/W2800262387,An event-driven probabilistic model of sound source localization using cochlea spikes,2018,10.1109/iscas.2018.8351856,I12,0
+https://openalex.org/W2806238143,Enhanced Robot Speech Recognition Using Biomimetic Binaural Sound Source Localization,2018,10.1109/tnnls.2018.2830119,I12|I13,0
+https://openalex.org/W2809056180,Robust Full-Sphere Binaural Sound Source Localization,2018,10.1109/icassp.2018.8462103,I12,0
+https://openalex.org/W2811243807,Audio Localization for Robots Using Parallel Cerebellar Models,2018,10.1109/lra.2018.2850447,I13,0
+https://openalex.org/W2887978863,Interpretable Visual Question Answering by Visual Grounding From Attention Supervision Mining,2019,10.1109/wacv.2019.00043,I18,0
+https://openalex.org/W2890058810,A Cognitive Stochastic Machine Based on Bayesian Inference: A Behavioral Analysis,2018,10.1109/icci-cc.2018.8482028,I13,0
+https://openalex.org/W2893636142,Sound Source Localization by Proposed Subband Adaptive GEVD Algorithm Based on GammaTone Filter Bank in Undesirable Acoustical Conditions,2018,10.1109/csndsp.2018.8471763,I12|I13,0
+https://openalex.org/W2900160352,DREGON: Dataset and Methods for UAV-Embedded Sound Source Localization,2018,10.1109/iros.2018.8593581,I12,0
+https://openalex.org/W2902970147,Localization Performance Under Middle and Low Frequency Sound Source Based on Time Reversal Method in Enclosed Space,2018,10.1109/access.2018.2884777,I12|I13,0
+https://openalex.org/W2904910963,Neighbourhood Watch: Referring Expression Comprehension via Language-Guided Graph Attention Networks,2019,10.1109/cvpr.2019.00206,I07,0
+https://openalex.org/W2907143950,CLEVR-Ref+: Diagnosing Visual Reasoning With Referring Expressions,2019,10.1109/cvpr.2019.00431,I07|I08,0
+https://openalex.org/W2910151103,Robust offline trained neural network for TDOA based sound source localization,2018,10.1109/ncc.2018.8600013,I12,0
+https://openalex.org/W2912446729,A Sound Source Localization Method Based on Microphone Array for Mobile Robot,2018,10.1109/cac.2018.8623702,I13,0
+https://openalex.org/W2914908437,Multilevel B-Splines-Based Learning Approach for Sound Source Localization,2019,10.1109/jsen.2019.2895854,I13,0
+https://openalex.org/W2920981254,Improving Pedestrian Safety in Cities Using Intelligent Wearable Systems,2019,10.1109/jiot.2019.2903519,I12,0
+https://openalex.org/W2921094814,Sound Source Localization Using Time Differences of Arrival; Euclidean Distance Matrices Based Approach,2018,10.1109/istel.2018.8661037,I12,0
+https://openalex.org/W2934463783,Taking a HINT: Leveraging Explanations to Make Vision and Language Models More Grounded,2019,10.1109/iccv.2019.00268,I17,0
+https://openalex.org/W2937324313,Adaptation of Multiple Sound Source Localization Neural Networks with Weak Supervision and Domain-adversarial Training,2019,10.1109/icassp.2019.8682655,I12,0
+https://openalex.org/W2938245606,Learning to Generate Unambiguous Spatial Referring Expressions for Real-World Environments,2019,10.1109/iros40897.2019.8968510,I07,0
+https://openalex.org/W2939665711,Robust Full-sphere Binaural Sound Source Localization Using Interaural and Spectral Cues,2019,10.1109/icassp.2019.8682269,I12,0
+https://openalex.org/W2942739137,Design and assessment of multiple-sound source localization using microphone arrays,2019,10.1109/sii.2019.8700368,I12,0
+https://openalex.org/W2944693135,Microphone Array Acoustic Source Localization system based on Deep Learning,2018,10.1109/iscslp.2018.8706599,I13,0
+https://openalex.org/W2946086442,Learning to Compose and Reason with Language Tree Structures for Visual Grounding,2019,10.1109/tpami.2019.2911066,I18,0
+https://openalex.org/W2946873580,Design of a Real-Time Automatic Source Monitoring Framework Based on Sound Source Localization,2019,10.1109/icdipc.2019.8723684,I12,0
+https://openalex.org/W2947942791,Sound Localization Based on Phase Difference Enhancement Using Deep Neural Networks,2019,10.1109/taslp.2019.2919378,I12,0
+https://openalex.org/W2963109634,Generation and Comprehension of Unambiguous Object Descriptions,2016,10.1109/cvpr.2016.9,I07,0
+https://openalex.org/W2963352593,Modularized Textual Grounding for Counterfactual Resilience,2019,10.1109/cvpr.2019.00654,I18,0
+https://openalex.org/W2964210131,Multiple Sound Source Localization With Steered Response Power Density and Hierarchical Grid Refinement,2018,10.1109/taslp.2018.2858932,I12,0
+https://openalex.org/W2965672324,Fast and Robust 3-D Sound Source Localization with DSVD-PHAT,2019,10.1109/iros40897.2019.8967690,I12|I13,0
+https://openalex.org/W2969389381,Indoor Multiple Sound Source Localization via Multi-Dimensional Assignment Data Association,2019,10.1109/taslp.2019.2935837,I12|I13,0
+https://openalex.org/W2973233205,Referring Image Segmentation by Generative Adversarial Learning,2019,10.1109/tmm.2019.2942480,I07|I08,0
+https://openalex.org/W2979923544,SRP-PHAR Combined Velocity Scanning for Locating the Shallow Underground Acoustic Source,2019,10.1109/access.2019.2947097,I12,0
+https://openalex.org/W2980011145,Referring under Uncertainty,2019,10.1109/fuzz-ieee.2019.8859027,I07,0
+https://openalex.org/W2982651953,Not All Frames Are Equal: Weakly-Supervised Video Grounding With Contextual Similarity and Visual Clustering Losses,2019,10.1109/cvpr.2019.01069,I15,0
+https://openalex.org/W2983689926,On the application of SEGAN for the attenuation of the ego-noise in the speech sound source localization problem,2019,10.1109/wcnps.2019.8896308,I12,0
+https://openalex.org/W2984121207,Learning to Assemble Neural Module Tree Networks for Visual Grounding,2019,10.1109/iccv.2019.00477,I18,0
+https://openalex.org/W2985562188,Robust Sound Localization of Sound Sources using Deep Convolution Network,2019,10.1109/icca.2019.8899739,I12,0
+https://openalex.org/W2985838805,Reflection Assisted Sound Source Localization Through a Harmonic Domain MUSIC Framework,2019,10.1109/taslp.2019.2953000,I12,0
+https://openalex.org/W2986631036,Acoustic Localization Using Spatial Probability in Noisy and Reverberant Environments,2019,10.1109/waspaa.2019.8937163,I12,0
+https://openalex.org/W2986755220,Dynamic Graph Attention for Referring Expression Comprehension,2019,10.1109/iccv.2019.00474,I07,0
+https://openalex.org/W2986978314,Sound Source Localization in Wide-Range Outdoor Environment Using Distributed Sensor Network,2019,10.1109/jsen.2019.2950447,I13,0
+https://openalex.org/W2988010810,An Ultra-Low-Power Polarity-Coincidence Feedback Time-Delay-to-Digital Converter for Sound-Source Localization,2019,10.1109/jssc.2019.2950322,I13,0
+https://openalex.org/W2994164165,Neuromorphic Sensory Integration for Combining Sound Source Localization and Collision Avoidance,2019,10.1109/biocas.2019.8919202,I12,0
+https://openalex.org/W2997721189,Sound Source Localization Using Relative Harmonic Coefficients in Modal Domain,2019,10.1109/waspaa.2019.8937221,I12,0
+https://openalex.org/W2997884353,Sound Source Localization Based on GCC-PHAT With Diffuseness Mask in Noisy and Reverberant Environments,2020,10.1109/access.2019.2963768,I12|I13,0
+https://openalex.org/W2998774371,Multiple Sound Source Position Estimation by Drone Audition Based on Data Association Between Sound Source Localization and Identification,2020,10.1109/lra.2020.2965417,I13,0
+https://openalex.org/W3000995679,Robust Acoustic Source Localization Method based on Compressed Sensing,2019,10.1109/iccsnt47585.2019.8962417,I12,0
+https://openalex.org/W3001121568,Robust Interaural Time Difference Estimation Based on Convolutional Neural Network,2019,10.1109/robio49542.2019.8961817,I12,0
+https://openalex.org/W3004019224,Belief-Driven Control Policy of a Drone with Microphones for Multiple Sound Source Search,2019,10.1109/iros40897.2019.8968119,I12,0
+https://openalex.org/W3005427955,Audio-Visual Calibration with Polynomial Regression for 2-D Projection Using SVD-PHAT,2020,10.1109/icassp40776.2020.9054690,I13,0
+https://openalex.org/W3005850064,Design and Implementation of Portable Sound Source Location System Based on OMAP-L138,2019,10.1109/cac48633.2019.8997405,I13,0
+https://openalex.org/W3008283340,Advances in Online Audio-Visual Meeting Transcription,2019,10.1109/asru46091.2019.9003827,I12,0
+https://openalex.org/W3009602682,The Bullet Shockwave-Based Real-Time Sniper Sound Source Localization,2020,10.1109/jsen.2020.2978814,I13,0
+https://openalex.org/W3010264739,Tracking a Sound Source in Two Dimensions Using Microsoft Kinect Sensors,2019,10.1109/icaee47123.2019.9014680,I12,0
+https://openalex.org/W3011555699,Visual Grounding in Video for Unsupervised Word Translation,2020,10.1109/cvpr42600.2020.01086,I17,0
+https://openalex.org/W3011855661,Design and Implementation of Real-Time Visualization of Sound Source Positions by Drone Audition,2020,10.1109/sii46433.2020.9025940,I13,0
+https://openalex.org/W3013585316,A Speech Enhancement System Based on Real-time Sound Source Localization and Super-directional Fixed Beamforming,2019,10.1109/rcar47638.2019.9043959,I12,0
+https://openalex.org/W3014225705,Blinkies: Open Source Sound-to-Light Conversion Sensors for Large-Scale Acoustic Sensing and Applications,2020,10.1109/access.2020.2985281,I12|I13,0
+https://openalex.org/W3019002735,RSL2019: A Realistic Speech Localization Corpus,2019,10.1109/o-cocosda46868.2019.9060842,I12,0
+https://openalex.org/W3019543242,A Bio-Inspired Model of Sound Source Localization on Neuromorphic Hardware,2020,10.1109/aicas48895.2020.9073935,I13,0
+https://openalex.org/W3023730095,Free-Field TDOA-AOA Sound Source Localization Using Three Soundfield Microphones,2020,10.1109/access.2020.2993076,I13,0
+https://openalex.org/W3034578524,REVERIE: Remote Embodied Visual Referring Expression in Real Indoor Environments,2020,10.1109/cvpr42600.2020.01000,I07,0
+https://openalex.org/W3034952258,Cops-Ref: A New Dataset and Task on Compositional Referring Expression Comprehension,2020,10.1109/cvpr42600.2020.01010,I07,0
+https://openalex.org/W3035268124,Graph-Structured Referring Expression Reasoning in the Wild,2020,10.1109/cvpr42600.2020.00997,I07,0
+https://openalex.org/W3035392611,Spatio-Temporal Graph for Video Captioning With Knowledge Distillation,2020,10.1109/cvpr42600.2020.01088,I18,0
+https://openalex.org/W3035644209,"On the General Value of Evidence, and Bilingual Scene-Text Visual Question Answering",2020,10.1109/cvpr42600.2020.01014,I07,0
+https://openalex.org/W3049771398,An end-to-end sound source navigation method of indoor mobile robot,2020,10.1109/ccdc49329.2020.9164238,I13,0
+https://openalex.org/W3080897988,"Unambiguous Text Localization, Retrieval, and Recognition for Cluttered Scenes",2020,10.1109/tpami.2020.3018491,I06,0
+https://openalex.org/W3081414518,The Analysis of Interference Suppression Capability of MVDR Algorithm Based on Microphone Array,2019,10.1109/icsidp47821.2019.9173456,I13,0
+https://openalex.org/W3081978938,Sound Source Localization in 2D Using a Pair of Bio–Inspired MEMS Directional Microphones,2020,10.1109/jsen.2020.3020357,I13,0
+https://openalex.org/W3087365719,Visual Grounding Via Accumulated Attention,2020,10.1109/tpami.2020.3023438,I17|I18,0
+https://openalex.org/W3090072755,Grounding Language to Landmarks in Arbitrary Outdoor Environments,2020,10.1109/icra40945.2020.9197068,I07,0
+https://openalex.org/W3090840111,Robust Sound Source Localization considering Similarity of Back-Propagation Signals,2020,10.1109/icra40945.2020.9196743,I12,0
+https://openalex.org/W3107548196,Class-agnostic Object Detection,2021,10.1109/wacv48630.2021.00096,I17,0
+https://openalex.org/W3110445981,Robust MUSIC-Based Sound Source Localization in Reverberant and Echoic Environments,2020,10.1109/iros45743.2020.9340826,I12|I13,0
+https://openalex.org/W3112137288,CASTing Your Model: Learning to Localize Improves Self-Supervised Representations,2021,10.1109/cvpr46437.2021.01091,I17,0
+https://openalex.org/W3113264499,Estimation Reliability Function Assisted Sound Source Localization With Enhanced Steering Vector Phase Difference,2020,10.1109/taslp.2020.3043107,I12,0
+https://openalex.org/W3118778629,LoGAN: Latent Graph Co-Attention Network for Weakly-Supervised Video Moment Retrieval,2021,10.1109/wacv48630.2021.00213,I05,0
+https://openalex.org/W3130316726,Self-supervised Neural Audio-Visual Sound Source Localization via Probabilistic Spatial Modeling,2020,10.1109/iros45743.2020.9340938,I13,0
+https://openalex.org/W3135063768,Robust Auditory Functions Based on Probabilistic Integration of MUSIC and CGMM,2021,10.1109/access.2021.3064305,I12,0
+https://openalex.org/W3137710368,Few-Shot Visual Grounding for Natural Human-Robot Interaction,2021,10.1109/icarsc52212.2021.9429801,I17,0
+https://openalex.org/W3141595174,Partially Matching Projection Decoding Method Evaluation Under Different Playback Conditions,2021,10.1109/taslp.2021.3068002,I12,0
+https://openalex.org/W3142940959,Study on the Localization Method of Multi-Aperture Acoustic Array Based on TDOA,2021,10.1109/jsen.2021.3070811,I13,0
+https://openalex.org/W3148246558,Perspective-Corrected Spatial Referring Expression Generation for Human–Robot Interaction,2022,10.1109/tsmc.2022.3161588,I07,0
+https://openalex.org/W3150130840,Sound Source Tracking Using Integrated Direction Likelihood for Drones with Microphone Arrays,2021,10.1109/ieeeconf49454.2021.9382619,I12,0
+https://openalex.org/W3155274978,Detector-Free Weakly Supervised Grounding by Separation,2021,10.1109/iccv48922.2021.00182,I06,0
+https://openalex.org/W3156800342,Structured Attention Network for Referring Image Segmentation,2021,10.1109/tmm.2021.3074008,I07|I08,0
+https://openalex.org/W3158565912,Learning Fine-Grained Semantics in Spoken Language Using Visual Grounding,2021,10.1109/iscas51556.2021.9401232,I17,0
+https://openalex.org/W3158799039,Necessary and Sufficient Conditions for Observability of SLAM-Based TDOA Sensor Array Calibration and Source Localization,2021,10.1109/tro.2021.3069140,I13,0
+https://openalex.org/W3158974159,MIMO Noise Suppression Preserving Spatial Cues for Sound Source Localization in Mobile Robot,2021,10.1109/iscas51556.2021.9401437,I13,0
+https://openalex.org/W3160159330,Supervised Direct-Path Relative Transfer Function Learning for Binaural Sound Source Localization,2021,10.1109/icassp39728.2021.9413923,I12,0
+https://openalex.org/W3160649118,Data-Efficient Framework for Real-World Multiple Sound Source 2d Localization,2021,10.1109/icassp39728.2021.9413695,I12|I13,0
+https://openalex.org/W3169998662,Bottom-Up Shift and Reasoning for Referring Image Segmentation,2021,10.1109/cvpr46437.2021.01111,I08,0
+https://openalex.org/W3173873424,AIFit: Automatic 3D Human-Interpretable Feedback Models for Fitness Training,2021,10.1109/cvpr46437.2021.00979,I18,0
+https://openalex.org/W3174490084,Interventional Video Grounding with Dual Contrastive Learning,2021,10.1109/cvpr46437.2021.00279,I15,0
+https://openalex.org/W3174930619,Connecting What to Say With Where to Look by Modeling Human Attention Traces,2021,10.1109/cvpr46437.2021.01249,I17,0
+https://openalex.org/W3175187932,Co-Grounding Networks with Semantic Attention for Referring Expression Comprehension in Videos,2021,10.1109/cvpr46437.2021.00140,I07|I15,0
+https://openalex.org/W3175817778,Embracing Uncertainty: Decoupling and De-bias for Robust Temporal Grounding,2021,10.1109/cvpr46437.2021.00834,I14,0
+https://openalex.org/W3179041377,Relation-aware Instance Refinement for Weakly Supervised Visual Grounding,2021,10.1109/cvpr46437.2021.00556,I18,0
+https://openalex.org/W3182137324,Coarse-to-Fine Spatial-Temporal Relationship Inference for Temporal Sentence Grounding,2021,10.1109/access.2021.3095229,I18,0
+https://openalex.org/W3182736162,Iterative Shrinking for Referring Expression Grounding Using Deep Reinforcement Learning,2021,10.1109/cvpr46437.2021.01384,I07,0
+https://openalex.org/W3187664142,Locate then Segment: A Strong Pipeline for Referring Image Segmentation,2021,10.1109/cvpr46437.2021.00973,I08,0
+https://openalex.org/W3188274837,Multi-Tone Phase Coding of Interaural Time Difference for Sound Source Localization With Spiking Neural Networks,2021,10.1109/taslp.2021.3100684,I12,0
+https://openalex.org/W3188290256,AcousticFusion: Fusing Sound Source Localization to Visual SLAM in Dynamic Environments,2021,10.1109/iros51168.2021.9636585,I12,0
+https://openalex.org/W3191009323,A Polynomial Eigenvalue Decomposition Music Approach for Broadband Sound Source Localization,2021,10.1109/waspaa52581.2021.9632789,I12,0
+https://openalex.org/W3194788670,Analytical Model for the Relation Between Signal Bandwidth and Spatial Resolution in Steered-Response Power Phase Transform (SRP-PHAT) Maps,2021,10.1109/access.2021.3105650,I13,0
+https://openalex.org/W3195732518,Weakly-Supervised Moment Retrieval Network for Video Corpus Moment Retrieval,2021,10.1109/icip42928.2021.9506218,I05,0
+https://openalex.org/W3197249294,Focused Beamforming Based on GPU,2021,10.1109/coa50123.2021.9519900,I13,0
+https://openalex.org/W3200741527,Learning Based Method for Robust DOA Estimation using Co-prime Circular Conformal Microphone Array,2021,10.1109/ncc52529.2021.9530130,I12|I13,0
+https://openalex.org/W3200763177,Audio-Visual Grounding Referring Expression for Robotic Manipulation,2022,10.1109/icra46639.2022.9811895,I03|I07|I18,0
+https://openalex.org/W3202021185,SAT: 2D Semantics Assisted Training for 3D Visual Grounding,2021,10.1109/iccv48922.2021.00187,I02|I17,0
+https://openalex.org/W3203426484,Fast Video Moment Retrieval,2021,10.1109/iccv48922.2021.00155,I05,0
+https://openalex.org/W3203575355,Adaptive Imaging of Sound Source Based on Total Variation Prior and a Subspace Iteration Integrated Variational Bayesian Method,2021,10.1109/tim.2021.3117361,I12,0
+https://openalex.org/W3203592524,Explainable Video Entailment with Grounded Visual Evidence,2021,10.1109/iccv48922.2021.00203,I18,0
+https://openalex.org/W3205596865,GCC-PHAT with Speech-oriented Attention for Robotic Sound Source Localization,2021,10.1109/icra48506.2021.9561885,I12|I13,0
+https://openalex.org/W3207439579,Regularized Two Granularity Loss Function for Weakly Supervised Video Moment Retrieval,2021,10.1109/tmm.2021.3120545,I05,0
+https://openalex.org/W3215899623,End-to-End Referring Video Object Segmentation with Multimodal Transformers,2022,10.1109/cvpr52688.2022.00493,I10,0
+https://openalex.org/W3216121438,Sound Source Localization by Iterative Bayesian Focusing Algorithm in the Inhomogeneous Medium,2021,10.1109/icicsp54369.2021.9611920,I13,0
+https://openalex.org/W4200120633,Extending Referring Expression Generation through shared knowledge about past Human-Robot collaborative activity,2021,10.1109/iros51168.2021.9636796,I07,0
+https://openalex.org/W4200171031,Acoustic Imaging Technology and Its Application in Fault Diagnosis of Switch Cabinet,2021,10.1109/icdsca53499.2021.9650081,I13,0
+https://openalex.org/W4205221070,Drone Audition: Sound Source Localization Using On-Board Microphones,2022,10.1109/taslp.2022.3140550,I12|I13,0
+https://openalex.org/W4205817612,Video Moment Retrieval With Cross-Modal Neural Architecture Search,2022,10.1109/tip.2022.3140611,I05,0
+https://openalex.org/W4212774168,Detection and localization of sound events based on principal components analysis,2022,10.1109/iccece54139.2022.9712717,I13,0
+https://openalex.org/W4212848456,Speaker Localization in Smartphones using Adaptive Eigenvalue Decomposition with Noise Reduction,2021,10.1109/tencon54134.2021.9707231,I12,0
+https://openalex.org/W4214675977,TDOA-Based Robust Sound Source Localization With Sparse Regularization in Wireless Acoustic Sensor Networks,2022,10.1109/taslp.2022.3153251,I12,0
+https://openalex.org/W4214808686,Efficient Localization of Low-Frequency Sound Source With Non-Synchronous Measurement at Coprime Positions by Alternating Direction Method of Multipliers,2022,10.1109/tim.2022.3156992,I12|I13,0
+https://openalex.org/W4221162997,SRP-DNN: Learning Direct-Path Phase Difference for Multiple Moving Sound Source Localization,2022,10.1109/icassp43922.2022.9746624,I13,0
+https://openalex.org/W4224932539,Generative Adversarial Network Including Referring Image Segmentation For Text-Guided Image Manipulation,2022,10.1109/icassp43922.2022.9746970,I08,0
+https://openalex.org/W4225547367,Siamese Alignment Network for Weakly Supervised Video Moment Retrieval,2022,10.1109/tmm.2022.3168424,I05,0
+https://openalex.org/W4234163715,A Multi-modal Panoramic Speaker Localization Method,2021,10.1109/cac53003.2021.9728498,I13,0
+https://openalex.org/W4283688199,Entity-enhanced Adaptive Reconstruction Network for Weakly Supervised Referring Expression Grounding,2022,10.1109/tpami.2022.3186410,I07,0
+https://openalex.org/W4285134409,Thinking Inside Uncertainty: Interest Moment Perception for Diverse Temporal Grounding,2022,10.1109/tcsvt.2022.3179314,I14,0
+https://openalex.org/W4285231146,Multiarray Eigenbeam-ESPRIT for 3D Sound Source Localization With Multiple Spherical Microphone Arrays,2022,10.1109/taslp.2022.3183929,I12|I13,0
+https://openalex.org/W4285550691,Learning Deep Direct-Path Relative Transfer Function for Binaural Sound Source Localization,2021,10.1109/taslp.2021.3120641,I12,0
+https://openalex.org/W4286569760,Deep Learning Based Non-synchronous Sequential Measurement For Speech Localization,2022,10.1109/sam53842.2022.9827816,I13,0
+https://openalex.org/W4292070364,LSTM with Scattering Decomposition-Based Feature Extraction for Binaural Sound Source Localization,2022,10.1109/newcas52662.2022.9841963,I12,0
+https://openalex.org/W4292070479,Research on the detection method of ship pipeline leakage based on visual sound source localization technology,2022,10.1109/icaica54878.2022.9844594,I12,0
+https://openalex.org/W4292672247,An Analytical Method for 3-D Sound Source Localization Based on a Five-Element Microphone Array,2022,10.1109/tim.2022.3197783,I13,0
+https://openalex.org/W4293146064,Cascaded MPN: Cascaded Moment Proposal Network for Video Corpus Moment Retrieval,2022,10.1109/access.2022.3183106,I05,0
+https://openalex.org/W4293518249,LPGN: Language-Guided Proposal Generation Network for Referring Expression Comprehension,2022,10.1109/icme52920.2022.9859830,I07,0
+https://openalex.org/W4294069567,Referring Expression Comprehension by Composing Semantic-based Visual Attention,2022,10.1109/icce-taiwan55306.2022.9869171,I07,0
+https://openalex.org/W4294310675,Learning From Box Annotations for Referring Image Segmentation,2022,10.1109/tnnls.2022.3201372,I08,0
+https://openalex.org/W4295046616,Point-Supervised Video Temporal Grounding,2022,10.1109/tmm.2022.3205404,I14,0
+https://openalex.org/W4295768226,Fuzzy Quantified Relational Properties for Referring Expression Generation,2022,10.1109/fuzz-ieee55066.2022.9882695,I07,0
+https://openalex.org/W4296345660,Audio-Visual Event and Sound Source Localization Based on Spatial-Channel Feature Fusion,2022,10.1109/icsip55141.2022.9886106,I13,0
+https://openalex.org/W4297034147,Deep-Learning-Assisted Sound Source Localization From a Flying Drone,2022,10.1109/jsen.2022.3207660,I12,0
+https://openalex.org/W4300853923,Underwater Sound Source Localization Based on Time-Reversal Mirror and Virtual Array,2022,10.1109/icceai55464.2022.00101,I13,0
+https://openalex.org/W4301097745,Research on Partial Discharge Detection and Location System of Power System Switchgear,2022,10.1109/icceai55464.2022.00184,I13,0
+https://openalex.org/W4301184489,Sound Source Localization Based on Convolutional Neural Network,2022,10.1109/ccet55412.2022.9906394,I13,0
+https://openalex.org/W4307771068,Video Moment Retrieval With Noisy Labels,2022,10.1109/tnnls.2022.3212900,I05,0
+https://openalex.org/W4308090764,Multi-Modal Signal Analysis for Underwater Acoustic Sound Processing,2022,10.1109/ccece49351.2022.9918271,I12,0
+https://openalex.org/W4308480064,FRL: Fast and Reconfigurable Accelerator for Distributed Sound Source Localization,2022,10.1109/tcad.2022.3197537,I12,0
+https://openalex.org/W4309224387,Sound Source Localization of Firearms Based on TDOA Optimization Algorithm,2022,10.1109/phm-yantai55411.2022.9941762,I13,0
+https://openalex.org/W4312121017,Sound Source Localization Using Stochastic Computing,2022,10.1145/3508352.3549373,I13,0
+https://openalex.org/W4312245888,Compositional Temporal Grounding with Structured Variational Cross-Graph Correspondence Learning,2022,10.1109/cvpr52688.2022.00304,I14,0
+https://openalex.org/W4312370855,An Eeg-Based Study of Auditory Sensitivity in Spatial Hearing,2022,10.1109/iwaenc53105.2022.9914793,I13,0
+https://openalex.org/W4312420092,Image Segmentation Using Text and Image Prompts,2022,10.1109/cvpr52688.2022.00695,I07,0
+https://openalex.org/W4312550214,Real-Time Sound Source Localization in Robots Using Fly Ormia Ochracea Inspired MEMS Directional Microphone,2022,10.1109/lsens.2022.3231595,I13,0
+https://openalex.org/W4312636725,Multiple Sound Source Localization in Three Dimensions Using Convolutional Neural Networks and Clustering Based Post-Processing,2022,10.1109/access.2022.3225968,I13,0
+https://openalex.org/W4312690830,Language-Bridged Spatial-Temporal Interaction for Referring Video Object Segmentation,2022,10.1109/cvpr52688.2022.00491,I10,0
+https://openalex.org/W4312695920,REX: Reasoning-aware and Grounded Explanation,2022,10.1109/cvpr52688.2022.01514,I17|I18,0
+https://openalex.org/W4312852845,Multi-View Transformer for 3D Visual Grounding,2022,10.1109/cvpr52688.2022.01508,I02|I17,0
+https://openalex.org/W4312906427,Rethinking and Improving Feature Pyramids for One-Stage Referring Expression Comprehension,2022,10.1109/tip.2022.3227466,I07,0
+https://openalex.org/W4312981390,Multi-Level Representation Learning with Semantic Alignment for Referring Video Object Segmentation,2022,10.1109/cvpr52688.2022.00494,I10|I15,0
+https://openalex.org/W4313145013,Improving Visual Grounding with Visual-Linguistic Verification and Iterative Reasoning,2022,10.1109/cvpr52688.2022.00928,I18,0
+https://openalex.org/W4313178305,A Bayesian Framework of Non-Synchronous Measurements at Coprime Positions for Sound Source Localization With High Resolution,2022,10.1109/tim.2022.3223143,I13,0
+https://openalex.org/W4313184803,Scene-Text Oriented Referring Expression Comprehension,2022,10.1109/tmm.2022.3219642,I07,0
+https://openalex.org/W4313194946,Language-Attention Modular-Network for Relational Referring Expression Comprehension in Videos,2022,10.1109/icpr56361.2022.9956465,I07,0
+https://openalex.org/W4313427326,RES-StS: Referring Expression Speaker via Self-Training With Scorer for Goal-Oriented Vision-Language Navigation,2023,10.1109/tcsvt.2022.3233554,I07,0
+https://openalex.org/W4315777935,Multi-Speaker Localization by Central and Lateral Microphone Arrays Based on the Combination of 2D-SRP and Subband GEVD Algorithms,2022,10.1109/icsc56524.2022.10009454,I12|I13,0
+https://openalex.org/W4318954130,Multiple Relational Learning Network for Joint Referring Expression Comprehension and Segmentation,2023,10.1109/tmm.2023.3241802,I07,0
+https://openalex.org/W4319300806,Exploiting Visual Context Semantics for Sound Source Localization,2023,10.1109/wacv56688.2023.00517,I12,0
+https://openalex.org/W4319300945,Guiding Visual Question Answering with Attention Priors,2023,10.1109/wacv56688.2023.00436,I17|I18,0
+https://openalex.org/W4319663701,Stochastic Computing Design and Implementation of a Sound Source Localization System,2023,10.1109/jetcas.2023.3243604,I13,0
+https://openalex.org/W4319862450,TDOA Estimation of Speech Source in Noisy Reverberant Environments,2023,10.1109/slt54892.2023.10023256,I12,0
+https://openalex.org/W4321020555,Observability Analysis of Graph SLAM-Based Joint Calibration of Multiple Microphone Arrays and Sound Source Localization,2023,10.1109/sii55687.2023.10039204,I13,0
+https://openalex.org/W4322730933,InterREC: An Interpretable Method for Referring Expression Comprehension,2023,10.1109/tmm.2023.3251111,I07,0
+https://openalex.org/W4323060438,Sound Source Localization Method Based on Densely Connected Convolutional Neural Network,2022,10.1109/icicsp55539.2022.10050682,I13,0
+https://openalex.org/W4323060546,Sound Source Identification Method Based on Location Optimization of Equivalent Sources,2022,10.1109/icicsp55539.2022.10050705,I12,0
+https://openalex.org/W4366967122,Text-Guided Image Manipulation via Generative Adversarial Network With Referring Image Segmentation-Based Guidance,2023,10.1109/access.2023.3269847,I08,0
+https://openalex.org/W4372259946,Diffusion-Based Sound Source Localization Using Networks of Planar Microphone Arrays,2023,10.1109/icassp49357.2023.10095405,I12,0
+https://openalex.org/W4372267673,MarginNCE: Robust Sound Localization with a Negative Margin,2023,10.1109/icassp49357.2023.10097234,I12|I13,0
+https://openalex.org/W4372270199,Generalized Relative Harmonic Coefficients,2023,10.1109/icassp49357.2023.10095371,I12|I13,0
+https://openalex.org/W4372338255,Joint Estimation of DOA and Distance in Noisy Reverberant Conditions,2023,10.1109/icassp49357.2023.10095320,I12|I13,0
+https://openalex.org/W4375868956,Counterfactual Two-Stage Debiasing For Video Corpus Moment Retrieval,2023,10.1109/icassp49357.2023.10095182,I05,0
+https://openalex.org/W4375928968,Variational Cross-Graph Reasoning and Adaptive Structured Semantics Learning for Compositional Temporal Grounding,2023,10.1109/tpami.2023.3274139,I14,0
+https://openalex.org/W4377711491,Multi-Modal Mutual Attention and Iterative Interaction for Referring Image Segmentation,2023,10.1109/tip.2023.3277791,I08,0
+https://openalex.org/W4379984073,Decoupling Multimodal Transformers for Referring Video Object Segmentation,2023,10.1109/tcsvt.2023.3284979,I10,0
+https://openalex.org/W4380303706,A Benchmark for Controllable Text -Image-to-Video Generation,2023,10.1109/tmm.2023.3284989,I07,0
+https://openalex.org/W4381415952,PiGLET: Pixel-Level Grounding of Language Expressions With Transformers,2023,10.1109/tpami.2023.3286760,I07|I18,0
+https://openalex.org/W4383108836,A Joint Modeling of Vision-Language-Action for Target-oriented Grasping in Clutter,2023,10.1109/icra48891.2023.10161041,I18,0
+https://openalex.org/W4383108863,Question Generation for Uncertainty Elimination in Referring Expressions in 3D Environments,2023,10.1109/icra48891.2023.10160386,I07|I18,0
+https://openalex.org/W4383109104,Towards Open-World Interactive Disambiguation for Robotic Grasping,2023,10.1109/icra48891.2023.10161333,I17|I18,0
+https://openalex.org/W4383172072,Differentiable Parsing and Visual Grounding of Natural Language Instructions for Object Placement,2023,10.1109/icra48891.2023.10160640,I17|I18,0
+https://openalex.org/W4384028531,Video Corpus Moment Retrieval via Deformable Multigranularity Feature Fusion and Adversarial Training,2023,10.1109/tcsvt.2023.3294567,I05,0
+https://openalex.org/W4385444770,Multiple Sound Source Localization Exploiting Robot Motion and Approaching Control,2023,10.1109/tim.2023.3298406,I13,0
+https://openalex.org/W4385489615,GVGNet: Gaze-Directed Visual Grounding for Learning Under-Specified Object Referring Intention,2023,10.1109/lra.2023.3301294,I07|I18,0
+https://openalex.org/W4385815576,Incorporating Visual Grounding In GCN For Zero-shot Learning Of Human Object Interaction Actions,2023,10.1109/cvprw59228.2023.00529,I17,1
+https://openalex.org/W4385872052,Research and Implementation of UAV Partial Discharge Detection Technology Based on Acoustic Array,2023,10.1109/isctis58954.2023.10213181,I13,0
+https://openalex.org/W4386065410,Learning to Segment Every Referring Object Point by Point,2023,10.1109/cvpr52729.2023.00295,I07,0
+https://openalex.org/W4386066064,Meta Compositional Referring Expression Segmentation,2023,10.1109/cvpr52729.2023.01866,I07,0
+https://openalex.org/W4386066126,"Generalized Decoding for Pixel, Image, and Language",2023,10.1109/cvpr52729.2023.01451,I09,0
+https://openalex.org/W4386066792,Context-aware Alignment and Mutual Masking for 3D-Language Pre-training,2023,10.1109/cvpr52729.2023.01057,I02|I18,0
+https://openalex.org/W4386071469,RefTeacher: A Strong Baseline for Semi-Supervised Referring Expression Comprehension,2023,10.1109/cvpr52729.2023.01835,I07,1
+https://openalex.org/W4386071652,Advancing Visual Grounding with Scene Knowledge: Benchmark and Method,2023,10.1109/cvpr52729.2023.01444,I18,0
+https://openalex.org/W4386075724,NS3D: Neuro-Symbolic Grounding of 3D Objects and Relations,2023,10.1109/cvpr52729.2023.00257,I01|I07,0
+https://openalex.org/W4386075974,Are Binary Annotations Sufficient? Video Moment Retrieval via Hierarchical Uncertainty-based Active Learning,2023,10.1109/cvpr52729.2023.02204,I05,0
+https://openalex.org/W4386076142,GRES: Generalized Referring Expression Segmentation,2023,10.1109/cvpr52729.2023.02259,I07,0
+https://openalex.org/W4386076698,ProTéGé: Untrimmed Pretraining for Video Temporal Grounding by Video Temporal Grounding,2023,10.1109/cvpr52729.2023.00636,I14,0
+https://openalex.org/W4386083089,DeCo: Decomposition and Reconstruction for Compositional Temporal Grounding via Coarse-to-Fine Contrastive Ranking,2023,10.1109/cvpr52729.2023.02215,I14,0
+https://openalex.org/W4386083094,Query - Dependent Video Representation for Moment Retrieval and Highlight Detection,2023,10.1109/cvpr52729.2023.02205,I05,0
+https://openalex.org/W4386158941,Movie Box Office Prediction With Self-Supervised and Visually Grounded Pretraining,2023,10.1109/icme55011.2023.00265,I18,0
+https://openalex.org/W4386590529,Interpretable Visual Question Answering Via Reasoning Supervision,2023,10.1109/icip49359.2023.10223156,I17|I18,0
+https://openalex.org/W4386609057,Cycle-Consistent Weakly Supervised Visual Grounding With Individual and Contextual Representations,2023,10.1109/tip.2023.3311917,I18,0
+https://openalex.org/W4386766790,Cross-Modality Knowledge Calibration Network for Video Corpus Moment Retrieval,2023,10.1109/tmm.2023.3316025,I05,0
+https://openalex.org/W4386973893,Inexactly Matched Referring Expression Comprehension With Rationale,2023,10.1109/tmm.2023.3318289,I07,0
+https://openalex.org/W4387445374,VGGAN: Visual Grounding GAN Using Panoptic Transformers,2023,10.1109/icivc58118.2023.10270121,I17|I18,0
+https://openalex.org/W4387935017,Decoupling-Cooperative Framework for Referring Expression Comprehension,2023,10.1109/lsp.2023.3327651,I07,0
+https://openalex.org/W4387986753,Dynamic MDETR: A Dynamic Multimodal Transformer Decoder for Visual Grounding,2023,10.1109/tpami.2023.3328185,I18,0
+https://openalex.org/W4388623402,SmartBelt: A Wearable Microphone Array for Sound Source Localization with Haptic Feedback,2023,10.1109/ro-man57019.2023.10309323,I13,0
+https://openalex.org/W4388739317,Microphone Pair Training for Robust Sound Source Localization With Diverse Array Configurations,2023,10.1109/lra.2023.3333700,I12,0
+https://openalex.org/W4389041140,Acoustic Localization Based on the D-S Evidence Theory for Pressurized Gas Leakage Detection,2023,10.1109/iai59504.2023.10327504,I13,0
+https://openalex.org/W4389061197,Technology of sound source localization based on incoming sound intensity,2023,10.1109/csit61576.2023.10324229,I12,0
+https://openalex.org/W4389352357,Context Disentangling and Prototype Inheriting for Robust Visual Grounding,2023,10.1109/tpami.2023.3339628,I17,0
+https://openalex.org/W4389352603,Time Delay Estimation for Sound Source Localization Using CNN-Based Multi-GCC Feature Fusion,2023,10.1109/access.2023.3340108,I13,0
+https://openalex.org/W4389371459,Cross-Aware Early Fusion With Stage-Divided Vision and Language Transformer Encoders for Referring Image Segmentation,2023,10.1109/tmm.2023.3340062,I08|I09,0
+https://openalex.org/W4389611248,Grounding Language for Robotic Manipulation via Skill Library,2023,10.1109/mlccim60412.2023.00062,I18,0
+https://openalex.org/W4389666637,GVCCI: Lifelong Learning of Visual Grounding for Language-Guided Robotic Manipulation,2023,10.1109/iros55552.2023.10342021,I17,0
+https://openalex.org/W4389667156,Weakly Supervised Referring Expression Grounding via Dynamic Self-Knowledge Distillation,2023,10.1109/iros55552.2023.10341909,I07,0
+https://openalex.org/W4389890968,Momentum Cross-Modal Contrastive Learning for Video Moment Retrieval,2023,10.1109/tcsvt.2023.3344097,I05,0
+https://openalex.org/W4390187197,Dual Masked Modeling for Weakly-Supervised Temporal Boundary Discovery,2023,10.1109/tmm.2023.3338084,I14,0
+https://openalex.org/W4390190349,Iterative Robust Visual Grounding with Masked Reference based Centerpoint Supervision,2023,10.1109/iccvw60793.2023.00501,I17|I18,0
+https://openalex.org/W4390754202,IFAN: An Icosahedral Feature Attention Network for Sound Source Localization,2024,10.1109/tim.2023.3348907,I12,0
+https://openalex.org/W4390871756,Referring Image Segmentation Using Text Supervision,2023,10.1109/iccv51070.2023.02022,I08,0
+https://openalex.org/W4390871962,ViewRefer: Grasp the Multi-view Knowledge for 3D Visual Grounding,2023,10.1109/iccv51070.2023.01410,I02|I17,0
+https://openalex.org/W4390872074,Learning Cross-Modal Affinity for Referring Video Object Segmentation Targeting Limited Samples,2023,10.1109/iccv51070.2023.00253,I10,0
+https://openalex.org/W4390872515,Robust Referring Video Object Segmentation with Cyclic Structural Consensus,2023,10.1109/iccv51070.2023.02032,I10,0
+https://openalex.org/W4390872868,OnlineRefer: A Simple Online Baseline for Referring Video Object Segmentation,2023,10.1109/iccv51070.2023.00259,I10,0
+https://openalex.org/W4390873204,Spectrum-guided Multi-granularity Referring Video Object Segmentation,2023,10.1109/iccv51070.2023.00091,I10,0
+https://openalex.org/W4390873208,Confidence-aware Pseudo-label Learning for Weakly Supervised Visual Grounding,2023,10.1109/iccv51070.2023.00265,I18,0
+https://openalex.org/W4390873341,UniVTG: Towards Unified Video-Language Temporal Grounding,2023,10.1109/iccv51070.2023.00262,I05|I14,0
+https://openalex.org/W4390873440,FACET: Fairness in Computer Vision Evaluation Benchmark,2023,10.1109/iccv51070.2023.01863,I17,0
+https://openalex.org/W4390874439,Multi3DRefer: Grounding Text Description to Multiple 3D Objects,2023,10.1109/iccv51070.2023.01397,I02|I18,0
+https://openalex.org/W4391094710,Research on the Influence of Multi-GCC Function Feature Fusion on the Accuracy of Time Delay Estimation,2023,10.1109/icicsp59554.2023.10390626,I13,0
+https://openalex.org/W4391094869,A Sound Source Localization Method Based on Multipath Combined Matching Pursuit,2023,10.1109/icicsp59554.2023.10390766,I13,0
+https://openalex.org/W4391115010,Application of Microphone Array Using Compressed Sensing Algorithm for Abnormal Sound Localization in Aircraft Strength Test,2023,10.1109/icicsp59554.2023.10390755,I13,0
+https://openalex.org/W4391115044,Super-Resolution Sound Source Localization by Iterative Bayesian Focusing Algorithm with Off-Grid Model,2023,10.1109/icicsp59554.2023.10390745,I13,0
+https://openalex.org/W4391334585,Auditory Cortex-Inspired Spectral Attention Modulation for Binaural Sound Localization in HRTF Mismatch,2024,10.1109/icassp48485.2024.10446210,I12,0
+https://openalex.org/W4391594029,Robust Audio-Visual Contrastive Learning for Proposal-Based Self-Supervised Sound Source Localization in Videos,2024,10.1109/tpami.2024.3363508,I12|I13,0
+https://openalex.org/W4391677999,Real Time Sound Source Localization Using von-Mises ResNet,2024,10.1109/sii58957.2024.10417224,I12,0
+https://openalex.org/W4391894652,A Study on the Localization of Partial Discharge Using Ngccphat CNN,2023,10.1109/icnepe60694.2023.10429100,I13,0
+https://openalex.org/W4391941517,Zero-Shot Video Grounding With Pseudo Query Lookup and Verification,2024,10.1109/tip.2024.3365249,I15,0
+https://openalex.org/W4392025281,Generalized Cross-Correlation Delay Estimation Algorithm Based on Improved LMS Adaptive Filtering,2023,10.1109/icmnwc60182.2023.10435805,I12|I13,0
+https://openalex.org/W4392449449,Toward Robust Referring Image Segmentation,2024,10.1109/tip.2024.3371348,I08,0
+https://openalex.org/W4392902762,Self-Motion As Supervision For Egocentric Audiovisual Localization,2024,10.1109/icassp48485.2024.10447683,I12,0
+https://openalex.org/W4392903429,Binauralmusic: A Diverse Dataset for Improving Cross-Modal Binaural Audio Generation,2024,10.1109/icassp48485.2024.10448509,I12,0
+https://openalex.org/W4392903575,Binaural Sound Source Localization Using a Hybrid Time and Frequency Domain Model,2024,10.1109/icassp48485.2024.10448005,I12,0
+https://openalex.org/W4393033685,Sound Source Localization in Spherical Harmonics Domain Based on High-Order Ambisonics Signals Enhancement Neural Network,2024,10.1109/access.2024.3380355,I12,0
+https://openalex.org/W4393140817,A Transformer-based Framework for Visual Grounding on 3D Point Clouds,2024,10.1109/aisp61396.2024.10475280,I02|I17,0
+https://openalex.org/W4393141248,Sound Source Direction Localization Scheme on Smart Phones with Dual Microphones,2023,10.1109/csat61646.2023.00160,I13,0
+https://openalex.org/W4393372617,The Neural-SRP Method for Positional Sound Source Localization,2023,10.1109/ieeeconf59524.2023.10476973,I13,0
+https://openalex.org/W4394597165,Can CLIP Help Sound Source Localization?,2024,10.1109/wacv57701.2024.00561,I12,0
+https://openalex.org/W4394597381,Augment the Pairs: Semantics-Preserving Image-Caption Pair Augmentation for Grounding-Based Vision and Language Models,2024,10.1109/wacv57701.2024.00543,I06,0
+https://openalex.org/W4394597544,Investigating the Role of Attribute Context in Vision-Language Models for Object Recognition and Detection,2024,10.1109/wacv57701.2024.00539,I06,0
+https://openalex.org/W4394625732,Zero-Shot Video Moment Retrieval from Frozen Vision-Language Models,2024,10.1109/wacv57701.2024.00538,I05,0
+https://openalex.org/W4394625860,Semantic Fusion Augmentation and Semantic Boundary Detection: A Novel Approach to Multi-Target Video Moment Retrieval,2024,10.1109/wacv57701.2024.00664,I05,0
+https://openalex.org/W4394712407,Research on Sound Source Localization and Path Planning with SLAM Maps,2023,10.1109/icraic61978.2023.00068,I13,0
+https://openalex.org/W4394862671,Cross-modal Contrastive Learning with Asymmetric Co-attention Network for Video Moment Retrieval,2024,10.1109/wacvw60836.2024.00071,I05|I15,0
+https://openalex.org/W4396853404,Sound Source Localization and Classification for Emergency Vehicle Siren Detection Using Resource Constrained Systems,2024,10.1109/radioelektronika61599.2024.10524053,I12|I13,0
+https://openalex.org/W4396941566,An Underwater Wideband Sound Source Localization Method Based on Light Neural Network Structure,2024,10.1109/jsen.2024.3398578,I12|I13,0
+https://openalex.org/W4399146361,BAVS: Bootstrapping Audio-Visual Segmentation by Integrating Foundation Knowledge,2024,10.1109/tmm.2024.3405622,I04,0
+https://openalex.org/W4399415395,SLAM-Based Joint Calibration of Multiple Asynchronous Microphone Arrays and Sound Source Localization,2024,10.1109/tro.2024.3410456,I13,0
+https://openalex.org/W4399452314,Subtask Prior-Driven Optimized Mechanism on Joint Video Moment Retrieval and Highlight Detection,2024,10.1109/tcsvt.2024.3409897,I05,0
+https://openalex.org/W4399563930,Cross3DVG: Cross-Dataset 3D Visual Grounding on Different RGB-D Scans,2024,10.1109/3dv62453.2024.00033,I02|I17,0
+https://openalex.org/W4399850021,Cross-modal Spectral Fusion Model for Referring Video Object Segmentation,2024,10.1109/iceiec61773.2024.10561688,I10,0
+https://openalex.org/W4400032968,Temporally Consistent Referring Video Object Segmentation With Hybrid Memory,2024,10.1109/tcsvt.2024.3419119,I09|I10,0
+https://openalex.org/W4400314297,MLP: Motion Label Prior for Temporal Sentence Localization in Untrimmed 3D Human Motions,2024,10.1109/tcsvt.2024.3421565,I05,0
+https://openalex.org/W4400314890,Language-Guided Progressive Attention for Visual Grounding in Remote Sensing Images,2024,10.1109/tgrs.2024.3423663,I17,0
+https://openalex.org/W4400487957,ViewInfer3D: 3D Visual Grounding Based on Embodied Viewpoint Inference,2024,10.1109/lra.2024.3426286,I02|I18,0
+https://openalex.org/W4400810332,Zero-Shot Video Moment Retrieval With Angular Reconstructive Text Embeddings,2024,10.1109/tmm.2024.3396272,I05,0
+https://openalex.org/W4401162963,Fuzzy Multimodal Graph Reasoning for Human-Centric Instructional Video Grounding,2024,10.1109/tfuzz.2024.3436030,I15,0
+https://openalex.org/W4401326634,Feature Aggregation in Joint Sound Classification and Localization Neural Networks,2024,10.1109/access.2024.3438947,I12,0
+https://openalex.org/W4401414646,PROGrasp: Pragmatic Human-Robot Communication for Object Grasping,2024,10.1109/icra57147.2024.10610543,I18,0
+https://openalex.org/W4401416473,Towards Unified Interactive Visual Grounding in The Wild,2024,10.1109/icra57147.2024.10611354,I18,0
+https://openalex.org/W4401416853,LLM-Grounder: Open-Vocabulary 3D Visual Grounding with Large Language Model as an Agent,2024,10.1109/icra57147.2024.10610443,I02|I18,0
+https://openalex.org/W4401417236,Bridging Zero-shot Object Navigation and Foundation Models through Pixel-Guided Navigation Skill,2024,10.1109/icra57147.2024.10610499,I17,0
+https://openalex.org/W4401567339,"Gist, Content, Target-Oriented: A 3-Level Human-Like Framework for Video Moment Retrieval",2024,10.1109/tmm.2024.3443672,I05,0
+https://openalex.org/W4401607425,Progressive Semantic Reconstruction Network for Weakly Supervised Referring Expression Grounding,2024,10.1109/tcsvt.2024.3433547,I07,0
+https://openalex.org/W4401608286,Enhancing Sound Source Localization via False Negative Elimination,2024,10.1109/tpami.2024.3444029,I13,0
+https://openalex.org/W4401693120,An Improved Time Delay Estimation Algorithm in Microphone Array Sound Source Localization,2024,10.1109/icma61710.2024.10633067,I12|I13,0
+https://openalex.org/W4401943112,Structural and Contrastive Guidance Mining for Weakly-Supervised Language Moment Localization,2024,10.1109/access.2024.3450878,I15,0
+https://openalex.org/W4401991036,Dual Attribute-Spatial Relation Alignment for 3D Visual Grounding,2024,10.1109/icmew63481.2024.10645436,I02|I18,0
+https://openalex.org/W4401991051,Enhancing Video Grounding with Dual-Path Modality Fusion on Animal Kingdom Datasets,2024,10.1109/icmew63481.2024.10645365,I15,0
+https://openalex.org/W4402039847,A Masked Reference Token Supervision-Based Iterative Visual-Language Framework for Robust Visual Grounding,2024,10.1109/tcsvt.2024.3452418,I17|I18,0
+https://openalex.org/W4402351502,MemoTiChat: A Memory-Augmented Time-Sensitive Model for Ultra-Long Video Understanding,2024,10.1109/ijcnn60899.2024.10649977,I14,0
+https://openalex.org/W4402353466,PSAIR: A Neuro-Symbolic Approach to Zero-Shot Visual Grounding,2024,10.1109/ijcnn60899.2024.10649948,I17,0
+https://openalex.org/W4402592562,Phase Interrogation of Fiber-Optic Interferometric Acoustic/Vibration Sensors in Restricted Spectral Ranges,2024,10.1109/jsen.2024.3459621,I13,0
+https://openalex.org/W4402660082,Omni-Q: Omni-Directional Scene Understanding for Unsupervised Visual Grounding,2024,10.1109/cvpr52733.2024.01352,I18,0
+https://openalex.org/W4402660154,UniVS: Unified and Universal Video Segmentation with Prompts as Queries,2024,10.1109/cvpr52733.2024.00311,I09,0
+https://openalex.org/W4402660158,Towards CLIP-Driven Language-Free 3D Visual Grounding via 2D-3D Relational Enhancement and Consistency,2024,10.1109/cvpr52733.2024.01241,I02|I17,0
+https://openalex.org/W4402661190,Bidirectional Mask Selection for Zero-Shot Referring Image Segmentation,2024,10.1109/tcsvt.2024.3460874,I08,0
+https://openalex.org/W4402702940,Prompt-Driven Referring Image Segmentation with Instance Contrasting,2024,10.1109/cvpr52733.2024.00395,I08,0
+https://openalex.org/W4402702968,SUGAR : Pre-training 3D Visual Representations for Robotics,2024,10.1109/cvpr52733.2024.01709,I07,0
+https://openalex.org/W4402703023,Mask Grounding for Referring Image Segmentation,2024,10.1109/cvpr52733.2024.02509,I08|I18,0
+https://openalex.org/W4402716271,ScanFormer: Referring Expression Comprehension by Iteratively Scanning,2024,10.1109/cvpr52733.2024.01277,I07,0
+https://openalex.org/W4402716380,MiKASA: Multi-Key-Anchor & Scene-Aware Transformer for 3D Visual Grounding,2024,10.1109/cvpr52733.2024.01340,I02|I18,0
+https://openalex.org/W4402726986,Unveiling the Power of Audio-Visual Early Fusion Transformers with Dense Interactions Through Masked Modeling,2024,10.1109/cvpr52733.2024.02567,I04,0
+https://openalex.org/W4402727124,GSVA: Generalized Segmentation via Multimodal Large Language Models,2024,10.1109/cvpr52733.2024.00370,I07,0
+https://openalex.org/W4402727388,Revisiting Counterfactual Problems in Referring Expression Comprehension,2024,10.1109/cvpr52733.2024.01276,I07,0
+https://openalex.org/W4402727552,Context-Guided Spatio-Temporal Video Grounding,2024,10.1109/cvpr52733.2024.01735,I15,0
+https://openalex.org/W4402727708,Multi-Attribute Interactions Matter for 3D Visual Grounding,2024,10.1109/cvpr52733.2024.01633,I02|I17,0
+https://openalex.org/W4402742432,Grid Hopping in Sensor Networks: Acceleration Strategies for Single-Step Estimation Algorithms,2024,10.1109/tsp.2024.3465842,I12,0
+https://openalex.org/W4402753610,Curriculum Point Prompting for Weakly-Supervised Referring Image Segmentation,2024,10.1109/cvpr52733.2024.01301,I08,0
+https://openalex.org/W4402753794,Unraveling Instance Associations: A Closer Look for Audio-Visual Segmentation,2024,10.1109/cvpr52733.2024.02502,I04,0
+https://openalex.org/W4402754253,Viewpoint-Aware Visual Grounding in 3D Scenes,2024,10.1109/cvpr52733.2024.01333,I01|I02|I07|I18,0
+https://openalex.org/W4402769251,MCCE-REC: MLLM-Driven Cross-Modal Contrastive Entropy Model for Zero-Shot Referring Expression Comprehension,2024,10.1109/tcsvt.2024.3462100,I07,0
+https://openalex.org/W4402778219,G 3 -LQ: Marrying Hyperbolic Alignment with Explicit Semantic-Geometric Modeling for 3D Visual Grounding,2024,10.1109/cvpr52733.2024.01320,I02|I18,0
+https://openalex.org/W4402904002,New GCC-TDOA Compensation Method Combined with the Wavelet Threshold Filtering*,2024,10.1109/wrcsara64167.2024.10685760,I12|I13,0
+https://openalex.org/W4402915848,Towards Generalizable Referring Image Segmentation Via Target Prompt And Visual Coherence,2024,10.1109/icip51287.2024.10647728,I08,0
+https://openalex.org/W4402916432,InViG: Benchmarking Open-Ended Interactive Visual Grounding with 500K Dialogues,2024,10.1109/cvprw63382.2024.00560,I18,0
+https://openalex.org/W4402917053,ChatVTG: Video Temporal Grounding via Chat with Video Dialogue Large Language Models,2024,10.1109/cvprw63382.2024.00191,I14,0
+https://openalex.org/W4402968262,A Spatial-Frequency Fusion Strategy Based on Linguistic Query Refinement for RSVG,2024,10.1109/tgrs.2024.3471082,I17,0
+https://openalex.org/W4402979804,Temporal Self-Paced Proposal Learning for Weakly-Supervised Video Moment Retrieval and Highlight Detection,2024,10.1109/icme57554.2024.10687638,I05,0
+https://openalex.org/W4403125267,Cramér-Rao Bound Analysis for MUSIC-Like Source Number Estimation in Indoor Sound Source Localization,2024,10.1109/ucom62433.2024.10695895,I13,0
+https://openalex.org/W4403211854,A Study of Sound Source Localization Based on Improved Time Delay Features and the Convolutional Neural Network,2024,10.1109/icnc-fskd64080.2024.10702302,I12|I13,0
+https://openalex.org/W4403277651,CHAWA: Overcoming Phase Anomalies in Sound Localization,2024,10.1109/access.2024.3476492,I12,0
+https://openalex.org/W4403420690,Deep Learning Based Hybrid Vision Method for Tunnel Liner Falling Block Recognition Research,2024,10.1109/icipca61593.2024.10709074,I12,0
+https://openalex.org/W4403510639,Fast Demodulated White-Light Interferometry-Based Measurement and Theoretical Verification of Mechanical Sensitivity of MEMS Biomimetic Microphone With Fiber-Optic Fabry-Pérot Interferometer,2024,10.1109/jsen.2024.3479197,I13,0
+https://openalex.org/W4403534649,Robust Autonomous Summoning Capabilities for a Patient Assistive Mobile Robot,2024,10.1109/icarm62033.2024.10715826,I12,0
+https://openalex.org/W4403759580,Adversarial Transfer Learning for Underwater Sound Source Localization Based on Horizontal Line Array,2024,10.1109/coa58979.2024.10723609,I12,0
+https://openalex.org/W4404035901,A Regionally Indicated Visual Grounding Network for Remote Sensing Images,2024,10.1109/tgrs.2024.3490847,I18,0
+https://openalex.org/W4404370818,Learning to Diversify for Robust Video Moment Retrieval,2024,10.1109/tcsvt.2024.3498599,I05,0
+https://openalex.org/W4404521023,Language-Guided Contextual Transformer Network for Referring Video Object Segmentation,2024,10.1109/tensymp61132.2024.10752327,I10,0
+https://openalex.org/W4404609393,Fine-Grained Visual Text Prompting,2024,10.1109/tpami.2024.3504568,I07,0
+https://openalex.org/W4404627511,A Real-Time Sound Source Localization System for Robotic Vacuum Cleaners With a Microphone Array,2024,10.1109/jsen.2024.3500007,I12,0
+https://openalex.org/W4404788100,HearLoc: Locating Unknown Sound Sources in 3D With a Small-Sized Microphone Array,2024,10.1109/tmc.2024.3507035,I13,0
+https://openalex.org/W4404835573,IPDnet: A Universal Direct-Path IPD Estimation Network for Sound Source Localization,2024,10.1109/taslp.2024.3507560,I13,0
+https://openalex.org/W4405304798,Information-Aware Joint Calibration of Microphone Array and Sound Source Localization,2024,10.1109/ipin62893.2024.10786166,I13,0
+https://openalex.org/W4405490474,A Novel Sound Source Localization Method Using Transformer,2024,10.1109/iciibms62405.2024.10792800,I12,0
+https://openalex.org/W4405521305,DiffusionVMR: Diffusion Model for Joint Video Moment Retrieval and Highlight Detection,2024,10.1109/tnnls.2024.3516033,I05,0
+https://openalex.org/W4405709611,Quantization-Error-Free Soft Label for 2D Sound Source Localization,2024,10.1109/iscslp63861.2024.10800169,I12,0
+https://openalex.org/W4405785140,Transcrib3D: 3D Referring Expression Resolution through Large Language Models,2024,10.1109/iros58592.2024.10802793,I01|I07,0
+https://openalex.org/W4405785362,Learning Temporally Composable Task Segmentations with Language,2024,10.1109/iros58592.2024.10802712,I05,0
+https://openalex.org/W4405786400,Polaris: Open-ended Interactive Robotic Manipulation via Syn2Real Visual Grounding and Large Language Models,2024,10.1109/iros58592.2024.10801446,I18,0
+https://openalex.org/W4405787012,Uncertainty Estimation for Sound Source Localization With Deep Learning,2024,10.1109/tim.2024.3522632,I12|I13,0
+https://openalex.org/W4405974258,ReferSAM: Unleashing Segment Anything Model for Referring Image Segmentation,2025,10.1109/tcsvt.2024.3524543,I08,0
+https://openalex.org/W4406016316,Visual Question Answering in Robotic Surgery: A Comprehensive Review,2025,10.1109/access.2024.3525145,I18,0
+https://openalex.org/W4406193278,"Are VLMs Ready for Autonomous Driving? An Empirical Study from the Reliability, Data, and Metric Perspectives",2025,10.1109/iccv51701.2025.00621,I17|I18,0
+https://openalex.org/W4406265570,SoundFlower: A Robust Sound Source Localization System for Voice Assistants,2024,10.1109/icpads63350.2024.00022,I12,0
+https://openalex.org/W4406459651,Cross-Domain Underwater Sound Source Localization Based on Cross-Attention and Adversarial Knowledge Distillation,2024,10.1109/ccet62233.2024.10837831,I12,0
+https://openalex.org/W4406611278,Dual-branch Complementary Multimodal Interaction Mechanism for Joint Video Moment Retrieval and Highlight Detection,2024,10.1109/smc54092.2024.10831624,I05,0
+https://openalex.org/W4406612202,Resolving Spurious Temporal Location Dependency for Video Corpus Moment Retrieval,2024,10.1109/smc54092.2024.10831283,I05,1
+https://openalex.org/W4406612736,Enhancing Sound Source Localization in Blind Soccer: Analyzing Head Movement Strategies and Localization Abilities for Static and Dynamic Auditory Cues via a Virtual Spatial Acoustic System,2024,10.1109/smc54092.2024.10831620,I13,0
+https://openalex.org/W4406658155,Attention-Integrated CNN for Precise Sound Source Localization with Microphone Arrays,2024,10.1109/ist64061.2024.10843492,I12,0
+https://openalex.org/W4406733523,Know “No” Better: A Data-Driven Approach for Enhancing Negation Awareness in CLIP,2025,10.1109/iccv51701.2025.00271,I08,0
+https://openalex.org/W4406948955,Efficient Grounding DINO: Efficient Cross-Modality Fusion and Efficient Label Assignment for Visual Grounding in Remote Sensing,2025,10.1109/tgrs.2025.3536015,I18,0
+https://openalex.org/W4406983459,Phrase Decoupling Cross-Modal Hierarchical Matching and Progressive Position Correction for Visual Grounding,2025,10.1109/tmm.2025.3535345,I18,0
+https://openalex.org/W4407123469,Naver: a Neuro-Symbolic Compositional Automaton for Visual Grounding with Explicit Logic Reasoning,2025,10.1109/iccv51701.2025.02232,I07|I17|I18,0
+https://openalex.org/W4407168889,ETC: Temporal Boundary Expand Then Clarify for Weakly Supervised Video Grounding With Multimodal Large Language Model,2025,10.1109/tmm.2024.3521758,I15,0
+https://openalex.org/W4407461569,Chinese Vision-language Understanding based on Multimodal Pre-trained Models,2024,10.1109/cac63892.2024.10864877,I18,0
+https://openalex.org/W4407696146,Leveraging Multimodal-LLMs Assisted by Instance Segmentation for Intelligent Traffic Monitoring,2025,10.1109/iscc65549.2025.11325974,I17,0
+https://openalex.org/W4407900232,Moment-Aware Video Retrieval for Video Corpus Moment Retrieval,2025,10.1109/access.2025.3542720,I05,0
+https://openalex.org/W4408092256,Dual-Port Conditional Invertible Neural Network for Sound Intensity Compensation in Sound Source Localization,2025,10.1109/tim.2025.3547117,I12,0
+https://openalex.org/W4408145030,Pseudo-EV: Enhancing 3D Visual Grounding With Pseudo Embodied Viewpoint,2025,10.1109/tcsvt.2025.3547855,I02|I18,0
+https://openalex.org/W4408146641,A Novel Semi-Supervised Learning Approach for Referring Expression Comprehension,2024,10.1109/aeeca62331.2024.00101,I07,0
+https://openalex.org/W4408352564,Language-based Audio Moment Retrieval,2025,10.1109/icassp49660.2025.10890873,I05,0
+https://openalex.org/W4408352924,RefCap: Zero-shot Video Corpus Moment Retrieval Based on Refined Dense Video Captioning,2025,10.1109/icassp49660.2025.10888164,I05,0
+https://openalex.org/W4408353052,MixSense : Mixture of Vision Sense,2025,10.1109/icassp49660.2025.10889214,I07,0
+https://openalex.org/W4408353392,Brain MRI Segmentation with Language-Driven Detection and Context-Aware Descriptions,2025,10.1109/icassp49660.2025.10887845,I06,0
+https://openalex.org/W4408355075,Mask-Weighted Spatial Likelihood Coding for Speaker-Independent Joint Localization and Mask Estimation,2025,10.1109/icassp49660.2025.10887963,I12,0
+https://openalex.org/W4408355811,Diversified Augmentation with Domain Adaptation for Debiased Video Temporal Grounding,2025,10.1109/icassp49660.2025.10888960,I14,0
+https://openalex.org/W4408355852,Distributed-Robust Source Localization in Wireless Acoustic Sensor Networks,2025,10.1109/icassp49660.2025.10887576,I12,0
+https://openalex.org/W4408356800,A Critical Assessment of Visual Sound Source Localization Models Including Negative Audio,2025,10.1109/icassp49660.2025.10890384,I13,0
+https://openalex.org/W4408861047,Robust TDOA Estimation Using Kernel Density Estimation for Noisy Environments,2025,10.1109/icce63647.2025.10930190,I12|I13,0
+https://openalex.org/W4409129254,Semantics Alternating Enhancement and Bidirectional Aggregation for Referring Video Object Segmentation,2025,10.1109/tmm.2025.3557689,I10,0
+https://openalex.org/W4409261995,Background-Aware Moment Detection for Video Moment Retrieval,2025,10.1109/wacv61041.2025.00832,I05,0
+https://openalex.org/W4409262235,Learning Visual Grounding from Generative Vision and Language Model,2025,10.1109/wacv61041.2025.00782,I07|I18,0
+https://openalex.org/W4409262861,Moment of Untruth: Dealing with Negative Queries in Video Moment Retrieval,2025,10.1109/wacv61041.2025.00521,I05,0
+https://openalex.org/W4409263688,SoundLoc3D: Invisible 3D Sound Source Localization and Classification Using a Multimodal RGB-D Acoustic Camera,2025,10.1109/wacv61041.2025.00528,I12,0
+https://openalex.org/W4409310745,Antinoise and Antiairflow Sound Source Tracking System for Drones,2025,10.1109/jsen.2025.3557166,I13,0
+https://openalex.org/W4409494608,Low-Frequency Sound Source Localization Algorithm for Small-Aperture AVSA Under Nonuniform Noise Scenarios,2025,10.1109/tim.2025.3561398,I12|I13,0
+https://openalex.org/W4409738292,Moment Quantization for Video Temporal Grounding,2025,10.1109/iccv51701.2025.01873,I14,0
+https://openalex.org/W4409985823,Bring Adaptive Binding Prototypes to Generalized Referring Expression Segmentation,2025,10.1109/tmm.2025.3565964,I07,0
+https://openalex.org/W4410086715,Exploring Grounding Abilities in Vision-Language Models Through Contextual Perception,2025,10.1109/tcds.2025.3566649,I17,0
+https://openalex.org/W4410114623,DiViCo: Disentangled Visual Token Compression for Efficient Large Vision-Language Model,2025,10.1109/tcsvt.2025.3567138,I15,0
+https://openalex.org/W4410226751,GeoPix: A multimodal large language model for pixel-level image understanding in remote sensing,2025,10.1109/mgrs.2025.3560293,I18,0
+https://openalex.org/W4410296634,Medvisiochat: A Multimodal Large Language Model Framework for Interpretable Diagnosis with Visual Grounding in CXRs,2025,10.1109/isbi60581.2025.10981156,I18,0
+https://openalex.org/W4410297166,A Comparison of Object Detection and Phrase Grounding Models in Chest X-Ray Abnormality Localization Using Eye-Tracking Data,2025,10.1109/isbi60581.2025.10981290,I06,0
+https://openalex.org/W4410949812,SonicBoom: Contact Localization Using Array of Microphones,2025,10.1109/lra.2025.3576067,I12,0
+https://openalex.org/W4411270413,RRSECS: Referring remote sensing expression comprehension and segmentation,2025,10.1109/mgrs.2025.3574685,I08|I18,0
+https://openalex.org/W4411270956,Rethinking Cross-Modal Interaction for Efficient Referring Image Segmentation,2025,10.1109/lra.2025.3579604,I08,0
+https://openalex.org/W4411336843,New Dataset and Methods for Fine-Grained Compositional Referring Expression Comprehension via Specialist-MLLM Collaboration,2025,10.1109/tpami.2025.3580090,I07,0
+https://openalex.org/W4411409919,Fast Cyclostationary Beamforming Algorithm Based on Snapshot Matrix for Localization of Cyclostationary Sound Sources,2024,10.1109/meae62008.2024.11026673,I12,0
+https://openalex.org/W4411640042,A Comprehensive Multisnapshot Joint Estimation Algorithm for Sound Source Localization,2025,10.1109/jsen.2025.3581242,I12,0
+https://openalex.org/W4411640154,CAT+: Investigating and Enhancing Audio-Visual Understanding in Large Language Models,2025,10.1109/tpami.2025.3582389,I03|I17|I18,0
+https://openalex.org/W4412345875,Research on Algorithms for Reducing Rotor Noise in Drones Based on Microphone Arrays,2025,10.1109/isctis65944.2025.11065931,I13,0
+https://openalex.org/W4412605353,Multi-Grained Vision-and-Language Model for Medical Image and Text Alignment,2025,10.1109/tmm.2025.3590930,I06,0
+https://openalex.org/W4412985468,Phrase Grounding-Based Style Transfer for Single-Domain Generalized Object Detection,2025,10.1109/tcsvt.2025.3596089,I06,0
+https://openalex.org/W4413050402,Uncertainty-Aware Medical Diagnostic Phrase Identification and Grounding,2025,10.1109/tpami.2025.3596878,I06,0
+https://openalex.org/W4413144530,Revisiting Audio-Visual Segmentation with Vision-Centric Transformer,2025,10.1109/cvpr52734.2025.00782,I04,0
+https://openalex.org/W4413145061,On the Consistency of Video Large Language Models in Temporal Comprehension,2025,10.1109/cvpr52734.2025.01280,I14,0
+https://openalex.org/W4413145105,Robust Audio-Visual Segmentation via Audio-Guided Visual Convergent Alignment,2025,10.1109/cvpr52734.2025.02693,I04,0
+https://openalex.org/W4413145575,Task-aware Cross-modal Feature Refinement Transformer with Large Language Models for Visual Grounding,2025,10.1109/cvpr52734.2025.00372,I07|I18,0
+https://openalex.org/W4413145621,ProxyTransformation: Preshaping Point Cloud Manifold With Proxy Attention For 3D Visual Grounding,2025,10.1109/cvpr52734.2025.02289,I02|I17,0
+https://openalex.org/W4413145658,COUNTS: Benchmarking Object Detectors and Multimodal Large Language Models under Distribution Shifts,2025,10.1109/cvpr52734.2025.00858,I17,0
+https://openalex.org/W4413145766,Omni-RGPT: Unifying Image and Video Region-level Understanding via Token Marks,2025,10.1109/cvpr52734.2025.00371,I07,0
+https://openalex.org/W4413146091,Decoupled Motion Expression Video Segmentation,2025,10.1109/cvpr52734.2025.01290,I10,0
+https://openalex.org/W4413146116,Enhancing Video-LLM Reasoning via Agent-of-Thoughts Distillation,2025,10.1109/cvpr52734.2025.00797,I14,0
+https://openalex.org/W4413146582,Cross-modal Causal Relation Alignment for Video Question Grounding,2025,10.1109/cvpr52734.2025.02243,I14,1
+https://openalex.org/W4413147076,SAMWISE: Infusing Wisdom in SAM2 for Text-Driven Video Segmentation,2025,10.1109/cvpr52734.2025.00322,I10,0
+https://openalex.org/W4413147327,Mitigating Object Hallucinations in Large Vision-Language Models with Assembly of Global and Local Attention,2025,10.1109/cvpr52734.2025.02784,I17,0
+https://openalex.org/W4413147628,SegAgent: Exploring Pixel Understanding Capabilities in MLLMs by Imitating Human Annotator Trajectories,2025,10.1109/cvpr52734.2025.00349,I17,0
+https://openalex.org/W4413147697,Hybrid Global-Local Representation with Augmented Spatial Guidance for Zero-Shot Referring Image Segmentation,2025,10.1109/cvpr52734.2025.02759,I08|I09,0
+https://openalex.org/W4413157181,Beyond Human Perception: Understanding Multi-Object World from Monocular View,2025,10.1109/cvpr52734.2025.00355,I02|I17,0
+https://openalex.org/W4413157975,Motion-Grounded Video Reasoning: Understanding and Perceiving Motion at Pixel Level,2025,10.1109/cvpr52734.2025.00806,I17|I18,0
+https://openalex.org/W4413158375,Interpreting Object-level Foundation Models via Visual Precision Search,2025,10.1109/cvpr52734.2025.02796,I17|I18,0
+https://openalex.org/W4413158431,ReasonGrounder: LVLM-Guided Hierarchical Feature Splatting for Open-Vocabulary 3D Visual Grounding and Reasoning,2025,10.1109/cvpr52734.2025.00352,I02|I18,0
+https://openalex.org/W4413278006,Visual Prompting Through Image Mines,2025,10.1109/icip55913.2025.11084631,I17,0
+https://openalex.org/W4413278502,GMIS: Marrying Grounding-DINO and Motion Iterative Segment Anything Model for Referring Video Object Segmentation,2025,10.1109/prmvai65741.2025.11108410,I10,0
+https://openalex.org/W4413472233,Complementary and Contrastive Learning for Audio-Visual Segmentation,2025,10.1109/tmm.2025.3599048,I04,0
+https://openalex.org/W4413925281,A Parameter-Efficient Tuning Framework for Language-Guided Object Grounding and Robot Grasping,2025,10.1109/icra55743.2025.11128679,I07,0
+https://openalex.org/W4413925860,3DWG: 3D Weakly Supervised Visual Grounding via Category and Instance-Level Alignment,2025,10.1109/icra55743.2025.11127295,I18,0
+https://openalex.org/W4413945175,3D Spatial Understanding in MLLMs: Disambiguation and Evaluation,2025,10.1109/icra55743.2025.11128559,I02|I18,0
+https://openalex.org/W4413979333,MASSLOC: A Massive Sound Source Localization System Based on Direction-of-Arrival Estimation and Complementary Zadoff–Chu Sequences,2025,10.1109/tim.2025.3606066,I12|I13,0
+https://openalex.org/W4414054289,Improving Generalized Visual Grounding With Instance-Aware Joint Learning,2025,10.1109/tpami.2025.3607387,I07|I18,0
+https://openalex.org/W4414117403,"M$^{3}$3D: A Multimodal, Multilingual and Multitask Dataset for Grounded Document-Level Information Extraction",2025,10.1109/tpami.2025.3609288,I17|I18,1
+https://openalex.org/W4414153650,Visual Geo-Localization Based on Pretrained Models With Global and Local Features,2025,10.1109/jstars.2025.3609308,I18,0
+https://openalex.org/W4414197755,Revisiting Multi-Modal LLM Evaluation,2025,10.1109/cvprw67362.2025.00060,I07,0
+https://openalex.org/W4414198232,MerCulture: A Comprehensive Benchmark to Evaluate Vision-Language Models on Cultural Understanding in Singapore,2025,10.1109/cvprw67362.2025.00061,I17|I18,0
+https://openalex.org/W4414198468,A Lightweight Moment Retrieval System with Global Re-Ranking and Robust Adaptive Bidirectional Temporal Search,2025,10.1109/cvprw67362.2025.00356,I05,0
+https://openalex.org/W4414198960,Towards Efficient and Robust Moment Retrieval System: A Unified Framework for Multi-Granularity Models and Temporal Reranking,2025,10.1109/cvprw67362.2025.00357,I05,0
+https://openalex.org/W4414199061,"Behind the Magic, MERLIM: Multi-Modal Evaluation Benchmark for Large Image-Language Models",2025,10.1109/cvprw67362.2025.00054,I17,0
+https://openalex.org/W4414270821,A Steered Response Power Method for Sound Source Localization With Generic Acoustic Models,2025,10.1109/taslpro.2025.3611789,I12|I13,0
+https://openalex.org/W4414431971,DBCON: Dual Bias Control in Zero-Shot Video Moment Retrieval,2025,10.1109/access.2025.3613635,I05,0
+https://openalex.org/W4414459554,OVG-HQ: Online Video Grounding with Hybrid-Modal Queries,2025,10.1109/iccv51701.2025.01959,I15,0
+https://openalex.org/W4414500538,DRN-BiLSTM-Based Algorithm for Sound Source Localization in Reverberant Environments,2025,10.1109/iccsn66511.2025.11172497,I13,0
+https://openalex.org/W4414760370,PropVG: End-To-End Proposal-Driven Visual Grounding with Multi-Granularity Discrimination,2025,10.1109/iccv51701.2025.00663,I17|I18,0
+https://openalex.org/W4414856890,DisTime: Distribution-Based Time Representation for Video Large Language Models,2025,10.1109/iccv51701.2025.02039,I14,0
+https://openalex.org/W4415250133,TennisTV: Do Multimodal Large Language Models Understand Tennis Rallies?,2026,10.1109/icassp55912.2026.11464804,I14,0
+https://openalex.org/W4415256879,Multi-Perspective Cross-Modal Object Encoding for Referring Expression Comprehension,2025,10.1109/tip.2025.3620129,I07,0
+https://openalex.org/W4415293121,Caption Assisted Multimodal Large Language Model for Video Moment Retrieval,2025,10.1109/tip.2025.3620124,I05,0
+https://openalex.org/W4415328512,Seeing the Trees for the Forest: Rethinking Weakly-Supervised Medical Visual Grounding,2025,10.1109/iccv51701.2025.02266,I18,0
+https://openalex.org/W4415399719,Robust Sound Source Localization Based on Phase and Amplitude Gradient Estimation Methods,2025,10.1109/icicc66840.2025.11199476,I12,0
+https://openalex.org/W4415708017,Localizing Step-by-Step: Multimodal Long Video Temporal Grounding with LLM,2025,10.1109/icme59968.2025.11209793,I14,0
+https://openalex.org/W4415708052,Multi-Grained Alignment for Visual Grounding,2025,10.1109/icme59968.2025.11210205,I18,0
+https://openalex.org/W4415708119,Mutual Semantic Bridged Tri-Tower Fusion for Audio-Visual Segmentation,2025,10.1109/icme59968.2025.11209503,I04,0
+https://openalex.org/W4415708600,Context-Enhanced Zero-Shot Video Temporal Grounding with Adaptive Boundary Refinement,2025,10.1109/icme59968.2025.11209776,I14,0
+https://openalex.org/W4415708946,Dynamic Feature-Focusing with Cross-Modal Semantic Alignment for Video Moment Retrieval and Highlight Detection,2025,10.1109/icme59968.2025.11209150,I05,0
+https://openalex.org/W4415709714,DF-Net: A Dual Fusion Network for Accurate Video Temporal Grounding,2025,10.1109/icme59968.2025.11209120,I14,0
+https://openalex.org/W4415822119,Take That for Me: Multimodal Exophora Resolution with Interactive Questioning for Ambiguous Out-of-View Instructions,2025,10.1109/ro-man63969.2025.11217563,I13,0
+https://openalex.org/W4415901348,Refer to Any Segmentation Mask Group with Vision-Language Prompts,2025,10.1109/iccv51701.2025.02029,I07,0
+https://openalex.org/W4415934765,Research on Sound Source Localization Method of Improved GQCA & BFA with Auadtree,2025,10.1109/iccnea66167.2025.11211970,I13,0
+https://openalex.org/W4415961091,Enrich and Detect: Video Temporal Grounding With Multimodal Llms,2025,10.1109/iccv51701.2025.02252,I14|I15,0
+https://openalex.org/W4416011362,Toward Visual Grounding: A Survey,2025,10.1109/tpami.2025.3630635,I06|I07|I18,0
+https://openalex.org/W4416068482,Point Linguist Model: Segment Any Object via Bridged Large 3D-Language Model,2026,10.1109/tmm.2026.3704928,I01|I09,0
+https://openalex.org/W4416177748,GC 3 VG: Generalized Multi-Task Visual Grounding With Coarse-to-Fine Consistency Constraints,2025,10.1109/tcsvt.2025.3632245,I18,0
+https://openalex.org/W4416213879,Seeing is Believing? Enhancing Vision-Language Navigation using Visual Perturbations,2025,10.1109/ijcnn64981.2025.11228883,I17,0
+https://openalex.org/W4416247160,Augmenting Moment Retrieval: Zero-Dependency Two-Stage Learning,2025,10.1109/iccv51701.2025.00325,I05,0
+https://openalex.org/W4416251543,Query Rephrasing for Context Independence in Scene Knowledge-guided Visual Grounding,2025,10.1109/ijcnn64981.2025.11228013,I18,0
+https://openalex.org/W4416252030,Manipulating the Bounding Box: Multimodal Controlled Backdoor Attacks on 3D Visual Grounding Models,2025,10.1109/ijcnn64981.2025.11229253,I02|I18,1
+https://openalex.org/W4416258833,Frequency-Domain Decomposition and Recomposition for Robust Audio–Visual Segmentation,2026,10.1109/tip.2026.3746987,I04,0
+https://openalex.org/W4416407682,LISA: A Layer-Wise Integration and Suppression Approach for Hallucination Mitigation in Multimodal Large Language Models,2026,10.1109/tmm.2026.3746742,I17,0
+https://openalex.org/W4416429327,IAD-GPT: Advancing Visual Knowledge in Multimodal Large Language Model for Industrial Anomaly Detection,2025,10.1109/tim.2025.3635334,I17|I18,0
+https://openalex.org/W4416582629,AirleakSIM: Using Cosys-AirSim to Benchmark Different Pressurized Airleak Localization Strategies,2025,10.1109/jsen.2025.3633879,I12,0
+https://openalex.org/W4416582830,Lightweight HSV-Based 3D Color Classification Module for Zero-Shot 3D Visual Grounding,2025,10.1109/access.2025.3636237,I02|I17,0
+https://openalex.org/W4416582952,Enhanced RPSO Acoustic Localization Algorithm With Fiber-Optic Fabry–Pérot Self-Calibration Multiplexing Demodulation System,2025,10.1109/jlt.2025.3636555,I13,0
+https://openalex.org/W4416618266,Active Localization of Close-Range Adversarial Acoustic Sources for Underwater Data Center Surveillance,2026,10.1109/joe.2026.3708407,I12|I13,0
+https://openalex.org/W4416714697,Flexible Context and Adaptive Attention for Visual Grounding,2025,10.1109/igarss55030.2025.11243943,I18,0
+https://openalex.org/W4416728352,Efficient Adaptation for Remote Sensing Visual Grounding,2025,10.1109/igarss55030.2025.11243354,I17,0
+https://openalex.org/W4416748641,Refer and Grasp: Vision-Language Guided Continuous Dexterous Grasping,2025,10.1109/iros60139.2025.11247415,I07|I18,0
+https://openalex.org/W4416749204,Sound Source Localization for Human-Robot Interaction in Outdoor Environments,2025,10.1109/iros60139.2025.11247033,I12,0
+https://openalex.org/W4416750218,AffordGrasp: In-Context Affordance Reasoning for Open-Vocabulary Task-Oriented Grasping in Clutter,2025,10.1109/iros60139.2025.11245995,I18,0
+https://openalex.org/W4416750313,3-D Multiple Sound Source Localization Based on a Five-Element Microphone Array,2025,10.1109/iros60139.2025.11246848,I13,0
+https://openalex.org/W4416750394,PCGE: Boosting 3D Visual Grounding via Progressive Comprehension and Geometric-topology Perception Enhancement,2025,10.1109/iros60139.2025.11246315,I02|I17|I18,0
+https://openalex.org/W4416756313,Sound Source Localization Using Multi-Dictionary Orthogonal Matching Pursuit in Reverberant Environments,2025,10.1109/taslpro.2025.3624966,I12|I13,0
+https://openalex.org/W4416922960,Design of UAV Visual-Language Collaborative Search and Rescue System Based on Visual Grounding,2025,10.1109/iscipt67144.2025.11265419,I18,0
+https://openalex.org/W4416933474,ChartPoint: Guiding MLLMs with Grounding Reflection for Chart Reasoning,2025,10.1109/iccv51701.2025.00047,I17,0
+https://openalex.org/W4416955858,SceneProp: Combining Neural Network and Markov Random Field for Scene-Graph Grounding,2026,10.1109/wacv61042.2026.00595,I06,0
+https://openalex.org/W4417009944,Making Dialogue Grounding Data Rich: A Three-Tier Data Synthesis Framework For Generalized Referring Expression Comprehension,2026,10.1109/icassp55912.2026.11462635,I07,0
+https://openalex.org/W4417102205,VLM4D: Towards Spatiotemporal Awareness in Vision Language Models,2025,10.1109/iccv51701.2025.00805,I14,0
+https://openalex.org/W4417183190,DeRIS: Decoupling Perception and Cognition for Enhanced Referring Image Segmentation Through Loopback Synergy,2025,10.1109/iccv51701.2025.01854,I08,0
+https://openalex.org/W4417256863,MLVTG: Mamba-Based Feature Alignment and LLM-Driven Purification for multi-modal Video Temporal Grounding,2026,10.1109/ijcnn69854.2026.11728610,I14,0
+https://openalex.org/W4417266589,Object-Centric Video Question Answering with Visual Grounding and Referring,2025,10.1109/iccv51701.2025.02068,I17,0
+https://openalex.org/W4417271127,Implicit Counterfactual Learning for Audio-Visual Segmentation,2025,10.1109/iccv51701.2025.02075,I04,0
+https://openalex.org/W4417271143,RingMo-Agent: A Unified Remote Sensing Foundation Model for Multi-Platform and Multi-Modal Reasoning,2026,10.1109/tpami.2026.3718699,I18,0
+https://openalex.org/W4417284346,SSP-SAM: SAM With Semantic-Spatial Prompt for Referring Expression Segmentation,2025,10.1109/tcsvt.2025.3643649,I07,0
+https://openalex.org/W4417308889,ELBO-T2IAlign: A Generic ELBO-Based Method for Calibrating Pixel-Level Text-Image Alignment in Diffusion Models,2026,10.1109/tip.2026.3709461,I08,0
+https://openalex.org/W4417325993,CXRAgent: Director-Orchestrated Multi-Stage Reasoning for Chest X-Ray Interpretation,2026,10.1109/tmi.2026.3713585,I18,0
+https://openalex.org/W4417534267,The Perceptual Observatory Characterizing Robustness and Grounding in MLLMs,2026,10.1109/wacv61042.2026.00166,I17,0
+https://openalex.org/W7115168683,Adaptive Scale Fusion via Uncertainty Estimation for Visual Grounding in Remote Sensing Images,2025,10.1109/tgrs.2025.3644749,I18,0
+https://openalex.org/W7116670169,Boosting Faithful Multi-Modal LLMs via Complementary Visual Grounding,2025,10.1109/tip.2025.3644140,I17|I18,0
+https://openalex.org/W7117972929,Message Passing Neural Networks for Sound Source Localization,2025,10.1109/telfor67910.2025.11314325,I13,0
+https://openalex.org/W7123341720,Uncertainty-Aware Audio-Visual Segmentation With Dynamic Fusion for Multimodal Alignment,2026,10.1109/tmm.2026.3651123,I04,0
+https://openalex.org/W7123821024,VideoExpert: Augmented LLM for Temporal-Sensitive Video Understanding,2026,10.1109/tcsvt.2026.3653742,I14,0
+https://openalex.org/W7124918478,"No Measuring Tape, No Wires, No Worries Scalable Ultrasound Arrays with Built-In RF Sync and Optical Localization",2025,10.1109/sensors59705.2025.11330991,I12|I13,0
+https://openalex.org/W7124961462,A Wireless Self-Calibrating Ultrasound Microphone Array with Sub-Microsecond Synchronization,2025,10.1109/sensors59705.2025.11330593,I13,0
+https://openalex.org/W7125039478,Robust Indoor Sound Source Localization via Coherent-to-Diffuse-Ratio–Weighted Time-Delay Features and a Residual Neural Network,2025,10.1109/icicml67980.2025.11333766,I12|I13,0
+https://openalex.org/W7125959518,Individual and Common Attack: Enhancing Transferability in VLP Models Through Modal Feature Exploitation,2026,10.1109/tip.2026.3651982,I17,1
+https://openalex.org/W7125984999,Research on Selective Auditory Processing in Blind Football Players - Effects of Noise on Sound Localization -,2025,10.1109/smc58881.2025.11343254,I12,0
+https://openalex.org/W7126064472,A Non-invasive Measurement System for Evaluating 3D Indoor Sound Source Localization Techniques,2025,10.1109/icfsp67350.2025.11353692,I12,0
+https://openalex.org/W7126169822,Dual-Position Single-Array Triangulation for Nearfield Sound Source Range Estimation,2025,10.1109/icicyta68677.2025.11362805,I12|I13,0
+https://openalex.org/W7127409075,Dual-Microphone Sound Source Localization Based on the State Transition Algorithm,2025,10.1109/icsmd67131.2025.11365334,I12|I13,0
+https://openalex.org/W7127418927,Extending Visual Dialog Beyond English: An Analysis of Monolingual and Multilingual Models,2025,10.1109/ism66958.2025.00052,I18,0
+https://openalex.org/W7128468864,PestScope: Exclusion-Aware Large Multimodal Model for Fine-Grained Agricultural Pest Segmentation,2026,10.1109/tip.2026.3661417,I07,0
+https://openalex.org/W7128520216,CLUE: Crossmodal disambiguation via Language-vision Understanding with attEntion,2026,10.1109/icra57385.2026.11697218,I18,0
+https://openalex.org/W7129053982,Advancing Grounded Multimodal Named Entity Recognition via LLM-Based Reformulation and Box-Based Segmentation,2026,10.1109/tmm.2026.3664998,I18,0
+https://openalex.org/W7129070477,3DResT: A Strong Baseline for Semi-Supervised 3D Referring Expression Segmentation,2026,10.1109/tmm.2026.3664989,I01|I07,0
+https://openalex.org/W7129653359,VIPA: Visual Informative Part Attention for Referring Image Segmentation,2026,10.1109/tcsvt.2026.3726446,I08,0
+https://openalex.org/W7130706229,A Hierarchical Vision-Language Model-Guided Feature Fusion Framework for Referring Remote Sensing Image Segmentation,2026,10.1109/tgrs.2026.3666675,I09,0
+https://openalex.org/W7131066886,"Find First, Track Next: Decoupling Identification and Propagation in Referring Video Object Segmentation",2025,10.1109/iccvw69036.2025.00403,I10,0
+https://openalex.org/W7131093909,SafeRoute: Enhancing Traffic Scene Understanding via a Unified Deep Learning and Multimodal LLM,2025,10.1109/iccvw69036.2025.00478,I17|I18,0
+https://openalex.org/W7131103794,"InspectVLM: Unified in Theory, Unreliable in Practice",2025,10.1109/iccvw69036.2025.00153,I17,0
+https://openalex.org/W7131898887,Grounding is All You Need? Dual Temporal Grounding for Video Dialog,2026,10.1109/tmm.2026.3668656,I14,0
+https://openalex.org/W7133303058,ATA: Bridging Implicit Reasoning with Attention-Guided and Action-Guided Inference for Vision-Language Action Models,2026,10.1109/icra57385.2026.11696983,I17,0
+https://openalex.org/W7133359274,Hierarchical Feature-Modulated Transformer With Introspective Interactions for Visual Grounding in Remote Sensing Images,2026,10.1109/tgrs.2026.3670171,I17,0
+https://openalex.org/W7133693430,Chest X-Ray Diagnosis with Joint Report Generation and Lesion Localization Using Multimodal Vision-Language Models,2025,10.1109/prai67447.2025.11412806,I18,0
+https://openalex.org/W7133955687,Video Retrieval Architecture Based on Contrastive Learning and Gaussianized Label Mechanisms,2025,10.1109/prai67447.2025.11412630,I05,0
+https://openalex.org/W7134891725,Grounded Chest X-Ray Reasoning: Leveraging Visual Tools to Improve Medical Multimodal LLMs,2025,10.1109/icdmw69685.2025.00391,I17,0
+https://openalex.org/W7135207322,Confidence-Aware Pseudo-Label Self-Correction for Weakly Supervised Visual Grounding,2026,10.1109/tpami.2026.3673741,I18,0
+https://openalex.org/W7136139045,ChatTracker: Enhancing Visual Tracking via LLM-Driven Iterative Description Refinement,2026,10.1109/tpami.2026.3674357,I07|I10,0
+https://openalex.org/W7136196221,Design of Sound Source Localization System Based on Subband Analysis GCC-PHAT Algorithm for Microphone Array,2025,10.1109/icicn67355.2025.11430413,I13,0
+https://openalex.org/W7138850148,Finding Optimal Video Moment Without Training: Gaussian Boundary Optimization for Weakly Supervised Video Grounding,2026,10.1109/tmm.2026.3675439,I15,0
+https://openalex.org/W7138866553,MauBa: A Multi-Agent Coordination Framework for Vision-Language-Guided Zero-Shot Control of Unmanned Aerial Vehicles,2025,10.1109/globecom59602.2025.11431772,I17,0
+https://openalex.org/W7140290576,NLUS-VQA-VG: Enhancing Interpretability in Domain-Specific Med-VQA for Neonatal Lung Ultrasound Through Visual Grounding,2025,10.1109/iccc68654.2025.11437620,I17|I18,0
+https://openalex.org/W7140319561,On broadband non-synchronous measurements beamforming: A Laplacian-enhanced low-rank tensor completion approach,2026,10.1109/jmass.2026.3677397,I12,0
+https://openalex.org/W7140379964,Bridging the Interpretation Gap in Accessibility Testing: Empathetic and Legal-Aware Bug Report Generation via Large Language Models,2026,10.1109/aitest70988.2026.00016,I18,0
+https://openalex.org/W7140384054,DSM: Constructing a Diverse Semantic Map for 3D Visual Grounding,2026,10.1109/lra.2026.3678129,I02|I17|I18,0
+https://openalex.org/W7140420117,Sound Localization Using an Acoustic Vector Sensor Array with a Coded Cover,2025,10.1109/ieeeconf67917.2025.11443740,I12|I13,0
+https://openalex.org/W7141172790,CroBIM-V: Memory-Quality Controlled Remote Sensing Referring Video Object Segmentation,2026,10.1109/tgrs.2026.3678310,I09|I10,0
+https://openalex.org/W7141761787,Caption Intelligence: Unified Vision-Language Models for Automated Description,2026,10.1109/iciscois62701.2026.11447703,I17|I18,0
+https://openalex.org/W7143298414,BARE: Towards Bias-Aware and Reasoning-Enhanced One-Tower Visual Grounding,2026,10.1109/tcsvt.2026.3679114,I17,0
+https://openalex.org/W7143354259,Zero-Shot Visual Grounding via Cascade Semantic Prototype Learning,2026,10.1109/tcsvt.2026.3678930,I17|I18,0
+https://openalex.org/W7148583375,A Momentum-Based Framework with Contrastive Data Generation for Robust Sound Source Localization,2025,10.1109/asru65441.2025.11434773,I12|I13,0
+https://openalex.org/W7148728359,Mismatched Pairs Dynamic Correction for Cross-Modal Alignment in Video Moment Retrieval,2026,10.1109/tcsvt.2026.3680533,I05,0
+https://openalex.org/W7154142409,Transferable Adversarial Attack on Referring Video Object Segmentation,2026,10.1109/tifs.2026.3683292,I10,1
+https://openalex.org/W7154596648,Confidence-Aware Test-Time Adaptation for Fault-Resilient Sound Source Localization Guided by Lightweight Diagnosis,2026,10.1109/access.2026.3684240,I12|I13,0
+https://openalex.org/W7154954982,Learning Visual-Audio Dissonance for Moment Retrieval and Highlight Detection,2026,10.1109/tmm.2026.3685800,I05,0
+https://openalex.org/W7155005726,Estimating the Direction of Arrival Using Convolutional Recurrent Neural Networks,2025,10.1109/chilecon66915.2025.11476606,I12,0
+https://openalex.org/W7155039621,A Miniaturized and Broadband Optical Directional Acoustic Sensor Based on an Asymmetric Coupled Cavity,2026,10.1109/jlt.2026.3686287,I13,0
+https://openalex.org/W7155042117,GRIT: Grounding Through Reasoning and Iterative Thinking in Adverse Weather,2026,10.1109/icassp55912.2026.11460567,I17,0
+https://openalex.org/W7155056907,CIP-DoA: Cross-Instance Prompted DoA Estimation via Semantic-Spatial Matching,2026,10.1109/icassp55912.2026.11461913,I12,0
+https://openalex.org/W7155070290,Semi-Supervised GNN for Sound Source Localization with Prediction Intervals,2026,10.1109/icassp55912.2026.11461365,I12|I13,0
+https://openalex.org/W7155072017,Principle-Guided Multimodal Reasoning with Minimal Human Demonstrations,2026,10.1109/icassp55912.2026.11464430,I18,0
+https://openalex.org/W7155075621,Analytic Incremental Learning for Sound Source Localization with Imbalance Rectification,2026,10.1109/icassp55912.2026.11461645,I12,0
+https://openalex.org/W7155076679,Bidirectional Semantic Enhancement Network for Video Moment Retrieval,2026,10.1109/icassp55912.2026.11460541,I05,0
+https://openalex.org/W7155077802,Head-Aware Visual Cropping: Enhancing Fine-Grained VQA with Attention-Guided Subimage,2026,10.1109/icassp55912.2026.11463583,I17,0
+https://openalex.org/W7155079922,Sound Source Localization Using Relative Circular Harmonic Coefficients,2026,10.1109/icassp55912.2026.11461294,I13,0
+https://openalex.org/W7155080994,Enhancing Referring Expression Comprehension with Pixel-Word Correlation and Cross-Layer Regularization,2026,10.1109/icassp55912.2026.11464253,I07,0
+https://openalex.org/W7155082628,Mitigating Language Prior-Induced Hallucinations via Bi-Level Contrastive Decoding,2026,10.1109/icassp55912.2026.11463602,I17,0
+https://openalex.org/W7155086397,AutoVQA-G: Self-Improving Agentic Framework for Automated Visual Question Answering and Grounding Annotation,2026,10.1109/icassp55912.2026.11462754,I17|I18,0
+https://openalex.org/W7155106546,Mitigating Object and Relationship Hallucination in Large Vision Language Model with Multi-Agent Guidance,2026,10.1109/icassp55912.2026.11463505,I17|I18,0
+https://openalex.org/W7155107299,Composed Visual Grounding in Remote Sensing Images,2026,10.1109/icassp55912.2026.11464212,I18,0
+https://openalex.org/W7155107739,"OSG: Training-Free Objectness, Semantics, and Geometry Fusion for Zero-Shot Referring Expression Comprehension",2026,10.1109/icassp55912.2026.11461826,I07,0
+https://openalex.org/W7155154777,Harnessing Vision-Language Pretrained Models With Temporal-Aware Adaptation for Referring Video Object Segmentation,2026,10.1109/tcsvt.2026.3686399,I10,0
+https://openalex.org/W7155171482,Active Cross-Task Knowledge Transfer Learning Framework for Semi-Supervised Joint 3D Grounding and Captioning,2026,10.1109/tmm.2026.3686621,I02|I17|I18,0
+https://openalex.org/W7155382003,Visual Evidence Meets Clinical Language: An Explainable Vision-Language Framework for Medical AI,2026,10.1109/icoeca68095.2026.11485595,I17|I18,0
+https://openalex.org/W7155428360,Integrating Aesthetic-Driven Hierarchical Semantics for Image Quality Assessment,2026,10.1109/tmm.2026.3687045,I17,0
+https://openalex.org/W7156009435,A Generalized Open-World Referring Expression Segmentation Approach to Biometric Forensics With Generative Multi-Agent System,2026,10.1109/tbiom.2026.3687597,I07,0
+https://openalex.org/W7159593465,LSGNet: A Local-Pattern Separation and Global-Aware Network for Temporal Action Detection,2026,10.1109/tip.2026.3687467,I05,0
+https://openalex.org/W7160043136,Controlling Multimodal Llms Via Reward-Guided Decoding,2025,10.1109/iccv51701.2025.00137,I17,0
+https://openalex.org/W7160083262,CoHD: A Counting-Aware Hierarchical Decoding Framework for Generalized Referring Expression Segmentation,2025,10.1109/iccv51701.2025.02106,I07,0
+https://openalex.org/W7160114231,Latent Expression Generation for Referring Image Segmentation and Grounding,2025,10.1109/iccv51701.2025.01985,I07|I08|I18,0
+https://openalex.org/W7160115814,ViewSRD: 3D Visual Grounding Via Structured Multi-View Decomposition,2025,10.1109/iccv51701.2025.00907,I02|I17,0
+https://openalex.org/W7160182092,VTimeCoT: Thinking by Drawing for Video Temporal Grounding and Reasoning,2025,10.1109/iccv51701.2025.02243,I14|I15,0
+https://openalex.org/W7160230704,CAAC: Confidence-Aware Attention Calibration to Reduce Hallucinations in Large Vision-Language Models,2026,10.1109/wacv61042.2026.00127,I17|I18,0
+https://openalex.org/W7160255623,TA-Prompting: Enhancing Video Large Language Models for Dense Video Captioning via Temporal Anchors,2026,10.1109/wacv61042.2026.00030,I05,0
+https://openalex.org/W7160257001,VisualNav : Visually Grounded Natural Language Crawler Robot Navigation,2026,10.1109/iciprob69625.2026.11497828,I17|I18,0
+https://openalex.org/W7160289534,ORCA: Object Recognition and Comprehension for Archiving Marine Species,2026,10.1109/wacv61042.2026.00161,I18,0
+https://openalex.org/W7160294855,Crafting Descriptive Information for a Zero-shot Method to Improve Knowledge-Based Visual Question Answering Performance,2026,10.1109/wacv61042.2026.00305,I17,0
+https://openalex.org/W7160304857,MomentMix Augmentation with Length-Aware DETR for Temporally Robust Moment Retrieval,2026,10.1109/wacv61042.2026.00116,I05,0
+https://openalex.org/W7160444334,Comparative Analysis of TDOA and SRP-Beamforming Algorithms for 3D Sound Source Localization Under Variable Acoustic Conditions,2026,10.1109/scse70081.2026.11499805,I12|I13,0
+https://openalex.org/W7161559649,TemLo: Temporal-Local Synergy Enhanced RWKV for Audio-Visual Segmentation,2026,10.1109/tmm.2026.3694536,I04,0
+https://openalex.org/W7161721865,REC-RL: Referring Expression Counting via Gaussian and Range-Based Reward Optimization,2026,10.1109/icip61757.2026.11630559,I07,0
+https://openalex.org/W7161733805,Knowledge Diffusion-Based Adaptive Alignment With Hierarchical Context for Video Temporal Grounding,2026,10.1109/tpami.2026.3694223,I14,0
+https://openalex.org/W7161796764,SA-Vim: A Hybrid State-Attention Backbone for Referring Image Segmentation,2025,10.1109/acait67930.2025.11521976,I08,0
+https://openalex.org/W7162779469,High-Quality Entity Segmentation and Grounding,2026,10.1109/tpami.2026.3698232,I09,0
+https://openalex.org/W7163029329,DeepGrounder: Generalized Reasoning for MLLM-Based Remote Sensing Visual Grounding,2026,10.1109/tgrs.2026.3697769,I17|I18,0
+https://openalex.org/W7163049089,VisproVG: Confidence-Aware Visual Prompting for Remote Sensing Visual Grounding,2026,10.1109/tgrs.2026.3698863,I17|I18,0
+https://openalex.org/W7163690711,Accurate and Robust: Dynamic Image Refinement for Remote Sensing Visual Grounding,2026,10.1109/tmm.2026.3700769,I17,0
+https://openalex.org/W7163911368,SAM-MPA: A SAM-Based Motion Perception and Aggregation Framework for Referring Video Segmentation,2026,10.1109/jiot.2026.3701400,I10,0
+https://openalex.org/W7164203820,Selective Noise Suppression and Discriminative Mutual Interaction for Robust Audio-Visual Segmentation,2026,10.1109/tmm.2026.3701207,I04,0
+https://openalex.org/W7164320060,XMedFusion: A Knowledge-Guided Multimodal Perception and Reasoning Framework for Autonomous Medical Systems,2026,10.1109/icrai70912.2026.11551956,I17|I18,0
+https://openalex.org/W7164362908,MedLingo: Resource-Efficient Hierarchical Multi-Agent Intelligence for Autonomous Clinical and Robotic Diagnostics,2026,10.1109/icrai70912.2026.11551963,I17,0
+https://openalex.org/W7164505464,Cross-Attention-Based Intelligent Video Temporal Grounding for CCTV-Based Crime Identification in Smart Cities,2026,10.1109/icetsis68266.2026.11548957,I14,0
+https://openalex.org/W7164505571,Causal Prior-Driven Visual Grounding for Remote Sensing,2026,10.1109/tgrs.2026.3703028,I17,0
+https://openalex.org/W7164543681,RA-SSU: Toward Fine-Grained Audio-Visual Learning With Region-Aware Sound Source Understanding,2026,10.1109/tmm.2026.3702530,I13,0
+https://openalex.org/W7164998532,Intra- and Cross-Scale Feature Interaction Network for Referring Remote Sensing Image Segmentation,2026,10.1109/tgrs.2026.3704617,I09,0
+https://openalex.org/W7165107107,ElecThinker: A Three-Stage Framework to Enhance Electronic Diagram Reasoning in Multimodal LLMs,2026,10.1109/iscas66217.2026.11561947,I18,0
+https://openalex.org/W7165523909,Bridging Subjectivity in Affective Explanation Captioning via Consensus-Prompted Emotion Reasoning,2026,10.1109/tip.2026.3703790,I18,0
+https://openalex.org/W7165531762,Video Corpus Moment Retrieval via Decoupled Multimodal Modeling and Unified Localization,2026,10.1109/tcsvt.2026.3705906,I05,0
+https://openalex.org/W7165551472,Interpretable Zero-Shot Referring Expression Comprehension With Query-Driven Scene Graphs,2026,10.1109/tmm.2026.3705578,I07,0
+https://openalex.org/W7165561258,Medical Referring Image Segmentation via Next-Token Mask Prediction,2026,10.1109/tmi.2026.3705770,I08,0
+https://openalex.org/W7165646771,Faithful Grounded Visual Reasoning Via Learned Proxy-Tokens,2026,10.1109/icip61757.2026.11630456,I18,0
+https://openalex.org/W7165765880,Audio-Visual Segmentation via Depth-Guided Collaborative Modeling,2026,10.1109/tmm.2026.3705199,I04,0
+https://openalex.org/W7165768843,Gas Leakage Detection and Localization Based on Dual-Branch Cooperative Perception,2026,10.1109/aiita69518.2026.11567317,I12,0
+https://openalex.org/W7165803186,Large Language Models for Ranking and Recommendation in Virtual and Augmented Reality,2026,10.1109/aiita69518.2026.11567152,I17|I18,0
+https://openalex.org/W7165807242,Reinforcing Visual Grounding in VLMs Through Evidence-Fidelity Alignment,2026,10.1109/aiita69518.2026.11567302,I17,0
+https://openalex.org/W7166034507,Generalized Medical Phrase Grounding,2026,10.1109/tmi.2026.3707568,I06|I07,0
+https://openalex.org/W7166824208,AI Powered Retail Catalog Optimization: A Multimodal Framework for Grounded Product Descriptions,2026,10.1109/icici68773.2026.11580911,I17,0
+https://openalex.org/W7167034696,DiffRES: Unleashing Text-to-Image Diffusion Models for Generative Referring Expression Segmentation Without Information Leakage,2026,10.1109/tip.2026.3707757,I07,0
+https://openalex.org/W7167212542,"C3SegMamba: Cross-Frame, Cross-Modal, and Cross-Window Scanning Visual State Space Model for Audio-Visual Segmentation",2026,10.1109/tmm.2026.3710106,I04,0
+https://openalex.org/W7167468015,M2-SAM2: Rethinking SAM2 With Mamba-MoE for Referring Video Object Segmentation,2026,10.1109/tcsvt.2026.3710580,I10,0
+https://openalex.org/W7167489351,V-CoT: A Collaborative Multi-Role Approach to Visual Reasoning,2026,10.1109/cscwd68734.2026.11582533,I17|I18,0
+https://openalex.org/W7167517347,Collaborative Vision-Language Framework for Fine-Grained Multimodal Named Entity Recognition and Grounding,2026,10.1109/cscwd68734.2026.11582515,I18,0
+https://openalex.org/W7167851354,Theoretical Derivation and Simulation Analysis of Protection Distance between High-Voltage Overhead Transmission Line (Passive Interference) and Short-Wave Broadcast Direction Finding Stations,2026,10.1109/isemc70545.2026.11588728,I13,0
+https://openalex.org/W7170084552,OG-RMGIB: A Novel 2-D Off-Grid Regularized Matrix Generalized Inverse Beamforming for Acoustic Source Identification,2026,10.1109/jsen.2026.3714368,I12|I13,0
+https://openalex.org/W7171736266,City-Scale Industrial Land Grounding and Environmental Risk Mapping With Retrieval-Augmented Vision–Language Models,2026,10.1109/jstars.2026.3717914,I18,0
+https://openalex.org/W7171775862,From Prompts to Pavement Through Time: Temporal Grounding in Agentic Scene-to-Plan Reasoning,2026,10.1109/iv66570.2026.11624109,I14,0
+https://openalex.org/W7171780017,Beyond Perception: A Survey and Future Directions of VLM-based Autonomous Driving Datasets,2026,10.1109/iv66570.2026.11624064,I18,0
+https://openalex.org/W7171800091,DV-SSL: Direct Vector Estimation Network for Real-Time 3D DoA Estimation on Humanoid Robots *,2026,10.1109/ur69537.2026.11626771,I12,0
+https://openalex.org/W7172004794,REFLEX-Med: Reinforcement with Label-Free Explainability for Unified Medical Reasoning,2026,10.1109/ivmsp68335.2026.11618840,I17|I18,0
+https://openalex.org/W7172313714,Adjudicated Captioning: Multi-Agent Alignment Scoring and Consensus-Distilled Beam Arbitration for Strict Zero-Shot Image Captioning,2026,10.1109/access.2026.3719341,I18,0
+https://openalex.org/W7172390486,DR-VG: Depth-Ray Enhanced Transformer for Monocular Visual Grounding in Robotic Manipulation,2026,10.1109/yac71005.2026.11615736,I17,0
+https://openalex.org/W7172401017,Visual Dialogue System with Self-Verification Pipeline for Hallucination Mitigation,2026,10.1109/rev-ai70456.2026.11622166,I17|I18,0
+https://openalex.org/W7172404448,TrafficRAG: Temporal Grounding for Traffic Violations via Retrieval-Augmented Generation,2026,10.1109/wacvw68408.2026.00012,I14,0
+https://openalex.org/W7172406336,Geo-VG: Geometry-Aware Visual Grounding from Monocular RGB for Robotic Manipulation in Power Scenarios,2026,10.1109/yac71005.2026.11616202,I17,0
+https://openalex.org/W7172407296,MDE-Align: Enhancing Visual Grounding with Monocular Depth Estimation and Multi-modal Spatial Alignment,2026,10.1109/yac71005.2026.11615971,I17|I18,0
+https://openalex.org/W7172418830,Tone Matters: The Impact of Linguistic Tone on Hallucination in VLMs,2026,10.1109/wacvw68408.2026.00147,I17,0
+https://openalex.org/W7172449412,Weather-Robust Visual Grounding with VFMs Fine-Tuning under Parameter Budgets,2026,10.1109/yac71005.2026.11615665,I17,0
+https://openalex.org/W7172455886,SPoRC-VIST: A Benchmark for Evaluating Generative Natural Narrative in Vision-Language Models,2026,10.1109/wacvw68408.2026.00118,I18,0
+https://openalex.org/W7172527765,TAR-R1: A Reasoning-Oriented Framework for Process-Level Traffic Accident Video Understanding,2026,10.1109/tmm.2026.3721328,I14,0
+https://openalex.org/W7202124290,Drone Sound Source Localization Using Distributed Microphone Arrays,2026,10.1109/jsen.2026.3720497,I12,0
+https://openalex.org/W7202128363,Textual and Temporal-Guided Feature Decoupling for Video Temporal Grounding,2026,10.1109/tmm.2026.3722446,I14,0
+https://openalex.org/W7202215351,SAPE: Scale-Aware Positional Encoding for Remote Sensing Visual Grounding,2026,10.1109/ccssta69471.2026.11635786,I18,0
+https://openalex.org/W7202241541,Coarse-to-Fine Collaborative Visual Grounding Framework for Remote Sensing Imagery,2026,10.1109/tcsvt.2026.3723119,I18,0
+https://openalex.org/W7202256688,CYT-Net: A Real-Time Hierarchical Framework for Interpretable PCB Defect Localization and Generative Diagnostic Reasoning,2026,10.1109/edm69524.2026.11632002,I18,0
+https://openalex.org/W7202287675,A Comparison of the CICIoT2023 and IoT-23 Datasets for NGFW-Based Anomaly Detection in IoT Networks,2026,10.1109/edm69524.2026.11632168,I14,0
+https://openalex.org/W7202382703,Beyond Visual Perception: Mitigating Multimodal Hallucination via Hybrid Preference Optimization,2026,10.1109/icip61757.2026.11630292,I17|I18,1
+https://openalex.org/W7203443811,RAH-VLA: Resolution-Adaptive Hierarchical Vision–Language Alignment for Multimodal Remote Sensing Understanding,2026,10.1109/tgrs.2026.3723919,I17,0
+https://openalex.org/W7203696174,Training-Free Video Corpus Moment Retrieval via Synergistic Collaboration and Adaptive Calibration,2026,10.1109/tip.2026.3723243,I05,0
+https://openalex.org/W7203786546,Uncertainty Quantification and Risk Control for Multiple Sound Source Localization,2026,10.1109/taslpro.2026.3725584,I13,1
+https://openalex.org/W7203830447,DenseRS-CLIP: Enhancing Dense Feature Representation of Remote Sensing CLIP via Attention-Decoupled Dual-Branch Distillation,2026,10.1109/jstars.2026.3725848,I08|I17,0
+https://openalex.org/W7204144817,Robust Visual Grounding via Text-Guided Filtering and Directional Encoding,2026,10.1109/icce-taiwan71481.2026.11652719,I17,0
+https://openalex.org/W7204267837,PopCD: Test-Time Behavior Enhancement via Polarity-Prompt Contrastive Decoding,2026,10.1109/tpami.2026.3727985,I18,0
+https://openalex.org/W7204565814,FedTVG: Personalized Federated Temporal Video Grounding over Heterogeneous Data,2026,10.1109/tcsvt.2026.3728702,I15,1
+https://openalex.org/W7204777503,"Say, Move, and Remember: Enhancing SAM2 for Referring Video Segmentation via Motion Modeling and Key Action-Aware Memory",2026,10.1109/tmm.2026.3728686,I10,0
+https://openalex.org/W7212166357,Sci2XML: Multimodal Retrieval-Augmented Generation for Scientific Publications,2025,10.1109/wi-iat67162.2025.00056,I18,0
+https://openalex.org/W7213409877,Frequency-semantic Joint Calibration for Text-guided Medical Image Segmentation,2026,10.1109/mlmc69743.2026.11686813,I08,0
+https://openalex.org/W7213412331,SPARE: Spatial Pattern-Aware Reranking for Weakly-Supervised Referring Expression Comprehension,2026,10.1109/mapr72750.2026.11685771,I07,0
+https://openalex.org/W7213427948,Speech-to-Plot: A Robust Voice-Driven Framework for Visual Grounding in Complex Acoustic Environments,2026,10.1109/bigdia71496.2026.11684697,I17,0
+https://openalex.org/W7213432245,A Bio-inspired Geospatial Reasoning Framework for Referring Remote Sensing Image Segmentation,2026,10.1109/bigdia71496.2026.11684537,I09,0
+https://openalex.org/W7213996978,From Language to Masks: LLM Parsing and Clip Localization for SAM-Based Segmentation,2026,10.1109/prml71097.2026.11687208,I08,0
+https://openalex.org/W7214035772,Performance Optimization of Mllm-Based 3D Spatial Perception Tasks Via Sam,2026,10.1109/prml71097.2026.11687251,I18,0
+https://openalex.org/W7214120213,Beyond Text: Bridging Speech and Satellite Imagery for Efficient Visual Grounding,2026,10.1109/tgrs.2026.3735328,I17,0
+https://openalex.org/W7214123550,Cooperative CNN-Transformer Multiscale Feature Fusion Network for Non-Line-of-Sight Sound Source Localization,2026,10.1109/jiot.2026.3736790,I12,0
+https://openalex.org/W7214149150,Holistic Timestamp Alignment for Bidirectional Timestamp–Event Consistency in Video Temporal Grounding,2026,10.1109/tmm.2026.3734753,I14,0
+https://openalex.org/W7214373651,GLOD-RIS: Zero-Shot Referring Image Segmentation with Gaussian Localization and Orthogonal Decoupling,2026,10.1109/tcsvt.2026.3735214,I07|I08,0
+https://openalex.org/W7214652622,RSLayout-DiT: Parameter-Efficient Layout-Controlled Remote Sensing Image Generation With Diffusion Transformers,2026,10.1109/jstars.2026.3737695,I17,0
+https://openalex.org/W7220707538,"Grounded Generative AI for Space Systems: A Survey, Taxonomy, and Roadmap for Large Language and Vision–Language Models in Mission Design, Operations, and Autonomy",2026,10.1109/access.2026.3739981,I18,0
+https://openalex.org/W7220916578,Ask-to-Act: Learning when Robots Should Clarify Ambiguous Grounded Instructions,2026,10.1109/ro-man72286.2026.11714792,I18,0
+https://openalex.org/W7220919703,DV-SSL: Direct Vector-Based Real-Time 3D Sound Source Localization for Humanoid HRI,2026,10.1109/ro-man72286.2026.11714615,I12,0
+https://openalex.org/W7220967086,Fast Whittle Maximum-Likelihood Parametric Spectrum Estimation for Weather-Radar Doppler Moments,2026,10.1109/lgrs.2026.3750098,I05,0
+https://openalex.org/W7221057291,Semantic-Driven Social Robot Interaction with VLMs: Embodied Feedback for Joint Attention and Intent Transparency,2026,10.1109/ro-man72286.2026.11714679,I17|I18,0
+https://openalex.org/W7221057734,A Distributed Conversational Framework for Human-Robot Collaborative Manipulation Using Local LLMS and VLMS,2026,10.1109/ro-man72286.2026.11714760,I18,0
+https://openalex.org/W7221071817,XRaudinary: Spatially Anchored Live XR-Captions via Low-Cost Microphone Arrays and Vision Fusion,2026,10.1109/cbms69103.2026.00118,I12|I13,0
+https://openalex.org/W7221572703,Redemption Score: A Multimodal Quality Assessment Framework for Image Captioning via Cross-Modal Signal Triangulation,2026,10.1109/tmm.2026.3742638,I17,0
+https://openalex.org/W7221626305,DAAN: Mitigating Information Asymmetries for Point-Supervised Video Moment Retrieval,2026,10.1109/tpami.2026.3742682,I05,0
+https://openalex.org/W7221697420,Med-MARS: Modifier-Aware Referring Segmentation for Medical Images,2026,10.1109/tmi.2026.3743159,I08|I09,0
+https://openalex.org/W7222433170,SARShipRES: A Scattering-Aware Dataset and Structure-Regularized Framework for Referring SAR Ship Segmentation,2026,10.1109/jstars.2026.3744448,I07,0
+https://openalex.org/W7222951474,MaskRAG: Mask Retrieval Augmented Generation for MLLM-based Referring Expression Segmentation,2026,10.1109/ijcnn69854.2026.11729824,I07,0
+https://openalex.org/W7222975440,DMR-Seg: Endowing Multimodal Large Language Models with Segmentation Capability via Discretized Mask Representations,2026,10.1109/ijcnn69854.2026.11728939,I08,0
+https://openalex.org/W7222982213,OphthaVL-Ground: Interpretable Ophthalmic Diagnosis via Attention-Driven Weakly-Supervised Grounding,2026,10.1109/ijcnn69854.2026.11728707,I17|I18,0
+https://openalex.org/W7222985717,Agent3DRES: A Training-Free Agentic Framework for 3-D Referring Expression Segmentation in 3-D Gaussian Splatting Scenes,2026,10.1109/access.2026.3745071,I07|I09,0
+https://openalex.org/W7223033916,A Two-Stage Sound Source Localization Method Based on Robust TDOA and Dynamic Space-Constrained stGCF,2026,10.1109/wrcsara71458.2026.11732558,I12|I13,0
+https://openalex.org/W7223056902,Spatial Entropy-Weighted Token Aggregation for Zero-Shot Visual Grounding in Frozen LVLMs,2026,10.1109/amlds69611.2026.11724249,I18,0
+https://openalex.org/W7223151841,Reliability and Confidence Guided Referring Video Object Segmentation in Remote Sensing,2026,10.1109/igarss60577.2026.11730826,I10,0
+https://openalex.org/W7223246098,UniGen: A Unified Generative Framework for Zero-shot Grounded Multimodal Named Entity Recognition,2026,10.1109/mmul.2026.3745618,I17|I18,0
+https://openalex.org/W7223677544,Spatial Self-Attention Driven Feature Re-Weighting for Sound Source Localization in Challenging Acoustic Environments,2026,10.1109/access.2026.3746902,I12,0
+https://openalex.org/W7224904816,Contextual Hashing With Decoupled Localization for Efficient Video Corpus Moment Retrieval,2026,10.1109/tip.2026.3746991,I05,0
+https://openalex.org/W7225120608,Mitigating Statistical Bias: A Hierarchical Front-Door Adjustment Framework for Video Query-based Video Moment Retrieval,2026,10.1109/tcsvt.2026.3749460,I05,0
+https://openalex.org/W7225180558,A Mobile Assistive Robot that Visualizes Environmental Sound and Approaching Hazards for Hearing-Impaired Users,2025,10.1109/icmee68468.2025.11749866,I12,0
+https://openalex.org/W7225383890,Rethinking Language Bias in Referring Image Segmentation via Linguistically Enriched Data Reconstruction and Semantic Alignment,2026,10.1109/tip.2026.3748959,I08,0
+https://openalex.org/W7225625050,Align What Matters: Selective Source-Oriented Audio-Visual Alignment for Sound Source Localization,2026,10.1109/tmm.2026.3751969,I13,0
+https://openalex.org/W7225864143,Lifelong Object Navigation with Vision-Mediated Dynamic Spatial-Semantic Memory,2026,10.1109/iciea69691.2026.11760191,I17,0
+https://openalex.org/W7225878500,Hallucinations Are Not Inevitable: Factual Prompting for Reliable Vision-Language Models,2026,10.1109/bmsb69102.2026.11760786,I17,0
+https://openalex.org/W7225883525,OphClaw: A Multimodal Clinical Workflow System for Ophthalmic Diagnosis,2026,10.1109/iciea69691.2026.11760378,I18,0
+https://openalex.org/W7233812753,DisCount: Boosting Semantic and Spatial Discrimination for Referring Expression Counting,2026,10.1109/tcsvt.2026.3753626,I07,0

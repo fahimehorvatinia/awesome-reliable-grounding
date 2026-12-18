@@ -1,4 +1,4 @@
-# Codebook for the eight-facet taxonomy of multimodal grounding (Stage 3, v1.1)
+# Codebook for the eight-facet taxonomy of multimodal grounding (revision, v1.2)
 
 The codebook gives the operational definition of every value of facets A–H, decision rules for borderline cases, and the precedence rules for the single-label facet E. A work is coded from what the paper **does** (task definition, method, experiments), not from its related-work discussion. Facets A–D, F, G, H are multi-label; facet E is single-label.
 
@@ -14,7 +14,7 @@ A work is a **grounding work** if its task satisfies all four criteria:
 - **C3 cross-modal or cross-instance:** the query and target differ in modality, or are different instances (exemplar → image).
 - **C4 defined referent set:** the ground truth is a set R* with |R*| ∈ {0, 1, …, K}.
 
-Three further kinds of work are admitted as `analysis` or `dataset` even though they propose no grounding model: (i) works that study the reliability, evaluation or interpretability of an admitted task; (ii) works that use a grounding output to verify or calibrate the output of another task; (iii) studies of object-existence hallucination, because existence judgements are the K = 0 case of selectivity. Works that fail admission are not coded on facets A–H.
+Three further kinds of work are admitted as `analysis` or `dataset` even though they propose no grounding model: (i) works that study the reliability, evaluation or interpretability of an admitted task; (ii) works that use a grounding output to verify or calibrate the output of another task; (iii) studies of object-existence hallucination, because existence judgements are the K = 0 case of selectivity. A separate `supporting` role retains contextual methods and components whose scored task does not satisfy C1–C4. Examples include answer calibration from a grounding score, visual question answering, caption generation and same-signal prompting. They contribute to the corpus inventory but never to counts of grounding methods. Record the modality, task conditions and evidence channel of the supporting work where applicable. Leave D empty for a score or answer with no indexed location. An evaluated set of object IDs that point into a scene qualifies as grounded text. Qualitative text-to-mask examples alone do not establish an evaluated grounding method. A method operating on prompts drawn on the same image or within the same video fails C3 unless it also evaluates a distinct cross-modal or cross-instance task. The original and revised eligibility decisions are compared in `corrections/eligibility.csv`.
 
 ---
 
@@ -80,6 +80,7 @@ Code every localisation output that is produced **and evaluated**.
 ## Facet E — Architecture paradigm (single-label)
 Apply the **first matching rule** in this order.
 
+0. Assign `supporting` to a contextual method or component without an evaluated C1–C4 task.
 1. `dataset` — the main contribution is a dataset/benchmark and any model is a baseline built from prior components; if the paper also proposes and evaluates a new method as a contribution, code that method's paradigm instead. `analysis` — the main contribution is an empirical analysis, audit or attack of existing models.
 2. `E9 training-free composition` — no parameters are trained for grounding; frozen pre-trained models (detectors, SAM, CLIP, MLLMs) are composed by rules, prompting or test-time optimisation, including per-scene distillation of frozen features into a 3D field.
 3. `E8 agentic / tool-using / RL-trained reasoning grounder` — the grounder performs multi-step reasoning with tool calls or zooming, or is trained with reinforcement learning on grounding rewards (GRPO-style), whatever its output head. Offline preference optimisation (DPO-style) without multi-step reasoning is not E8.
@@ -120,14 +121,14 @@ Code a condition only if the work **evaluates** it on a dedicated split, protoco
 | `adversarial` | Worst-case perturbations, adversarial queries or backdoors. | |
 | `long-horizon drift` | Long videos or sequences where context is long or errors accumulate. | Includes multi-round conversational grounding evaluated per round. |
 
-## Facet H — Verification mechanism in the method (multi-label; `none` if none)
+## Facet H — Verification and evidence support (multi-label; `none` if none)
 
 | Value | Definition |
 |---|---|
-| `none` | No mechanism that checks or qualifies the output. |
+| `none` | No qualifying mechanism was coded. This is an extraction result, not a proof of absence. |
 | `existence/abstention head` | An explicit output for "no referent" or abstention (token, classifier, trained threshold), including a trained correspondence score used to decide whether the queried source is present. A fixed threshold applied only at evaluation is not coded. |
-| `calibrated confidence` | Confidence or uncertainty estimates designed to reflect correctness (uncertainty modelling, calibration, conformal sets). A plain detection score is not enough. |
-| `cycle/REG consistency` | Regenerating or re-describing the predicted region and checking it against the query (speaker–listener). |
+| `confidence/uncertainty` | Confidence or uncertainty estimates designed to reflect correctness (uncertainty modelling, calibration, conformal sets). A plain detection score is not enough. |
+| `cycle/REG consistency` | A returned match is tested in reverse at inference, for example by reconstructing the query, mapping points back to a reference mask or comparing two location estimates in a common coordinate frame. |
 | `temporal/cross-view consistency` | Agreement across frames or views used to check or filter outputs. Mechanisms that only enforce consistency during training or prediction (memory attention, multi-view fusion) are not verification. |
 | `self-verification/re-grounding` | The model re-examines its own output (zoom-in, critique, re-ground) before answering. |
 | `external verifier` | A separate model scores or validates the output. |
@@ -135,6 +136,14 @@ Code a condition only if the work **evaluates** it on a dedicated split, protoco
 | `interactive clarification` | The system asks the user to resolve ambiguity. |
 
 ---
+
+## How to interpret this revision
+
+The original v1.0 two-pass study and the later v1.1 full-text check use their historical labels. The current release calls the former “calibrated confidence” category “confidence/uncertainty”. A mechanism can expose evidence without verifying an output. The separate file `calibration_events.csv` records the decision being assessed where it can be established. An unresolved field makes no assertion about an omission in the original paper.
+
+For H, qualify a trained mechanism when it supplies a decision, uncertainty estimate, check or inspectable intermediate at inference. A training loss, pseudo-label filter, temporal propagation, fusion during prediction, fixed evaluation threshold or scoring metric alone is insufficient. A learned absence decision may use a token or a classifier. A question invoked by ambiguity belongs under interactive clarification. Record absence and clarification together only if the model also makes a distinct no-target decision. Record a trace only if the intermediate can be tied to a location or target ID, beyond the final answer itself. For self-verification, re-examination must assess or revise a prediction. A separate model counts as an external verifier only if it scores an existing candidate, beyond forming the original match. Explicit output checks can overlap and comprise the union of cycle, temporal or cross-view, self-verification and external-verifier codes. This grouping is descriptive and cannot establish independence or correctness.
+
+For G, record the label and the page, table or section supporting it. Distinguish a dedicated evaluation, an evaluated split with the condition built in, and a design-only mechanism. A G flag in isolation does not grade benchmark evidence. Use `nominal` alone if no other G code applies, and `none` alone if no other H code applies. The revised release retains the original G assignments and shows the implications of substituting the later full-text pass separately, pending independent adjudication.
 
 ## Changes from v1.0 to v1.1
 v1.0 was used for the blind re-coding of the inter-coder reliability sample (40 works); agreement is reported on v1.0. The disagreements exposed the ambiguities below, which v1.1 resolves; adjudication used v1.1.

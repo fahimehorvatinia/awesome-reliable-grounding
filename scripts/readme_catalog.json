@@ -1,0 +1,600 @@
+{
+  "benchmarks": {
+    "Image": [
+      {
+        "key": "kazemzadeh2014referitgame",
+        "name": "ReferItGame"
+      },
+      {
+        "key": "yu2016modeling",
+        "name": "RefCOCO, RefCOCO+"
+      },
+      {
+        "key": "plummer2017flickr30k",
+        "name": "Flickr30k Entities"
+      },
+      {
+        "key": "liu2019clevrref",
+        "name": "CLEVR-Ref+"
+      },
+      {
+        "key": "chen2020copsref",
+        "name": "Cops-Ref"
+      },
+      {
+        "key": "chen2021yourefit",
+        "name": "YouRefIt"
+      },
+      {
+        "key": "gupta2022grit",
+        "name": "GRIT"
+      },
+      {
+        "key": "liu2023gres",
+        "name": "gRefCOCO"
+      },
+      {
+        "key": "hu2023beyond",
+        "name": "Ref-ZOM"
+      },
+      {
+        "key": "xie2023described",
+        "name": "D³"
+      },
+      {
+        "key": "lai2024lisa",
+        "name": "ReasonSeg"
+      },
+      {
+        "key": "zhang2024persam",
+        "name": "PerSeg"
+      },
+      {
+        "key": "li2024r2bench",
+        "name": "R²-Bench"
+      },
+      {
+        "key": "chen2025refl4",
+        "name": "Ref-L4"
+      },
+      {
+        "key": "li2025counterfactual",
+        "name": "HalluSegBench"
+      },
+      {
+        "key": "zhang2026exposing",
+        "name": "GUI-HalluBench"
+      },
+      {
+        "key": "wu2026gcot",
+        "name": "MM-GCoT"
+      }
+    ],
+    "Video": [
+      {
+        "key": "gao2017tall",
+        "name": "Charades-STA"
+      },
+      {
+        "key": "hendricks2017didemo",
+        "name": "DiDeMo"
+      },
+      {
+        "key": "lei2021detecting",
+        "name": "QVHighlights"
+      },
+      {
+        "key": "grauman2022ego4d",
+        "name": "Ego4D NLQ"
+      },
+      {
+        "key": "lan2023closer",
+        "name": "Charades-CD"
+      },
+      {
+        "key": "flanagan2025moment",
+        "name": "Charades-STA negatives"
+      },
+      {
+        "key": "xiao2024can",
+        "name": "NExT-GQA"
+      },
+      {
+        "key": "chen2024rextime",
+        "name": "ReXTime"
+      },
+      {
+        "key": "chen2025cgbench",
+        "name": "CG-Bench"
+      },
+      {
+        "key": "cheng2026vstar",
+        "name": "V-STaR"
+      },
+      {
+        "key": "meng2026videozerobench",
+        "name": "VideoZeroBench"
+      },
+      {
+        "key": "dang2026distinguishing",
+        "name": "Dang et al. (2026)"
+      },
+      {
+        "key": "zhang2020vidstg",
+        "name": "VidSTG"
+      },
+      {
+        "key": "tang2022hcstvg",
+        "name": "HC-STVG"
+      },
+      {
+        "key": "gavrilyuk2018actor",
+        "name": "A2D Sentences"
+      },
+      {
+        "key": "seo2020urvos",
+        "name": "Refer-YouTube-VOS"
+      },
+      {
+        "key": "ding2023mevis",
+        "name": "MeViS"
+      },
+      {
+        "key": "ding2025mevistpami",
+        "name": "MeViSv2"
+      },
+      {
+        "key": "yan2024visa",
+        "name": "ReVOS"
+      },
+      {
+        "key": "li2023robust",
+        "name": "R²-VOS negatives"
+      },
+      {
+        "key": "kurita2023refego",
+        "name": "RefEgo"
+      },
+      {
+        "key": "wu2023rmot",
+        "name": "Refer-KITTI"
+      },
+      {
+        "key": "ji2024described",
+        "name": "DVD-ST"
+      }
+    ],
+    "Audio and audio-visual": [
+      {
+        "key": "chen2021localizing",
+        "name": "VGG-SS"
+      },
+      {
+        "key": "mo2022closer",
+        "name": "Ext. Flickr/VGG-SS"
+      },
+      {
+        "key": "zhou2022avs",
+        "name": "AVSBench-object"
+      },
+      {
+        "key": "zhou2025avss",
+        "name": "AVSBench-semantic"
+      },
+      {
+        "key": "li2026avsbenchrobust",
+        "name": "AVSBench-Robust"
+      },
+      {
+        "key": "wang2024refavs",
+        "name": "Ref-AVS"
+      },
+      {
+        "key": "ying2025omniavs",
+        "name": "OmniAVS"
+      },
+      {
+        "key": "tian2018ave",
+        "name": "AVE"
+      },
+      {
+        "key": "geng2023dense",
+        "name": "UnAV-100"
+      },
+      {
+        "key": "geng2025longvale",
+        "name": "LongVALE"
+      },
+      {
+        "key": "choi2025avatar",
+        "name": "AVATAR"
+      },
+      {
+        "key": "hu2026evaomni",
+        "name": "EvaOmni"
+      },
+      {
+        "key": "wei2026videoholmesv2",
+        "name": "Video-HolmesV2"
+      },
+      {
+        "key": "julin2026anchor",
+        "name": "ANCHOR"
+      },
+      {
+        "key": "zhang2026avtrace",
+        "name": "AVTrace"
+      },
+      {
+        "key": "chen2026avid",
+        "name": "AVID"
+      },
+      {
+        "key": "xu2021texttoaudio",
+        "name": "AudioGrounding"
+      },
+      {
+        "key": "munakata2025language",
+        "name": "Clotho-Moment"
+      }
+    ],
+    "3D, other sensors and domains": [
+      {
+        "key": "chen2020scanrefer",
+        "name": "ScanRefer"
+      },
+      {
+        "key": "achlioptas2020referit3d",
+        "name": "Nr3D, Sr3D"
+      },
+      {
+        "key": "liu2021referitinrgbd",
+        "name": "SUNRefer"
+      },
+      {
+        "key": "mauceri2019sunspot",
+        "name": "SUN-Spot"
+      },
+      {
+        "key": "zhang2023multi3drefer",
+        "name": "Multi3DRefer"
+      },
+      {
+        "key": "wu2024threedgres",
+        "name": "Multi3DRes"
+      },
+      {
+        "key": "wang2024embodiedscan",
+        "name": "EmbodiedScan"
+      },
+      {
+        "key": "zhu2024scanreason",
+        "name": "ScanReason"
+      },
+      {
+        "key": "huang2025beacon3d",
+        "name": "Beacon3D"
+      },
+      {
+        "key": "wang2025vigil3d",
+        "name": "ViGiL3D"
+      },
+      {
+        "key": "zhao2023toward",
+        "name": "FE-3DGQA"
+      },
+      {
+        "key": "yang2025threedgrand",
+        "name": "3D-GRAND"
+      },
+      {
+        "key": "he2025refersplat",
+        "name": "Ref-LERF"
+      },
+      {
+        "key": "miyanishi2023cityrefer",
+        "name": "CityRefer"
+      },
+      {
+        "key": "zhan2024mono3dvg",
+        "name": "Mono3DRefer"
+      },
+      {
+        "key": "deruyttere2019talk2car",
+        "name": "Talk2Car"
+      },
+      {
+        "key": "wu2025language",
+        "name": "NuPrompt"
+      },
+      {
+        "key": "choudhary2024talk2bev",
+        "name": "Talk2BEV-Bench"
+      },
+      {
+        "key": "lin2024wildrefer",
+        "name": "STRefer"
+      },
+      {
+        "key": "guan2025talk2radar",
+        "name": "Talk2Radar"
+      },
+      {
+        "key": "zhao2026rgbtgroundbench",
+        "name": "RGBT-GroundBench"
+      },
+      {
+        "key": "sun2022rsvg",
+        "name": "RSVG"
+      },
+      {
+        "key": "zhan2023rsvg",
+        "name": "DIOR-RSVG"
+      },
+      {
+        "key": "yuan2024rrsis",
+        "name": "RefSegRS"
+      },
+      {
+        "key": "liu2024rotated",
+        "name": "RRSIS-D"
+      },
+      {
+        "key": "boecking2022biovil",
+        "name": "MS-CXR"
+      },
+      {
+        "key": "zhang2026medgrounder",
+        "name": "GMPG-ImaGenome"
+      }
+    ]
+  },
+  "surveys": [
+    {
+      "title": "Multimodal Referring Segmentation: A Survey",
+      "url": "https://doi.org/10.1007/s11263-026-02943-8",
+      "venue": "International Journal of Computer Vision",
+      "year": 2026
+    },
+    {
+      "title": "Toward Visual Grounding: A Survey",
+      "url": "https://doi.org/10.1109/tpami.2025.3630635",
+      "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+      "year": 2026
+    },
+    {
+      "title": "Reasoning Segmentation for Images and Videos: A Survey",
+      "url": "https://doi.org/10.1007/s11263-026-02903-2",
+      "venue": "International Journal of Computer Vision",
+      "year": 2026
+    },
+    {
+      "title": "From Words to Pixels: A Comprehensive Survey on Large Language Models in Visual Segmentation",
+      "url": "https://doi.org/10.18653/v1/2026.acl-long.2155",
+      "venue": "Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)",
+      "year": 2026
+    },
+    {
+      "title": "Visual Grounding in 2D and 3D: A unified perspective and survey",
+      "url": "https://doi.org/10.1016/j.inffus.2025.103625",
+      "venue": "Information Fusion",
+      "year": 2026
+    },
+    {
+      "title": "A Survey on Video Temporal Grounding With Multimodal Large Language Model",
+      "url": "https://doi.org/10.1109/tpami.2025.3615586",
+      "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+      "year": 2026
+    },
+    {
+      "title": "Audio-Visual Intelligence in Large Foundation Models",
+      "url": "https://arxiv.org/abs/2605.04045",
+      "venue": "arXiv",
+      "year": 2026
+    },
+    {
+      "title": "Omni Survey for Multimodality Analysis in Visual Object Tracking",
+      "url": "https://arxiv.org/abs/2508.13000",
+      "venue": "arXiv",
+      "year": 2026
+    },
+    {
+      "title": "Multimodal Alignment and Fusion: A Survey",
+      "url": "https://doi.org/10.1007/s11263-025-02667-1",
+      "venue": "International Journal of Computer Vision",
+      "year": 2026
+    },
+    {
+      "title": "Multimodal fusion on low-quality data: A comprehensive survey",
+      "url": "https://doi.org/10.1016/j.inffus.2026.104437",
+      "venue": "Information Fusion",
+      "year": 2026
+    },
+    {
+      "title": "Deep Multimodal Learning with Missing Modality: A Survey",
+      "url": "https://openreview.net/forum?id=tc7RFcx4hT",
+      "venue": "Transactions on Machine Learning Research",
+      "year": 2026
+    },
+    {
+      "title": "Uncertainty-Aware Decision Making in Multimodal Large Language Models",
+      "url": "https://arxiv.org/abs/2608.17084",
+      "venue": "arXiv",
+      "year": 2026
+    },
+    {
+      "title": "Distorted or Fabricated? A Survey on Hallucination in Video LLMs",
+      "url": "https://doi.org/10.18653/v1/2026.findings-acl.1325",
+      "venue": "Findings of the Association for Computational Linguistics: ACL 2026",
+      "year": 2026
+    },
+    {
+      "title": "Revealing the Seen, Imagining the Beyond: A Survey of Image-Grounded Chain-of-Thought Reasoning in Multimodal LLMs",
+      "url": "https://doi.org/10.18653/v1/2026.acl-long.2087",
+      "venue": "Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)",
+      "year": 2026
+    },
+    {
+      "title": "Towards Understanding Visual Grounding in Visual Language Models",
+      "url": "https://arxiv.org/abs/2509.10345",
+      "venue": "arXiv",
+      "year": 2025
+    },
+    {
+      "title": "A Survey on Text-Guided 3-D Visual Grounding: Elements, Recent Advances, and Future Directions",
+      "url": "https://doi.org/10.1109/tnnls.2025.3584895",
+      "venue": "IEEE Transactions on Neural Networks and Learning Systems",
+      "year": 2025
+    },
+    {
+      "title": "When LLMs step into the 3D World: A Survey and Meta-Analysis of 3D Tasks via Multi-modal Large Language Models",
+      "url": "https://arxiv.org/abs/2405.10255",
+      "venue": "arXiv",
+      "year": 2025
+    },
+    {
+      "title": "From Waveforms to Pixels: A Survey on Audio-Visual Segmentation",
+      "url": "https://arxiv.org/abs/2508.03724",
+      "venue": "arXiv",
+      "year": 2025
+    },
+    {
+      "title": "A Review of Visual Grounding on Remote Sensing Images",
+      "url": "https://doi.org/10.3390/electronics14142815",
+      "venue": "Electronics",
+      "year": 2025
+    },
+    {
+      "title": "Hallucination of Multimodal Large Language Models: A Survey",
+      "url": "https://arxiv.org/abs/2404.18930",
+      "venue": "arXiv",
+      "year": 2025
+    },
+    {
+      "title": "A Survey on Mechanistic Interpretability for Multi-Modal Foundation Models",
+      "url": "https://arxiv.org/abs/2502.17516",
+      "venue": "arXiv",
+      "year": 2025
+    },
+    {
+      "title": "Reliable and Responsible Foundation Models",
+      "url": "https://openreview.net/forum?id=nLJZh4M6S5",
+      "venue": "Transactions on Machine Learning Research",
+      "year": 2025
+    },
+    {
+      "title": "Multimodal Chain-of-Thought Reasoning: A Comprehensive Survey",
+      "url": "https://arxiv.org/abs/2503.12605",
+      "venue": "arXiv",
+      "year": 2025
+    },
+    {
+      "title": "Thinking with Images for Multimodal Reasoning: Foundations, Methods, and Future Frontiers",
+      "url": "https://arxiv.org/abs/2506.23918",
+      "venue": "arXiv",
+      "year": 2025
+    },
+    {
+      "title": "A survey of methods for addressing the challenges of referring image segmentation",
+      "url": "https://doi.org/10.1016/j.neucom.2024.127599",
+      "venue": "Neurocomputing",
+      "year": 2024
+    },
+    {
+      "title": "Foundations & Trends in Multimodal Machine Learning: Principles, Challenges, and Open Questions",
+      "url": "https://doi.org/10.1145/3656580",
+      "venue": "ACM Computing Surveys",
+      "year": 2024
+    },
+    {
+      "title": "A survey on multimodal large language models",
+      "url": "https://doi.org/10.1093/nsr/nwae403",
+      "venue": "National Science Review",
+      "year": 2024
+    },
+    {
+      "title": "Multimodal Foundation Models: From Specialists to General-Purpose Assistants",
+      "url": "https://doi.org/10.1561/0600000110",
+      "venue": "Foundations and Trends® in Computer Graphics and Vision",
+      "year": 2024
+    },
+    {
+      "title": "Vision-Language Models for Vision Tasks: A Survey",
+      "url": "https://doi.org/10.1109/tpami.2024.3369699",
+      "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+      "year": 2024
+    },
+    {
+      "title": "Towards Open Vocabulary Learning: A Survey",
+      "url": "https://doi.org/10.1109/tpami.2024.3361862",
+      "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+      "year": 2024
+    },
+    {
+      "title": "A Survey on Open-Vocabulary Detection and Segmentation: Past, Present, and Future",
+      "url": "https://doi.org/10.1109/tpami.2024.3413013",
+      "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+      "year": 2024
+    },
+    {
+      "title": "Adventures of Trustworthy Vision-Language Models: A Survey",
+      "url": "https://doi.org/10.1609/aaai.v38i20.30275",
+      "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+      "year": 2024
+    },
+    {
+      "title": "A Survey on Hallucination in Large Vision-Language Models",
+      "url": "https://arxiv.org/abs/2402.00253",
+      "venue": "arXiv",
+      "year": 2024
+    },
+    {
+      "title": "Explainable and Interpretable Multimodal Large Language Models: A Comprehensive Survey",
+      "url": "https://arxiv.org/abs/2412.02104",
+      "venue": "arXiv",
+      "year": 2024
+    },
+    {
+      "title": "Temporal Sentence Grounding in Videos: A Survey and Future Directions",
+      "url": "https://doi.org/10.1109/tpami.2023.3258628",
+      "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+      "year": 2023
+    },
+    {
+      "title": "A Survey on Temporal Sentence Grounding in Videos",
+      "url": "https://doi.org/10.1145/3532626",
+      "venue": "ACM Transactions on Multimedia Computing, Communications, and Applications",
+      "year": 2023
+    },
+    {
+      "title": "A Survey on Video Moment Localization",
+      "url": "https://doi.org/10.1145/3556537",
+      "venue": "ACM Computing Surveys",
+      "year": 2023
+    },
+    {
+      "title": "Learning in Audio-visual Context: A Review, Analysis, and New Perspective",
+      "url": "https://arxiv.org/abs/2208.09579",
+      "venue": "arXiv",
+      "year": 2022
+    },
+    {
+      "title": "Referring Expression Comprehension: A Survey of Methods and Datasets",
+      "url": "https://doi.org/10.1109/tmm.2020.3042066",
+      "venue": "IEEE Transactions on Multimedia",
+      "year": 2021
+    },
+    {
+      "title": "Deep Audio-visual Learning: A Survey",
+      "url": "https://doi.org/10.1007/s11633-021-1293-0",
+      "venue": "International Journal of Automation and Computing",
+      "year": 2021
+    },
+    {
+      "title": "Multimodal Machine Learning: A Survey and Taxonomy",
+      "url": "https://doi.org/10.1109/tpami.2018.2798607",
+      "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+      "year": 2019
+    }
+  ]
+}

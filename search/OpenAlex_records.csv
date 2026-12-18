@@ -1,0 +1,49 @@
+﻿id,title,date_or_year_if_returned,doi_if_returned,query_ids,candidate
+https://openalex.org/W2950027765,Grounding Object Detections With Transcriptions,2019-06-13,10.48550/arxiv.1906.06147,G4T3,1
+https://openalex.org/W3152619510,Deconfounded Video Moment Retrieval with Causal Intervention,2021-07-11,10.1145/3404835.3462823,G2T3,1
+https://openalex.org/W4385458954,Towards unbiased visual language reasoning and consistent segmentation,2023-01-01,10.32657/10356/169540,G4T3,1
+https://openalex.org/W4385815576,Incorporating Visual Grounding In GCN For Zero-shot Learning Of Human Object Interaction Actions,2023-06-01,10.1109/cvprw59228.2023.00529,G4T3,1
+https://openalex.org/W4386071469,RefTeacher: A Strong Baseline for Semi-Supervised Referring Expression Comprehension,2023-06-01,10.1109/cvpr52729.2023.01835,G4T3,1
+https://openalex.org/W4388185892,Deconfounded Multimodal Learning for Spatio-temporal Video Grounding,2023-10-26,10.1145/3581783.3613822,G2T3,1
+https://openalex.org/W4397028323,Adversarial Robustness for Visual Grounding of Multimodal Large Language Models,2024-05-16,10.48550/arxiv.2405.09981,G4T3,1
+https://openalex.org/W4406612202,Resolving Spurious Temporal Location Dependency for Video Corpus Moment Retrieval,2024-10-06,10.1109/smc54092.2024.10831283,G2T3,1
+https://openalex.org/W4407638659,Imperceptible Backdoor Attacks on Text-Guided 3D Scene Grounding,2025-01-01,10.1109/tmm.2025.3543050,G1T3,1
+https://openalex.org/W4413146582,Cross-modal Causal Relation Alignment for Video Question Grounding,2025-06-10,10.1109/cvpr52734.2025.02243,G2T3,1
+https://openalex.org/W4414117403,"M$^{3}$3D: A Multimodal, Multilingual and Multitask Dataset for Grounded Document-Level Information Extraction",2025-09-11,10.1109/tpami.2025.3609288,G4T1,1
+https://openalex.org/W4415989003,Scene-verified negatives for selective 3D visual grounding,2026-05-19,10.1016/j.patrec.2026.04.034,G1T2|G4T2,1
+https://openalex.org/W4416063103,VisualTrap: A Stealthy Backdoor Attack on GUI Agents via Visual Grounding Manipulation,2025-01-01,10.52202/087201-0099,G4T3,1
+https://openalex.org/W4416252030,Manipulating the Bounding Box: Multimodal Controlled Backdoor Attacks on 3D Visual Grounding Models,2025-06-30,10.1109/ijcnn64981.2025.11229253,G1T3|G4T3,1
+https://openalex.org/W4416683579,Activation Steering Meets Preference Optimization: Defense Against Jailbreaks in Vision Language Models,2025-11-13,10.48550/arxiv.2509.00373,G4T3,1
+https://openalex.org/W7111159995,Pay Less Attention to Function Words for Free Robustness of Vision-Language Models,2026-04-20,10.48550/arxiv.2512.07222,G4T3,1
+https://openalex.org/W7125959518,Individual and Common Attack: Enhancing Transferability in VLP Models Through Modal Feature Exploitation,2026-01-01,10.1109/tip.2026.3651982,G4T3,1
+https://openalex.org/W7133196392,Introspective Learning : A Two-Stage Approach for Inference in Neural Networks,2022-01-01,10.52202/068431-0881,G4T2,1
+https://openalex.org/W7153978741,"Arbitration Failure, Not Perceptual Blindness: How Vision-Language Models Resolve Visual-Linguistic Conflicts",2026-01-01,10.52202/087202-0800,G4T3,1
+https://openalex.org/W7154142409,Transferable Adversarial Attack on Referring Video Object Segmentation,2026-01-01,10.1109/tifs.2026.3683292,G2T3,1
+https://openalex.org/W7154624702,AVID: A Benchmark for Omni-Modal Audio-Visual Inconsistency Understanding via Agent-Driven Construction,2026-04-15,10.48550/arxiv.2604.13593,G2T1,1
+https://openalex.org/W7160206936,GLEAM: Enhanced Transferable Adversarial Attacks for Vision-Language Pre-Training Models via Global-Local Transformations,2025-10-19,10.1109/iccv51701.2025.00163,G4T3,1
+https://openalex.org/W7161065454,Towards Visually-Guided Movie Subtitle Translation for Indic Languages,2026-05-12,10.48550/arxiv.2605.11993,G4T2,1
+https://openalex.org/W7161146102,Dual-Pathway Circuits of Object Hallucination in Vision-Language Models,2026-05-13,10.48550/arxiv.2605.13156,G4T3,1
+https://openalex.org/W7162025034,Interaction Locality in Hierarchical Recursive Reasoning,2026-05-20,10.48550/arxiv.2605.20784,G1T3,1
+https://openalex.org/W7163343183,Exploring Adversarial Robustness and Safety Alignment in Multilingual Multi-Modal Large Language Models,2026-01-01,10.5244/c.40.380,G4T3,1
+https://openalex.org/W7164988242,"Visuals Lie, Consistency Speaks: Disentangling Spatial Attention from Reliability in Vision-Language Models",2026-06-16,10.48550/arxiv.2606.17389,G4T3,1
+https://openalex.org/W7165639480,"From vision–language models to structure-aware visual reasoning: foundations, representations, and consistency checking",2026-06-24,10.3389/frobt.2026.1781874,G4T3,1
+https://openalex.org/W7166509925,Dismantling Pathological Shortcuts: A Causal Framework for Faithful LVLM Decoding,2026-09-29,10.48550/arxiv.2606.27596,G4T3,1
+https://openalex.org/W7166562980,"Vision-Default, Prior-Override: Causal Mechanisms of Perception-Knowledge Conflict in Vision-Language Models",2026-01-01,10.18653/2026.findings-emnlp.2034,G4T3,1
+https://openalex.org/W7166815624,HalluTrace: Causal Attribution and Source-Targeted Decoding for Hallucination in Large Vision-Language Models,2026-01-01,10.18653/v1/2026.alvr-main.29,G4T1,1
+https://openalex.org/W7166863940,"LOOK, LISTEN, AND REASON: TOWARDS FINE-GRAINED, ROBUST, AND EFFICIENT AUDIO-VISUAL FOUNDATIONAL MODELS",2026-07-01,10.13016/klnk-w00i,G2T1|G3T1|G4T1,1
+https://openalex.org/W7169794533,How Do VLMs Fail? Vision-Operation Misalignment in Compositional VQA,2026-11-09,10.1145/3767308.3836446,G4T3,1
+https://openalex.org/W7172480688,MissClick: Execution-Aware Adversarial Attacks on Coordinate Generation in GUI Grounding Models,2026-08-04,10.48550/arxiv.2608.03740,G4T3,1
+https://openalex.org/W7196949179,Robust Egocentric Referring Video Object Segmentation via Dual-Modal Causal Intervention,2025-01-01,10.52202/085713-5395,G2T3|G4T3,1
+https://openalex.org/W7201833011,Seeing Is Not Deciding: Can Multimodal LLMs Act as Effective CEOs?,2026-08-06,10.48550/arxiv.2608.05864,G4T2,1
+https://openalex.org/W7202382703,Beyond Visual Perception: Mitigating Multimodal Hallucination via Hybrid Preference Optimization,2026-08-13,10.1109/icip61757.2026.11630292,G4T1,1
+https://openalex.org/W7203848790,Adversarial attack for video temporal grounding with large video language models,2026-01-01,,G2T3,1
+https://openalex.org/W7212113262,Test-Time Counterfactual Calibration for Hallucination-Resistant Temporal Grounding,2026-09-11,10.1007/978-3-032-37196-6_11,G2T2,1
+https://openalex.org/W7213330008,MedTRACE: Tool-Augmented Multimodal Clinical Reasoning Agents for Evidence-Grounded Decision-Making,2026-11-06,10.1007/978-981-92-7744-5_29,G4T2,1
+https://openalex.org/W7221556765,Content Feature Contrastive Disentangling for Video Corpus Moment Retrieval,2026-10-12,10.3390/electronics15204654,G2T3,1
+https://openalex.org/W7223676129,PROVE: Probabilistic Visual Grounding via Patch-Level Evidence for Vision-Language Models,2026-10-23,10.48550/arxiv.2610.32440,G4T2,1
+https://openalex.org/W7224882444,Surrogate Uncertainty for Black-box Visual Grounding,2026-10-29,10.48550/arxiv.2610.39798,G4T2,1
+https://openalex.org/W7225313685,CIDNet: Causal intervention for debiased weakly supervised referring expression comprehension,2026-11-05,10.1016/j.asoc.2026.116806,G4T3,1
+https://openalex.org/W7225313979,Language-Guided Temporal Grounding in Long Untrimmed Videos with Debiased Cross-Modal Alignment,2026-08-02,10.66238/seais.v2i1.48,G2T3,1
+https://openalex.org/W7225769526,Towards Reliable VLM Judges: State-Conditional Invariance and Presentation-Aware Diagnostics,2026-11-10,10.48550/arxiv.2611.13596,G4T3,1
+https://openalex.org/W7241715706,CausalLens: Sensitivity-Guided Multi-Head Causal Intervention for Hallucination Mitigation in Large Vision-Language Models,2026-06-01,,G4T3,1
+https://openalex.org/W7241951720,Debias-VG: Mitigating Visual Saliency and Correlation Biases for Robust Visual Grounding,2026-07-01,10.1109/icme66108.2026.11790854,G4T3,1

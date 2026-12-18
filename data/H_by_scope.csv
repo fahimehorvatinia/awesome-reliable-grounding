@@ -1,0 +1,14 @@
+scope,n,nominal,any_H,none,existence/abstention head,confidence/uncertainty,cycle/REG consistency,temporal/cross-view consistency,self-verification/re-grounding,external verifier,traceable evidence,interactive clarification
+all,373,121,87,286,33,21,3,5,11,4,28,7
+methods,274,88,61,213,27,12,3,4,9,3,17,6
+before_2020,13,5,1,12,1,0,0,0,0,0,0,0
+since_2025,90,16,35,55,18,9,1,2,6,3,9,3
+E1,29,5,4,25,1,1,0,0,0,0,2,1
+E2,61,23,6,55,1,3,0,1,0,0,1,0
+E3,53,13,8,45,8,0,1,0,0,0,0,0
+E4,29,8,4,25,3,2,0,0,0,0,0,0
+E5,9,1,4,5,1,0,0,2,2,0,0,1
+E6,30,18,5,25,2,1,0,0,0,0,2,1
+E7,25,6,9,16,4,1,0,0,2,0,2,1
+E8,20,6,14,6,5,1,0,1,4,0,9,1
+E9,18,8,7,11,2,3,2,0,1,3,1,1

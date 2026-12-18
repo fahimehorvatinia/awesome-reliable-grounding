@@ -1,0 +1,67 @@
+{"key": "mao2016generation", "field": "H_verification", "old": ["cycle/REG consistency"], "new": ["none"]}
+{"key": "hu2023beyond", "field": "H_verification", "old": ["cycle/REG consistency"], "new": ["none"]}
+{"key": "xie2023described", "field": "H_verification", "old": ["calibrated confidence", "existence/abstention head"], "new": ["confidence/uncertainty", "existence/abstention head"]}
+{"key": "kirillov2023sam", "field": "E_paradigm", "old": "E5 promptable segmenter + adapter", "new": "supporting"}
+{"key": "kirillov2023sam", "field": "H_verification", "old": ["calibrated confidence"], "new": ["confidence/uncertainty"]}
+{"key": "ravi2025sam2", "field": "E_paradigm", "old": "E5 promptable segmenter + adapter", "new": "supporting"}
+{"key": "carion2026sam3", "field": "H_verification", "old": ["existence/abstention head", "self-verification/re-grounding"], "new": ["existence/abstention head", "self-verification/re-grounding", "temporal/cross-view consistency"]}
+{"key": "ma2024groma", "field": "H_verification", "old": ["traceable evidence"], "new": ["none"]}
+{"key": "jiang2025detect", "field": "H_verification", "old": ["none"], "new": ["existence/abstention head"]}
+{"key": "qian2025reasoning", "field": "H_verification", "old": ["traceable evidence"], "new": ["existence/abstention head"]}
+{"key": "wu2023onlinerefer", "field": "H_verification", "old": ["temporal/cross-view consistency"], "new": ["none"]}
+{"key": "du2024ikun", "field": "H_verification", "old": ["calibrated confidence"], "new": ["confidence/uncertainty"]}
+{"key": "ying2025omniavs", "field": "H_verification", "old": ["traceable evidence"], "new": ["none"]}
+{"key": "liu2022exploiting", "field": "H_verification", "old": ["cycle/REG consistency"], "new": ["none"]}
+{"key": "liu2024bavs", "field": "H_verification", "old": ["external verifier"], "new": ["none"]}
+{"key": "guo2025audiovisual", "field": "H_verification", "old": ["temporal/cross-view consistency"], "new": ["none"]}
+{"key": "chen2024spatialvlm", "field": "D_output", "old": ["grounded text"], "new": []}
+{"key": "chen2024spatialvlm", "field": "E_paradigm", "old": "E6 MLLM coordinates-as-text", "new": "supporting"}
+{"key": "cheng2024spatialrgpt", "field": "D_output", "old": ["grounded text"], "new": []}
+{"key": "cheng2024spatialrgpt", "field": "E_paradigm", "old": "E6 MLLM coordinates-as-text", "new": "supporting"}
+{"key": "chen2022d3net", "field": "H_verification", "old": ["cycle/REG consistency"], "new": ["none"]}
+{"key": "choudhary2024talk2bev", "field": "H_verification", "old": ["none"], "new": ["traceable evidence"]}
+{"key": "sung2025avhbench", "field": "D_output", "old": ["grounded text"], "new": []}
+{"key": "whitehead2022reliable", "field": "H_verification", "old": ["existence/abstention head", "calibrated confidence"], "new": ["existence/abstention head", "confidence/uncertainty"]}
+{"key": "padhi2025calibrating", "field": "E_paradigm", "old": "E9 training-free composition", "new": "supporting"}
+{"key": "padhi2025calibrating", "field": "H_verification", "old": ["calibrated confidence", "external verifier"], "new": ["confidence/uncertainty", "external verifier"]}
+{"key": "wu2026gcot", "field": "H_verification", "old": ["traceable evidence", "cycle/REG consistency"], "new": ["traceable evidence"]}
+{"key": "chen2025adaptvis", "field": "E_paradigm", "old": "E9 training-free composition", "new": "supporting"}
+{"key": "pipoli2025missrag", "field": "E_paradigm", "old": "E9 training-free composition", "new": "supporting"}
+{"key": "chowdhury2025avtrustbench", "field": "H_verification", "old": ["calibrated confidence"], "new": ["confidence/uncertainty"]}
+{"key": "zhang2025mmmc", "field": "E_paradigm", "old": "E8 agentic / tool-using / RL-trained reasoning grounder", "new": "supporting"}
+{"key": "luo2025thinking", "field": "D_output", "old": ["grounded text"], "new": []}
+{"key": "luo2025thinking", "field": "E_paradigm", "old": "E8 agentic / tool-using / RL-trained reasoning grounder", "new": "supporting"}
+{"key": "luo2025thinking", "field": "H_verification", "old": ["traceable evidence"], "new": ["none"]}
+{"key": "liu2025reducing", "field": "E_paradigm", "old": "E9 training-free composition", "new": "supporting"}
+{"key": "lee2026multiagent", "field": "H_verification", "old": ["external verifier", "self-verification/re-grounding"], "new": ["existence/abstention head", "self-verification/re-grounding", "traceable evidence"]}
+{"key": "halacheva2026p3vlm", "field": "D_output", "old": ["grounded text"], "new": []}
+{"key": "meng2026openo3", "field": "H_verification", "old": ["traceable evidence", "calibrated confidence"], "new": ["traceable evidence", "self-verification/re-grounding"]}
+{"key": "chen2026knowledge", "field": "venue", "old": "arXiv", "new": "ICME 2026"}
+{"key": "chen2026knowledge", "field": "status", "old": "preprint", "new": "peer-reviewed"}
+{"key": "chen2026knowledge", "field": "doi", "old": "", "new": "10.1109/ICME66108.2026.11791562"}
+{"key": "chen2026knowledge", "field": "url", "old": "https://arxiv.org/abs/2606.03539", "new": "https://doi.org/10.1109/ICME66108.2026.11791562"}
+{"key": "chen2026knowledge", "field": "bib_source", "old": "arxiv:2606.03539", "new": "DBLP conf/icmcs/ChenLH26"}
+{"key": "chen2026knowledge", "field": "verified_via", "old": "arXiv abs (verify.py --arxiv; comment 'Accepted by ICME 2026') + arXiv HTML; ICME 2026 proceedings version not found in Crossref (2026-11-17)", "new": "DBLP https://dblp.org/rec/conf/icmcs/ChenLH26 and Crossref, ICME 2026, pp. 1–6"}
+{"key": "chen2026knowledge", "field": "notes", "old": "Core claim (abstract): prior STVG methods 'focus on high-quality inputs' and handle low-quality video poorly; LoRA-style tuning disrupts pre-trained knowledge; NST outperforms SOTA on the Mixed-Quality benchmark. Baseline CG-STVG on Mixed-Quality VidSTG declarative: m_tIoU 49.93, m_vIoU 28.95 (Table I). Cite as preprint unless the ICME 2026 IEEE version appears. Gap cell 4 (video corruption robustness of grounding with temporal-interval component).", "new": "Core claim (abstract): prior STVG methods 'focus on high-quality inputs' and handle low-quality video poorly; LoRA-style tuning disrupts pre-trained knowledge; NST outperforms SOTA on the Mixed-Quality benchmark. Baseline CG-STVG on Mixed-Quality VidSTG declarative: m_tIoU 49.93, m_vIoU 28.95 (Table I). Gap cell 4 (video corruption robustness of grounding with temporal-interval component)."}
+{"key": "ma2024beyond", "field": "H_verification", "old": ["calibrated confidence"], "new": ["confidence/uncertainty"]}
+{"key": "mohamed2026conformal", "field": "H_verification", "old": ["calibrated confidence"], "new": ["confidence/uncertainty"]}
+{"key": "zhang2026surrogate", "field": "H_verification", "old": ["calibrated confidence", "interactive clarification"], "new": ["confidence/uncertainty", "interactive clarification", "external verifier"]}
+{"key": "nautiyal2026prove", "field": "H_verification", "old": ["calibrated confidence", "existence/abstention head"], "new": ["confidence/uncertainty", "existence/abstention head"]}
+{"key": "huang2026adaptive", "field": "H_verification", "old": ["calibrated confidence"], "new": ["confidence/uncertainty"]}
+{"key": "deruyttere2021giving", "field": "H_verification", "old": ["interactive clarification", "calibrated confidence"], "new": ["interactive clarification", "confidence/uncertainty"]}
+{"key": "wang2026safeground", "field": "H_verification", "old": ["calibrated confidence", "existence/abstention head"], "new": ["confidence/uncertainty", "existence/abstention head"]}
+{"key": "zhang2025enhancing", "field": "H_verification", "old": ["calibrated confidence"], "new": ["confidence/uncertainty"]}
+{"key": "kim2026zoom", "field": "H_verification", "old": ["calibrated confidence", "cycle/REG consistency"], "new": ["confidence/uncertainty", "cycle/REG consistency"]}
+{"key": "zou2025uncertainty", "field": "H_verification", "old": ["calibrated confidence"], "new": ["confidence/uncertainty"]}
+{"key": "liu2025robust", "field": "H_verification", "old": ["none"], "new": ["confidence/uncertainty"]}
+{"key": "soon2026confidence", "field": "H_verification", "old": ["calibrated confidence"], "new": ["confidence/uncertainty"]}
+{"key": "zakrzewski2026agreement", "field": "H_verification", "old": ["calibrated confidence"], "new": ["confidence/uncertainty"]}
+{"key": "gupta2022grit", "field": "H_verification", "old": ["calibrated confidence"], "new": ["confidence/uncertainty"]}
+{"key": "wang2026seeing", "field": "venue", "old": "arXiv", "new": "EMNLP 2026"}
+{"key": "wang2026seeing", "field": "status", "old": "preprint", "new": "peer-reviewed"}
+{"key": "wang2026seeing", "field": "doi", "old": "", "new": "10.18653/2026.emnlp-main.488"}
+{"key": "wang2026seeing", "field": "url", "old": "https://arxiv.org/abs/2608.23978", "new": "https://aclanthology.org/2026.emnlp-main.488/"}
+{"key": "wang2026seeing", "field": "bib_source", "old": "arxiv:2608.23978", "new": "ACL Anthology 2026.emnlp-main.488"}
+{"key": "wang2026seeing", "field": "verified_via", "old": "arXiv abs (v2, 2026-08-30; comment: EMNLP 2026 Main, not confirmed in ACL Anthology)", "new": "ACL Anthology, pp. 11212–11240, Appendix B"}
+{"key": "wang2026seeing", "field": "H_verification", "old": ["interactive clarification", "calibrated confidence"], "new": ["interactive clarification", "confidence/uncertainty"]}
+{"key": "wang2026seeing", "field": "metrics", "old": ["task accuracy vs. human baseline", "confidence vs. empirical accuracy"], "new": ["task accuracy vs. human baseline", "ECE for correct final item selection in an indexed grid, 10 bins"]}

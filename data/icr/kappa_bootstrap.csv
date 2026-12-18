@@ -1,0 +1,9 @@
+facet,kappa,ci_low,ci_high
+A_query,0.82,0.74,0.91
+B_target,0.85,0.76,0.94
+C_referent,0.86,0.78,0.93
+D_output,0.87,0.81,0.93
+E_paradigm,0.60,0.43,0.76
+F_supervision,0.84,0.75,0.91
+G_conditions,0.65,0.51,0.78
+H_verification,0.81,0.68,0.92

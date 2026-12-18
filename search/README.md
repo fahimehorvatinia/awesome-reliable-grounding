@@ -1,0 +1,26 @@
+# Supplementary searches for reliable multimodal grounding
+
+## Scope and dates
+
+The original 373-record sampling frame closes on 17 November 2026. This separate check revisits evidence for selected claims. Its records are not added to the coded denominators. Follow-up screening used the original publication window (2014 to 17 November 2026) for evidence used in the synthesis. DBLP retrieval was deliberately unrestricted by date, so its raw counts include other years, multiple versions, and off-topic works. The OpenAlex cross-publisher queries specify the date window. The archived publisher-specific queries start in 2014 and do not impose an end date. Check dates and peer-review status against primary publication records before using a lead. Do not add the different passes together as counts of papers.
+
+## Original search records
+
+[original_queries.csv](original_queries.csv) contains 402 recovered attempts from the original search, including metadata checks and queries that did not return a result. [surveys41.bib](surveys41.bib) identifies the 41 survey sources. The [historical topic logs](../data/gap_search/) retain the earlier judgments. See [evidence_notes.md](evidence_notes.md) for the updated interpretation.
+
+## Search registers
+
+* D01–D14 in queries.csv are the core DBLP queries run on 18 December 2026 at https://sparql.dblp.org/sparql. Each requires two case-insensitive substrings in a title. Across 7,490 rows there are 6,160 different DBLP publication identifiers. The broad condition screen in filters.py flags 151 identifiers representing 132 distinct titles after lowercasing and removing non-ASCII alphanumerics. Title retrieval can miss tests described only in experiments. D15–D30 are additional probes combining grounding with condition terms, outside those core counts. All 30 together yield 7,715 rows, 6,260 distinct DBLP IDs and 182 flagged IDs (157 normalised candidate titles).
+* G1T1–G4T3 are 12 cross-publisher OpenAlex title and abstract queries run on 18 December 2026. The four blocks concern 3D, video, audio-visual, and visual referring tasks. The three test groups concern missing or conflicting inputs, calibrated selection or conformal prediction, and audits, interventions or attacks. All 53 hits were retained for screening, covering 48 OpenAlex identifiers. OpenAlex_screen.csv provides a decision or limitation for each. Watch for indexing errors in publication dates and missing abstracts.
+* The I-series reuses 16 complete OpenAlex exports dated 20 November 2026, filtered by IEEE publisher lineage P4310319808. Two overfull preliminary queries were replaced by their complete split requests. There were 933 rows, 761 distinct OpenAlex identifiers, and 11 matches to the narrower condition-phrase screen on titles and available abstracts. This is publisher-restricted OpenAlex coverage. It cannot establish full IEEE Xplore coverage.
+* Xplore_domain_web_queries.csv records six domain-restricted web searches on 18 December 2026. One returned an IEEE Xplore publisher record. Counts describe the returned search responses only. Direct search-page access to IEEE Xplore returned HTTP 418, its metadata API returned 403, and the Scopus Search API returned 401 for the attempted 3D missing-modality query. These failed requests supply no absence evidence.
+
+## Screening and limits
+
+The search targeted the protocol distinctions in the evidence map. Results were screened by an AI assistant using title and available abstract, then selected papers, results tables or publisher records were checked where accessible. Only protocols with a relevant prediction and test can change a substantive finding. Section-level distinctions and source access are in evidence_notes.md. A condition word in a title, training objective or model name is insufficient. The register retains leads and near misses, including grey literature. A zero means no result in this particular query. A title flagged by a filter is only a candidate. No full-text screening of every retrieved record or independent human validation is implied.
+
+The three records CSV files preserve the identifier, title, query membership and screening flag for each distinct service ID within each pass. Repeated queries can recover the same ID. The evidence screen treats multiple versions of the same work as one study, favouring a confirmed publication. Distinct reports may share authors, datasets and models. A report count is not an estimate of independent replication.
+
+Run python3 reproduce.py to verify saved totals and query memberships without network access. Run python3 reproduce.py --online with the requests package to rerun each query into a separate dated directory. Rerun results may differ as indexes change. The offline check can reconstruct DBLP flags from saved titles. For publisher-restricted results, full abstracts are not redistributed and offline checks use the archived screening flags. The online code reruns the text screen.
+
+The original search history and ten gap logs remain separate. Some original discovery queries and screening rejections cannot be reconstructed from those logs. This follow-up does not imply exhaustive coverage of all databases or cells.

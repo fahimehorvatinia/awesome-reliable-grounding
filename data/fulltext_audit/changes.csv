@@ -1,0 +1,60 @@
+key,retained_method,original_G,new_G,G_gained,G_lost,original_H,new_H,H_gained,H_lost,adjudicated_H
+shang2026llm,1,ambiguity/distractors,multi-target,multi-target,ambiguity/distractors,none,none,,,none
+lin2025audio,1,missing modality; degraded/noisy modality,missing modality; degraded/noisy modality,,,none,none,,,none
+deng2023transvg,1,nominal,nominal,,,none,none,,,none
+liu2025reducing,0,absent target/false premise,absent target/false premise; degraded/noisy modality,degraded/noisy modality,,none,none,,,none
+luo2022threedsps,1,ambiguity/distractors,ambiguity/distractors,,,none,none,,,none
+liu2021referitinrgbd,1,degraded/noisy modality,nominal,nominal,degraded/noisy modality,none,none,,,none
+esmaeilkhani2026angular,1,nominal,domain/sensor shift; novel categories/compositions; absent target/false premise,absent target/false premise; domain/sensor shift; novel categories/compositions,nominal,none,none,,,none
+zhang2025mmmc,0,conflicting modalities,conflicting modalities; absent target/false premise,absent target/false premise,,none,existence/abstention head,existence/abstention head,none,none
+yu2016modeling,1,ambiguity/distractors,ambiguity/distractors,,,none,none,,,none
+lai2024lisa,1,nominal,domain/sensor shift,domain/sensor shift,nominal,none,none,,,none
+meng2026openo3,1,nominal,long-horizon drift; domain/sensor shift,domain/sensor shift; long-horizon drift,nominal,traceable evidence; calibrated confidence,traceable evidence; self-verification/re-grounding,self-verification/re-grounding,confidence/uncertainty,traceable evidence; self-verification/re-grounding
+liu2023gres,1,absent target/false premise; multi-target,absent target/false premise; multi-target,,,existence/abstention head,existence/abstention head,,,existence/abstention head
+ying2025omniavs,1,absent target/false premise; novel categories/compositions; multi-target,absent target/false premise; multi-target; novel categories/compositions,,,traceable evidence,existence/abstention head,existence/abstention head,traceable evidence,none
+yang2020graph,1,novel categories/compositions,nominal,nominal,novel categories/compositions,traceable evidence,traceable evidence,,,traceable evidence
+unal2024four,1,ambiguity/distractors,ambiguity/distractors,,,temporal/cross-view consistency,temporal/cross-view consistency,,,temporal/cross-view consistency
+xu2024weakly,1,nominal,domain/sensor shift,domain/sensor shift,nominal,none,none,,,none
+jiang2024trex2,1,novel categories/compositions; multi-target,domain/sensor shift; novel categories/compositions,domain/sensor shift,multi-target,none,none,,,none
+ryu2025seeing,1,multi-target; conflicting modalities,degraded/noisy modality; multi-target,degraded/noisy modality,conflicting modalities,none,none,,,none
+jiang2025detect,1,multi-target; absent target/false premise,domain/sensor shift; novel categories/compositions; multi-target; absent target/false premise,domain/sensor shift; novel categories/compositions,,none,existence/abstention head,existence/abstention head,none,existence/abstention head
+han2026hero,1,novel categories/compositions; domain/sensor shift,novel categories/compositions; domain/sensor shift,,,none,none,,,none
+choudhary2024talk2bev,1,nominal,multi-target,multi-target,nominal,none,existence/abstention head; traceable evidence,existence/abstention head; traceable evidence,none,traceable evidence
+moon2023correlation,1,nominal,nominal,,,none,none,,,none
+liu2025robust,1,ambiguity/distractors,multi-target; ambiguity/distractors,multi-target,,none,calibrated confidence,confidence/uncertainty,none,confidence/uncertainty
+bai2025univgr1,1,nominal,domain/sensor shift,domain/sensor shift,nominal,none,none,,,none
+mu2024snag,1,long-horizon drift,long-horizon drift,,,none,none,,,none
+carion2026sam3,1,absent target/false premise; multi-target; novel categories/compositions,absent target/false premise; multi-target; ambiguity/distractors; domain/sensor shift; novel categories/compositions,ambiguity/distractors; domain/sensor shift,,existence/abstention head; self-verification/re-grounding,existence/abstention head; temporal/cross-view consistency; self-verification/re-grounding,temporal/cross-view consistency,,existence/abstention head; self-verification/re-grounding; temporal/cross-view consistency
+bannur2024maira2,1,nominal,missing modality; domain/sensor shift,domain/sensor shift; missing modality,nominal,traceable evidence,traceable evidence,,,traceable evidence
+li2026avsbenchrobust,1,missing modality; degraded/noisy modality; absent target/false premise; multi-target,missing modality; degraded/noisy modality; conflicting modalities; absent target/false premise; multi-target; novel categories/compositions,conflicting modalities; novel categories/compositions,,existence/abstention head,existence/abstention head,,,existence/abstention head
+liu2024bavs,1,degraded/noisy modality; conflicting modalities; multi-target,degraded/noisy modality; multi-target,,conflicting modalities,external verifier,none,none,external verifier,none
+zhang2026surrogate,1,ambiguity/distractors,domain/sensor shift; degraded/noisy modality; ambiguity/distractors; multi-target,degraded/noisy modality; domain/sensor shift; multi-target,,calibrated confidence; interactive clarification,calibrated confidence; external verifier; interactive clarification,external verifier,,confidence/uncertainty; interactive clarification; external verifier
+wang2025sam2love,1,absent target/false premise; novel categories/compositions,absent target/false premise; novel categories/compositions,,,none,none,,,none
+gu2024context,1,ambiguity/distractors,ambiguity/distractors,,,none,none,,,none
+geng2025longvale,1,long-horizon drift; missing modality,missing modality; long-horizon drift; domain/sensor shift,domain/sensor shift,,none,none,,,none
+sun2024unveiling,1,ambiguity/distractors; conflicting modalities; multi-target,multi-target; ambiguity/distractors,,conflicting modalities,none,none,,,none
+zhu2026ravst,1,multi-target,domain/sensor shift; multi-target,domain/sensor shift,,none,none,,,none
+zhang2020span,1,nominal,nominal,,,none,none,,,none
+park2026hearing,1,nominal,absent target/false premise; conflicting modalities; multi-target; domain/sensor shift; ambiguity/distractors,absent target/false premise; ambiguity/distractors; conflicting modalities; domain/sensor shift; multi-target,nominal,none,none,,,none
+zhang2020vidstg,1,ambiguity/distractors,nominal,nominal,ambiguity/distractors,none,none,,,none
+kang2025localizationheads,1,nominal,domain/sensor shift,domain/sensor shift,nominal,none,none,,,none
+wu2024threedgres,1,absent target/false premise; multi-target; ambiguity/distractors,absent target/false premise; multi-target; ambiguity/distractors,,,existence/abstention head,existence/abstention head,,,existence/abstention head
+shao2024visual,1,nominal,domain/sensor shift,domain/sensor shift,nominal,traceable evidence,self-verification/re-grounding; traceable evidence,self-verification/re-grounding,,traceable evidence
+mao2016generation,1,ambiguity/distractors,ambiguity/distractors,,,cycle/REG consistency,none,none,cycle/reg consistency,none
+lee2026multiagent,1,absent target/false premise; multi-target,absent target/false premise; multi-target; ambiguity/distractors,ambiguity/distractors,,external verifier; self-verification/re-grounding,existence/abstention head; self-verification/re-grounding; traceable evidence,existence/abstention head; traceable evidence,external verifier,existence/abstention head; self-verification/re-grounding; traceable evidence
+abrini2026clue,1,ambiguity/distractors,ambiguity/distractors; domain/sensor shift,domain/sensor shift,,interactive clarification,interactive clarification; existence/abstention head,existence/abstention head,,interactive clarification
+pipoli2025missrag,0,missing modality,missing modality; domain/sensor shift,domain/sensor shift,,none,none,,,none
+roh2022languagerefer,1,ambiguity/distractors,ambiguity/distractors; domain/sensor shift,domain/sensor shift,,none,none,,,none
+gavrilyuk2018actor,1,nominal,domain/sensor shift,domain/sensor shift,nominal,none,none,,,none
+park2024clip,1,absent target/false premise; novel categories/compositions; multi-target,absent target/false premise; conflicting modalities; multi-target; domain/sensor shift; novel categories/compositions,conflicting modalities; domain/sensor shift,,none,none,,,none
+wu2025number,1,nominal,nominal,,,none,none,,,none
+chen2023minigptv2,1,nominal,domain/sensor shift,domain/sensor shift,nominal,none,none,,,none
+radman2025tsam,1,absent target/false premise; novel categories/compositions,absent target/false premise; novel categories/compositions,,,none,none,,,none
+owens2018audiovisual,1,absent target/false premise,conflicting modalities; missing modality; ambiguity/distractors; domain/sensor shift,ambiguity/distractors; conflicting modalities; domain/sensor shift; missing modality,absent target/false premise,none,none,,,none
+yan2023uninext,1,nominal,novel categories/compositions,novel categories/compositions,nominal,none,none,,,none
+senocak2018learning,1,nominal,nominal,,,none,none,,,none
+liu2025zeroshot,1,nominal,ambiguity/distractors; absent target/false premise; domain/sensor shift,absent target/false premise; ambiguity/distractors; domain/sensor shift,nominal,external verifier; existence/abstention head,external verifier; existence/abstention head,,,external verifier; existence/abstention head
+mohamed2026conformal,1,ambiguity/distractors,domain/sensor shift; multi-target,domain/sensor shift; multi-target,ambiguity/distractors,calibrated confidence,calibrated confidence,,,confidence/uncertainty
+ma2024groma,1,nominal,multi-target,multi-target,nominal,traceable evidence,none,none,traceable evidence,none
+liu2024matcher,1,novel categories/compositions,novel categories/compositions; domain/sensor shift; multi-target,domain/sensor shift; multi-target,,cycle/REG consistency,cycle/REG consistency,,,cycle/REG consistency
+qian2025reasoning,1,absent target/false premise,absent target/false premise,,,traceable evidence,existence/abstention head,existence/abstention head,traceable evidence,existence/abstention head

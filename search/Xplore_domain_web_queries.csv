@@ -1,0 +1,7 @@
+query,returned_results,record
+"site:ieeexplore.ieee.org ""3D visual grounding"" ""missing modality"" OR ""modality dropout"" OR ""sensor failure""",0,
+"site:ieeexplore.ieee.org ""3D grounding"" ""backdoor"" OR ""attacks""",1,https://ieeexplore.ieee.org/document/10891607/
+"site:ieeexplore.ieee.org ""temporal grounding"" ""calibration error"" OR ""conformal prediction""",0,
+"site:ieeexplore.ieee.org ""audio-visual segmentation"" ""missing modality"" OR ""conflicting modalities""",0,
+"site:ieeexplore.ieee.org ""3D visual grounding"" ""missing color"" OR ""missing depth"" OR ""partial scans""",0,
+"site:ieeexplore.ieee.org ""3D visual grounding"" ""language-only"" OR ""annotation errors"" OR ""blind baseline""",0,
