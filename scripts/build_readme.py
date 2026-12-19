@@ -285,23 +285,23 @@ def build(root):
         "| [Records in CSV](data/literature_db.csv) · [JSONL](data/literature_db.jsonl) · [BibTeX](data/references.bib) | Facets, models, datasets, metrics, limitations, source links and references |",
         "| [Codebook](data/codebook.md) · [Corrections](data/corrections/) · [Counts](data/facet_counts.csv) | Current definitions, decisions and label totals |",
         f"| [Benchmark values](data/benchmark_values.csv) · [Decision rates](data/explicit_decision_rates.csv) | Source tables and settings, including a narrow subset of {len(rates)} explicit decision rates from {len({r['key'] for r in rates})} works |",
-        "| [Search records](search/) · [Historical gap searches](data/gap_search/) | Queries, candidate records and scope decisions |",
+        "| [Search records](search/) · [Historical search log](data/gap_search/reliability_gapsearch.md) · [Revised evidence assessments](search/evidence_notes.md) | Original search decisions and subsequent protocol checks |",
         "| [Original coding exercise](data/icr/) · [Full-text audit](data/fulltext_audit/) · [Agreement](data/agreement_by_label.csv) | AI-assisted checks by label and source |",
         "| [Method sensitivity](data/method_sensitivity.csv) · [Scope](data/H_by_scope.csv) | Effects of the revised eligibility and mechanism rules |",
         "| [Bibliometrics](data/bibliometrics/) · [Timeline](data/timeline.csv) | Historical search counts and selected milestones |",
-        "| [Diagnostic](diagnostic/) | Separate diagnostic exercise and reproduction files |",
-        "| [Data rebuild](data/rebuild.py) · [Scripts](scripts/) · [Index catalog](scripts/readme_catalog.json) | Rebuild the coding tables and regenerate this index |", "",
+        "| [Paired evaluation](diagnostic/) | Saved predictions, scoring rules and uncertainty intervals |",
+        "| [Coding notes](data/README.md) · [Reproduction commands](scripts/README.md) · [Index catalog](scripts/readme_catalog.json) | Rebuild the tables and regenerate this index |", "",
         "Compare results only when the benchmark version, split, metric, supervision, training data and evaluation protocol match.", "",
-        "To reproduce the index from the repository root, run these commands with Python 3.9 or later. These commands use the standard library and work offline. For the [complete offline checks](scripts/README.md), including the paired evaluation, install NumPy and run `python3 -B scripts/verify_release.py`.", "",
-        "```sh", "python3 -B data/rebuild.py", "python3 -B scripts/build_readme.py", "python3 -B scripts/build_readme.py --check", "```", "",
+        "Run the offline checks from the repository root with Python 3.9 or later and NumPy.", "",
+        "```sh", "python3 -B scripts/verify_release.py", "```", "",
         "## 🤝 Contributing", "",
         "Open an issue or pull request with the title, venue, official source and any relevant table or section. For corrections, include the affected record and the evidence for the change.", "",
     ])
     section("citation", "📝 Citation")
     out.extend([
-        "The survey is a manuscript in preparation. Use the following provisional citation until publication.", "",
+        "Use this provisional citation for the manuscript.", "",
         "```bibtex", "@misc{orvatinia2026reliable,", "  title  = {Reliable Multimodal Grounding: A Survey},",
-        "  author = {Orvati Nia, Fahimeh},", "  year   = {2026},", "  note   = {In preparation},",
+        "  author = {Orvati Nia, Fahimeh},", "  year   = {2026},", "  note   = {Manuscript},",
         "  url    = {" + PUBLIC_URL + "}", "}", "```", "",
     ])
     out.extend([

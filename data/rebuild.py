@@ -1,6 +1,6 @@
 """Reproduce revised coding, the audit tables and sensitivity results. Python 3.9+, standard library."""
 from pathlib import Path
-import csv, json, random, re, sys, copy, math
+import csv, json, random, re, copy
 from collections import Counter
 from decisions import SUPPORT, HCHANGE, HKEEP, apply, C, V, S, T, U
 P = Path(__file__).resolve().parent

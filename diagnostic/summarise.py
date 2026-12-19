@@ -1,5 +1,5 @@
 """Compute all metrics from model outputs, retaining the image as the resampling unit."""
-from collections import defaultdict,Counter
+from collections import defaultdict
 from pathlib import Path
 from math import sqrt
 import csv,json,itertools

@@ -1,7 +1,7 @@
 """Create a deterministic contrast set from RefCOCO and gRefCOCO validation data."""
-import os,re,json,hashlib,itertools
+import os,re,json,hashlib
 from pathlib import Path
-from collections import defaultdict,Counter
+from collections import defaultdict
 from itertools import permutations
 BASE=Path(__file__).resolve().parent
 REF=Path(os.getenv("REF_FILE",Path.home()/".cache/huggingface/hub/datasets--PaDT-MLLM--RefCOCO/snapshots/63c2c228081b35e6023f903e1adbebbacc09d0a2/refcoco_val.json"))

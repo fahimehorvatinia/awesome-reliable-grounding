@@ -2,7 +2,7 @@
 The online option needs requests. Different index snapshots may return different counts.
 """
 from pathlib import Path
-import re, sys, csv, collections, time
+import sys, csv, time
 from datetime import date
 from filters import pick_db,pick_ieee,inv,norm
 root=Path(__file__).resolve().parent
